@@ -1,0 +1,4 @@
+# Site Studio theme panel. "default" uses the colours in assets/css/main.css unchanged.
+active_palette: default
+palettes:
+  default: {}

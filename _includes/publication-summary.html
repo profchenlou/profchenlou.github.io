@@ -1,0 +1,36 @@
+{%- assign largest_category = 1 -%}
+{%- assign total = 0 -%}
+{%- for category in include.categories -%}
+{%- assign count = site.data.publications | where: "type", category | size -%}
+{%- assign largest_category = largest_category | at_least: count -%}
+{%- assign total = total | plus: count -%}
+{%- endfor -%}
+<figure class="publication-summary" aria-labelledby="publication-summary-title">
+  <figcaption id="publication-summary-title">
+    <strong>{% include t.html en="Publications by type" zh="各类学术成果" %}</strong>
+    <span class="publication-summary__total">{{ total }} {% include t.html en="records" zh="条记录" %}</span>
+  </figcaption>
+  <ul class="publication-summary__bars" aria-hidden="true">
+    {%- for category in include.categories %}
+    {%- assign count = site.data.publications | where: "type", category | size %}
+    {%- assign width = count | times: 100.0 | divided_by: largest_category %}
+    <li class="publication-summary__row">
+      <span class="publication-summary__label">{% include i18n.html key=category %}</span>
+      <span class="publication-summary__track"><span class="publication-summary__bar" style="width: {{ width }}%"></span></span>
+      <span class="publication-summary__value">{{ count }}</span>
+    </li>
+    {%- endfor %}
+  </ul>
+  <div class="visually-hidden">
+    <table>
+      <caption>{% include t.html en="Publication counts by category" zh="各类学术成果数量" %}</caption>
+      <thead><tr><th scope="col">{% include t.html en="Type" zh="类别" %}</th><th scope="col">{% include t.html en="Records" zh="记录数" %}</th></tr></thead>
+      <tbody>
+        {%- for category in include.categories %}
+        {%- assign count = site.data.publications | where: "type", category | size %}
+        <tr><th scope="row">{% include i18n.html key=category %}</th><td>{{ count }}</td></tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+  </div>
+</figure>

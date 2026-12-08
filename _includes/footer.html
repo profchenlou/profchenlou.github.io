@@ -1,0 +1,11 @@
+{%- assign updated_en = site.time | date: "%-d %b %Y" -%}
+{%- assign updated_zh = site.time | date: "%Y年%-m月%-d日" -%}
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>&copy; {{ site.time | date: "%Y" }}</span>
+    <span aria-hidden="true">·</span>
+    <span>{% include i18n.html key="rights" %}</span>
+    <span aria-hidden="true">·</span>
+    <span>{% include i18n.html key="updated" %} <time datetime="{{ site.time | date: '%Y-%m-%d' }}">{% include t.html en=updated_en zh=updated_zh %}</time></span>
+  </div>
+</footer>

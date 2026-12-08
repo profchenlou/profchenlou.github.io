@@ -1,0 +1,42 @@
+{%- comment -%}
+  Inline-SVG bar chart, no JS, no build step, no CDN.
+  Params: items = array of {label, value} (or any hash array: lk= label key, vk= value key; e.g. a group_by result with lk=name vk=size); id; title; desc; unit (optional)
+{%- endcomment -%}
+{%- assign items = include.items -%}
+{%- assign lk = include.lk | default: "label" -%}
+{%- assign vk = include.vk | default: "value" -%}
+{%- assign n = items | size -%}
+{%- assign max = 0 -%}
+{%- for i in items -%}{%- if i.items -%}{%- assign v = i.items | size -%}{%- else -%}{%- assign v = i[vk] -%}{%- endif -%}{%- if v > max -%}{%- assign max = v -%}{%- endif -%}{%- endfor -%}
+{%- if max > 20 -%}{%- assign top = max | divided_by: 20.0 | ceil | times: 20 -%}{%- else -%}{%- assign top = max | divided_by: 4.0 | ceil | times: 4 | at_least: 4 -%}{%- endif -%}
+{%- assign step = 38 -%}
+{%- assign w = n | times: step | plus: 44 -%}
+<figure class="chart" id="{{ include.id }}">
+  <figcaption class="chart__title">{{ include.title }}</figcaption>
+  <svg class="chart__svg" width="{{ w }}" height="196" viewBox="0 0 {{ w }} 196" role="img" aria-labelledby="{{ include.id }}-t {{ include.id }}-d" preserveAspectRatio="xMinYMid meet">
+    <title id="{{ include.id }}-t">{{ include.title }}</title>
+    <desc id="{{ include.id }}-d">{{ include.desc }}</desc>
+    {%- for f in (0..4) -%}
+      {%- assign gy = f | times: 35 | minus: 160 | times: -1 -%}
+      {%- assign gv = top | times: f | divided_by: 4.0 | round: 1 -%}
+      <line class="chart__grid" x1="36" x2="{{ w }}" y1="{{ gy }}" y2="{{ gy }}"/>
+      <text class="chart__tick" x="30" y="{{ gy | plus: 4 }}" text-anchor="end">{{ gv | round }}</text>
+    {%- endfor -%}
+    {%- for i in items -%}{%- if i.items -%}{%- assign v = i.items | size -%}{%- else -%}{%- assign v = i[vk] -%}{%- endif -%}
+      {%- assign bh = v | times: 1.0 | divided_by: top | times: 140 | round: 1 -%}
+      {%- assign bx = forloop.index0 | times: step | plus: 46 -%}
+      {%- assign by = 160 | minus: bh -%}
+      <g class="chart__col">
+        <rect class="chart__bar" x="{{ bx }}" y="{{ by }}" width="26" height="{{ bh }}" rx="2"><title>{{ i[lk] }}: {{ v }}</title></rect>
+        <text class="chart__val" x="{{ bx | plus: 13 }}" y="{{ by | minus: 5 }}" text-anchor="middle">{{ v }}</text>
+        <text class="chart__tick" x="{{ bx | plus: 13 }}" y="178" text-anchor="middle">{{ i[lk] }}</text>
+      </g>
+    {%- endfor -%}
+  </svg>
+  <details class="chart__data">
+    <summary>View as table</summary>
+    <table><thead><tr><th scope="col">{{ include.col1 | default: "Year" }}</th><th scope="col">{{ include.col2 | default: "Count" }}</th></tr></thead>
+    <tbody>{% for i in items %}{%- if i.items -%}{%- assign v = i.items | size -%}{%- else -%}{%- assign v = i[vk] -%}{%- endif -%}<tr><th scope="row">{{ i[lk] }}</th><td>{{ v }}</td></tr>{% endfor %}</tbody></table>
+  </details>
+  {%- if include.source %}<p class="chart__source">Source: {% if include.source_url %}<a href="{{ include.source_url }}">{{ include.source }}</a>{% else %}{{ include.source }}{% endif %}{% if include.retrieved %}, retrieved {{ include.retrieved | date: "%-d %B %Y" }}{% endif %}.</p>{% endif -%}
+</figure>

@@ -1,0 +1,22 @@
+{%- comment -%}Publications of one type, grouped by year. Param: type (journal | chapter | editorial | conference | thesis). _data/publications.yml is newest first.{%- endcomment -%}
+{%- assign items = site.data.publications | where: "type", include.type -%}
+{%- assign cur = "none" -%}
+{%- for p in items -%}
+{%- assign y = p.year | append: "" -%}
+{%- if y == "" -%}{%- assign y = "Forthcoming" -%}{%- endif -%}
+{%- if y != cur -%}
+{%- unless forloop.first %}</ul>{% endunless -%}
+<h4 class="pub-year" data-year="{{ y | escape }}">{% if y == "Forthcoming" %}{% include i18n.html key="forthcoming" %}{% else %}{{ y }}{% endif %}</h4>
+<ul class="pub-list">
+{%- assign cur = y -%}
+{%- endif -%}
+<li class="pub" id="pub-{{ include.type }}-{{ forloop.index }}" data-q="{{ p.title | append: ' ' | append: p.authors | append: ' ' | append: p.venue | append: ' ' | append: y | append: ' ' | append: p.citation | downcase | escape }}">
+{%- if p.citation -%}
+{{ p.citation | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" }}
+{%- else -%}
+{{ p.authors | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" | replace: "Chen Lou", "<strong>Chen Lou</strong>" }}{% if p.year %} ({{ p.year }}){% endif %}. <span class="pub__title">{{ p.title }}</span>. <span class="pub__venue">{{ p.venue }}</span>{% if p.pages %}, {{ p.pages }}{% endif %}{% if p.status %} ({{ p.status | replace: "_", " " }}){% endif %}.
+{%- endif %}
+{%- if p.doi %}<br><span class="pub__links"><a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">doi:{{ p.doi }}</a></span>{% endif %}
+</li>
+{%- if forloop.last %}</ul>{% endif -%}
+{%- endfor -%}

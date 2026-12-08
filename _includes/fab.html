@@ -1,0 +1,28 @@
+<div class="fab-stack" role="group" aria-label="Site tools" data-label-zh="网站工具">
+  <a class="fab fab--top" href="#page-top" data-fab="top" aria-label="Back to top" data-label-zh="回到顶部" inert>
+    {% include icon.html name="top" %}
+  </a>
+  <div class="fab-drawer">
+    <div class="fab-panel" id="siteToolPanel" inert>
+      <button class="fab" type="button" data-fab="search" data-index="{{ '/search.json' | relative_url }}" aria-label="Search" data-label-zh="搜索" aria-haspopup="dialog">{% include icon.html name="search" %}</button>
+      <button class="fab" type="button" data-fab="lang" aria-label="Switch to Chinese" data-lang-english="Switch to Chinese" data-lang-chinese="切换至英文"><span data-lang-label aria-hidden="true">中</span></button>
+      <button class="fab" type="button" data-fab="theme" aria-label="Switch to dark mode" aria-pressed="false">{% include icon.html name="moon" %}</button>
+    </div>
+    <button class="fab fab--toggle" type="button" data-fab="drawer" aria-label="Show site tools" aria-expanded="false" aria-controls="siteToolPanel">{% include icon.html name="drawer" %}</button>
+  </div>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search this site" data-label-zh="搜索本站">
+  <form method="dialog" class="search-dialog__bar">
+    {% include icon.html name="search" %}
+    <input id="searchInput" type="search" autocomplete="off" placeholder="Search publications, news, courses…" data-placeholder-zh="搜索学术成果、新闻、课程等" aria-label="Search this site" data-label-zh="搜索本站" autofocus>
+    <button class="dialog-close" type="button" aria-label="Close" data-label-zh="关闭">{% include icon.html name="close" %}</button>
+  </form>
+  <p class="search-dialog__status" role="status" aria-live="polite"></p>
+  <ul class="search-dialog__results" id="searchResults"></ul>
+</dialog>
+
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer" data-label-zh="图片查看器">
+  <button class="dialog-close" type="button" aria-label="Close" data-label-zh="关闭" autofocus>{% include icon.html name="close" %}</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</dialog>

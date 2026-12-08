@@ -1,0 +1,240 @@
+# Media coverage. type: article | interview | video | podcast. language: en | zh
+- date: '2026-09-20'
+  outlet: The Straits Times
+  outlet_zh: "海峡时报"
+  title: More young Singaporeans seeking recovery treatment at longevity-related wellness centres and clinics
+  title_zh: "新加坡越来越多年轻人到长寿相关健康中心和诊所寻求康复治疗"
+  url: https://www.straitstimes.com/singapore/more-young-sporeans-seeking-recovery-treatments-at-longevity-related-wellness-centres-and-clinics
+  language: en
+  type: article
+- date: '2026-06-13'
+  outlet: Channel News Asia
+  outlet_zh: "亚洲新闻台（CNA）"
+  title: 'Less than peachy: Why orange Yakult fans are mourning a classic'
+  title_zh: "不尽“桃”喜？橙味养乐多停产，粉丝为何惋惜这一经典口味"
+  url: https://www.channelnewsasia.com/singapore/yakult-orange-discontinue-replace-peach-flavour-why-fans-mourn-6179116
+  language: en
+  type: article
+- date: '2026-03-19'
+  outlet: The Straits Times
+  outlet_zh: "海峡时报"
+  title: 'Of mega bathhouses and hanfu: These viral C-wellness businesses are taking root in Singapore'
+  title_zh: "大型澡堂与汉服风潮：这些走红的中国养生业态正在新加坡扎根"
+  url: https://www.straitstimes.com/life/style/of-mega-bathhouses-and-hanfu-these-viral-c-wellness-businesses-are-taking-root-in-singapore
+  language: en
+  type: article
+- date: '2025-01-11'
+  outlet: The Straits Times
+  outlet_zh: "海峡时报"
+  title: How food diary videos on social media can impact your body image
+  title_zh: "社交媒体上的饮食记录视频如何影响身体形象"
+  url: https://www.straitstimes.com/multimedia/graphics/2024/12/social-media-body-image/index.html
+  language: en
+  type: article
+- date: '2024-09-09'
+  outlet: APAC Network
+  outlet_zh: "亚太网络（APAC Network）"
+  title: The trust issue with virtual influencers
+  title_zh: "虚拟网红的信任难题"
+  url: https://apacnetwork.com/story/the-trust-issue-with-virtual-influencers/
+  language: en
+  type: article
+- date: '2024-03-15'
+  outlet: NTU Research Hub (NTU news)
+  outlet_zh: "南洋理工大学研究资讯平台"
+  title: Virtual influencers bring brands to life
+  title_zh: "虚拟网红让品牌“活”起来"
+  url: https://www.ntu.edu.sg/research/research-hub/news/detail/virtual-influencers-bring-brands-to-life
+  language: en
+  type: university research feature (her JA 2022 paper 'Authentically Fake?')
+- date: '2024-03-13'
+  outlet: China Daily
+  outlet_zh: "中国日报"
+  title: Chinese street dance craze shakes up the world
+  title_zh: "中国街舞热潮风靡全球"
+  url: https://www.chinadaily.com.cn/a/202403/13/WS65f0e93ca31082fc043bc449.html
+  language: en
+  type: article
+- date: '2023-07-01'
+  outlet: The Straits Times
+  outlet_zh: "海峡时报"
+  title: "‘Taylor Swift is my mother’: How parasocial mania has overtaken pop culture"
+  title_zh: "“泰勒·斯威夫特是我妈妈”：拟社会狂热如何席卷流行文化"
+  url: https://www.straitstimes.com/life/taylor-swift-is-my-mother-how-parasocial-mania-has-overtaken-pop-culture
+  language: en
+  type: article
+- date: '2022-10-16'
+  outlet: CNA
+  outlet_zh: "亚洲新闻台（CNA）"
+  title: 'Hundreds of sponsorships, thousands of followers: Why brands are turning to computer-generated influencers'
+  title_zh: "数百项赞助、数千名粉丝：品牌为何转向电脑生成网红"
+  url: https://www.channelnewsasia.com/business/brands-computer-generated-artificial-intelligence-virtual-influencers-2999206
+  language: en
+  type: article
+- date: '2022-10-14'
+  outlet: MediaCorp Channel
+  outlet_zh: "新传媒频道"
+  title: 前线追踪 | 网络诈骗多 如何防受骗？
+  title_zh: "前线追踪 | 网络诈骗多，如何防受骗？"
+  url: https://www.8world.com/stories/frontline/internet-scam-prevention-1945111
+  language: zh
+  type: article
+- date: '2022-06-06'
+  outlet: MediaCorp Channel 8
+  outlet_zh: "新传媒第8频道"
+  title: 狮城有约 | 玩转新潮：银发族短视频热潮 (granfluencers on TikTok)
+  title_zh: "狮城有约 | 玩转新潮：银发族短视频热潮"
+  url: https://www.8world.com/stories/hello-singapore/new-trends-senior-citizens-in-social-media-1828426
+  language: zh
+  type: interview
+- date: '2021-11-05'
+  outlet: Deutsche Welle
+  outlet_zh: "德国之声"
+  title: Why does influencer marketing work?
+  title_zh: "网红营销为何有效？"
+  url: https://www.dw.com/en/why-does-influencer-marketing-work/av-59731632
+  language: en
+  type: interview
+- date: '2021-10-22'
+  outlet: MediaCorp Channel 8
+  outlet_zh: "新传媒第8频道"
+  title: 焦点 | “老外”网红在中国闯出一片天
+  title_zh: "焦点 | “老外”网红在中国闯出一片天"
+  url: https://www.8world.com/stories/focus/foreigner-influencers-in-china-1624486
+  language: zh
+  type: interview
+- date: '2021-10-08'
+  outlet: MediaCorp CAPITAL 958
+  outlet_zh: "新传媒 Capital 958"
+  title: 城市频道| 城市早点名
+  title_zh: "城市频道 | 城市早点名"
+  url: https://fb.watch/8vE9KUhYR-/
+  language: zh
+  type: interview
+- date: '2021-09-24'
+  outlet: AAA Communication
+  outlet_zh: "AAA Communication（美国广告学会传播频道）"
+  title: AAA Pathfinders Interview (Sept. 24, 2021)
+  title_zh: "AAA Pathfinders 访谈（2021年9月24日）"
+  url: https://www.youtube.com/watch?v=bg6bwNO5Hqg
+  language: en
+  type: video
+- date: '2021-09-07'
+  outlet: 8world
+  outlet_zh: "8视界（8world）"
+  title: 狮城有约 | 虚实新维度：虚拟网红现象 (Sept. 07, 2021)
+  title_zh: "狮城有约 | 虚实新维度：虚拟网红现象（2021年9月7日）"
+  url: https://www.youtube.com/watch?v=pETMH760Rw8
+  language: zh
+  type: video
+- date: '2021-09-07'
+  outlet: MediaCorp Channel 8
+  outlet_zh: "新传媒第8频道"
+  title: 狮城有约 | 虚实新维度：虚拟网红现象 (virtual influencers)
+  title_zh: "狮城有约 | 虚实新维度：虚拟网红现象"
+  url: https://www.8world.com/stories/hello-singapore/virtual-influencer-phenomenon-1581911
+  language: zh
+  type: article
+- date: '2021-07-16'
+  outlet: YouTube
+  outlet_zh: "YouTube"
+  title: 'LIVE - Frontline Connects S2: the Good, the Bad and the Ugly (July 16, 2021)'
+  title_zh: "直播：《前线开讲》第二季——好的、坏的与丑陋的一面（2021年7月16日）"
+  url: https://www.youtube.com/watch?v=diJlRp222a4
+  language: "zh+en [spoken language unconfirmed]"
+  type: video
+- date: '2021-04-08'
+  outlet: MediaCorp Channel 8 (8world), 狮城有约
+  outlet_zh: "新传媒第8频道（8视界），《狮城有约》"
+  title: 十分访谈：虚拟网红
+  title_zh: "狮城有约 | 十分访谈：虚拟网红"
+  language: zh
+  type: TV interview (about 10 min live per NTU summary)
+- date: '2021-04-08'
+  outlet: YouTube
+  outlet_zh: "YouTube"
+  title: 狮城有约 | 十分访谈：虚拟网红 (April 08, 2021)
+  title_zh: "狮城有约 | 十分访谈：虚拟网红（2021年4月8日）"
+  url: https://www.youtube.com/watch?v=119bLtwoQMU
+  language: zh
+  type: video
+- date: '2020-07-31'
+  outlet: Channel News Asia
+  outlet_zh: "亚洲新闻台（CNA）"
+  title: 'From handmade soap to kombucha: How small businesses get their start on Instagram'
+  title_zh: "从手工皂到康普茶：小型企业如何在 Instagram 上起步"
+  url: https://www.channelnewsasia.com/news/singapore/small-businesses-on-instagram-retailers-shoppers-12957760
+  language: en
+  type: article
+- date: '2020-07-30'
+  outlet: Forbes
+  outlet_zh: "《福布斯》（Forbes）"
+  title: Is COVID making marketing influencers more influential?
+  title_zh: "疫情是否让网红营销更具影响力？"
+  url: https://www.forbes.com/sites/charlesrtaylor/2020/07/30/is-covid-making-marketing-influencers-more-influential/
+  language: en
+  type: article
+- date: '2020-07-29'
+  outlet: American Academy of Advertising, "The AAA Podcast" (YouTube, channel AAA Communication)
+  outlet_zh: "美国广告学会《AAA 播客》（YouTube，AAA Communication 频道）"
+  title: 'The AAA Podcast: 2019 Journal of Interactive Advertising Best Article'
+  title_zh: "AAA 播客：2019 年《互动广告期刊》最佳论文"
+  url: https://www.youtube.com/watch?v=fznNH3Ok28o
+  language: en
+  type: video / podcast
+- date: '2020-07-29'
+  outlet: YouTube
+  outlet_zh: "YouTube"
+  title: 'The AAA Podcast: 2019 Journal of Interactive Advertising Best Article (July 29, 2020)'
+  title_zh: "AAA 播客：2019 年《互动广告期刊》最佳论文（2020年7月29日）"
+  url: https://www.youtube.com/watch?v=fznNH3Ok28o&t=2s
+  language: en
+  type: video
+- date: '2019-09-19'
+  outlet: Lianhe ZaoBao (联合早报)
+  outlet_zh: "联合早报"
+  title: NTUC and CPF are self-defeating? Their two advertisements being accused of vilifying the elderly
+  title_zh: "NTUC 与 CPF 是否弄巧成拙？两则广告被指丑化老年人"
+  url: https://www.zaobao.com.sg/news/singapore/story20190919-990211
+  language: zh
+  type: article
+- date: '2018-08-01'
+  outlet: Institute for Public Relations
+  outlet_zh: "公共关系研究所（Institute for Public Relations）"
+  title: Understanding non-profit and for-profit social marketing on social media
+  title_zh: "理解社交媒体上的非营利与营利性社会营销"
+  url: https://instituteforpr.org/understanding-non-profit-and-for-profit-social-marketing-on-social-media/
+  language: en
+  type: article
+- date: '2018-05-03'
+  outlet: Channel News Asia
+  outlet_zh: "亚洲新闻台（CNA）"
+  title: 'Commentary: Live life without having to prove it on social media'
+  title_zh: "评论：生活不必靠社交媒体来证明"
+  url: https://www.channelnewsasia.com/news/commentary/commentary-live-life-without-having-to-prove-it-on-social-media-10193936
+  language: en
+  type: article
+- date: '2018-02-18'
+  outlet: Lianhe ZaoBao (联合早报)
+  outlet_zh: "联合早报"
+  title: Members of the Central Provident Fund (CPF) can check their account balance from personalized videos
+  title_zh: "中央公积金（CPF）会员可通过个性化视频查询账户余额"
+  url: http://www.zaobao.com.sg/znews/singapore/story20180218-835906
+  language: zh
+  type: article
+- date: '2016-05-29'
+  outlet: Forbes
+  outlet_zh: "《福布斯》（Forbes）"
+  title: Alcohol ads on social media encourage drinking (But what’s an alcohol ad on social media?)
+  title_zh: "社交媒体上的酒类广告会鼓励饮酒吗？（但社交媒体上的酒类广告究竟是什么？）"
+  url: https://www.forbes.com/sites/daviddisalvo/2016/05/29/alcohol-ads-on-social-media-encourage-drinking-but-whats-an-alcohol-ad-on-social-media/
+  language: en
+  type: article
+- date: '2015-02-09'
+  outlet: Daily Mail.com
+  outlet_zh: "《每日邮报》（Daily Mail）"
+  title: 'Facebook really CAN drive you to drink: Researchers find those who comment on alcohol related posts more likely to fancy a tipple'
+  title_zh: "Facebook 真的会让人想喝酒吗？研究发现，评论酒类帖文的人更可能想喝一杯"
+  url: http://www.dailymail.co.uk/sciencetech/article-2946647/Facebook-really-drive-drink-Researchers-comment-alcohol-related-posts-likely-drink.html
+  language: en
+  type: article

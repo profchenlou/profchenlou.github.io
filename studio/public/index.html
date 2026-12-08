@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site Studio</title>
+  <link rel="icon" href="/__studio/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/__studio/vendor/grapesjs/css/grapes.min.css">
+  <link rel="stylesheet" href="/__studio/studio.css">
+</head>
+<body>
+  <svg id="icon-sprites" xmlns="http://www.w3.org/2000/svg" style="display:none"></svg>
+  <div id="app">
+    <header class="titlebar">
+      <div class="brand"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h5"/><path d="M4 8.5h16M8 12.5h5M8 15.5h3"/><path d="M21.1 14.4a1.6 1.6 0 0 0-2.3-2.3l-4.9 4.9a1 1 0 0 0-.25.42l-.65 2.2a.3.3 0 0 0 .37.37l2.2-.65a1 1 0 0 0 .42-.25z"/></svg><span>Site Studio</span></div>
+      <span class="sep" aria-hidden="true"></span>
+      <a class="site-name" id="site-name" href="http://127.0.0.1:4600/" title="Switch website">…</a>
+      <button class="page-switch" id="page-switch" type="button" aria-label="Switch page"><span id="page-name">Loading…</span><svg class="ico caret"><use href="#i-chevron-down"/></svg></button>
+      <button class="btn small ghost" id="part-back" type="button" hidden>Back to pages</button>
+      <span class="branch-warn" id="branch-warn" hidden></span>
+      <span id="save-state" class="clean" role="status" aria-live="polite"></span>
+      <div class="spacer"></div>
+      <div class="view-toggles" role="group" aria-label="Panels">
+        <button class="icon-btn light" id="tg-left" type="button" title="Show/hide pages panel" aria-label="Show or hide the left panel" aria-pressed="true"><svg class="ico"><use href="#i-panel-left"/></svg></button>
+        <button class="icon-btn light" id="tg-ribbon" type="button" title="Show/hide ribbon (⌘⇧R)" aria-label="Show or hide the ribbon" aria-pressed="true"><svg class="ico"><use href="#i-panel-top"/></svg></button>
+        <button class="icon-btn light" id="tg-right" type="button" title="Show/hide properties panel" aria-label="Show or hide the right panel" aria-pressed="true"><svg class="ico"><use href="#i-panel-right"/></svg></button>
+      </div>
+      <button class="btn small ghost" id="btn-explore" type="button" aria-pressed="false" title="Use the page like a visitor (tabs, menus, links) right here; nothing is edited"><svg class="ico"><use href="#i-compass"/></svg> Explore</button>
+      <button class="btn small ghost" id="btn-preview" type="button" title="Open the page in a new tab, with your unsaved changes"><svg class="ico"><use href="#i-eye"/></svg> Preview</button>
+      <button class="btn small" id="btn-save" type="button" title="Save to this computer (⌘S)" disabled><svg class="ico"><use href="#i-save"/></svg> Save</button>
+      <button class="btn small primary" id="btn-publish" type="button" title="Put your saved changes on the website"><svg class="ico"><use href="#i-send"/></svg> Publish</button>
+      <button class="user" id="user" type="button" aria-label="Account"></button>
+    </header>
+
+    <nav class="ribbon" id="ribbon" aria-label="Ribbon"></nav>
+    <div class="banners">
+      <div class="banner" id="studio-update" role="status" hidden></div>
+      <div class="banner" id="sync-banner" role="status" hidden></div>
+    </div>
+
+    <main class="workspace" id="workspace">
+      <aside class="side left" aria-label="Pages and blocks">
+        <div class="side-tabs" role="tablist">
+          <button role="tab" data-pane="pages" aria-selected="true">Pages</button>
+          <button role="tab" data-pane="blocks" aria-selected="false">Insert</button>
+          <button role="tab" data-pane="layers" aria-selected="false">Layers</button>
+        </div>
+        <section class="pane" id="pane-pages">
+          <div class="pane-tools"><input id="page-filter" type="search" placeholder="Find a page…" aria-label="Find a page"><button class="icon-btn" id="btn-new-page" type="button" title="New page" aria-label="New page"><svg class="ico"><use href="#i-file-plus"/></svg></button></div>
+          <div id="page-list" class="page-list"></div>
+        </section>
+        <section class="pane" id="pane-blocks" hidden>
+          <div id="block-extra" class="block-extra"></div>
+          <div id="block-host"></div>
+        </section>
+        <section class="pane" id="pane-layers" hidden><div id="layer-host"></div></section>
+      </aside>
+
+      <section class="canvas-wrap" aria-label="Page canvas">
+        <div id="gjs"></div>
+        <div id="canvas-busy" class="canvas-busy"><div class="spinner"></div><span>Loading…</span></div>
+      </section>
+
+      <aside class="side right" aria-label="Properties">
+        <div class="side-tabs" role="tablist">
+          <button role="tab" data-pane="selection" aria-selected="true">Selected</button>
+          <button role="tab" data-pane="style" aria-selected="false">Style</button>
+          <button role="tab" data-pane="page" aria-selected="false">Page</button>
+        </div>
+        <section class="pane" id="pane-selection"><div id="selinfo"></div><div id="trait-host"></div></section>
+        <section class="pane" id="pane-style" hidden><div id="sel-host"></div><div id="style-host"></div></section>
+        <section class="pane" id="pane-page" hidden></section>
+      </aside>
+    </main>
+
+    <footer class="statusbar">
+      <button id="sb-branch" type="button" title="Branch"></button>
+      <button id="sb-changes" type="button" title="Open Git"></button>
+      <span class="spacer"></span>
+      <span class="hint">Click to select · double-click text to type · drag blocks from Insert</span>
+      <button id="sb-device" type="button" title="Device size"><svg class="ico"><use href="#i-monitor"/></svg> Desktop</button>
+    </footer>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toasts" aria-live="polite"></div>
+  <script type="module" src="/__studio/js/app.js"></script>
+</body>
+</html>

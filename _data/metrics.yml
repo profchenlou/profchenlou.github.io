@@ -1,0 +1,30 @@
+# Citation numbers for the chart. Every number needs a source and a retrieval date.
+source: OpenAlex
+url: https://api.openalex.org/authors/A5031499110
+retrieved: 2026-12-03
+cited_by: 12561
+h_index: 33
+i10_index: 44
+citations_by_year:
+- year: 2016
+  value: 28
+- year: 2017
+  value: 30
+- year: 2018
+  value: 38
+- year: 2019
+  value: 116
+- year: 2020
+  value: 319
+- year: 2021
+  value: 624
+- year: 2022
+  value: 989
+- year: 2023
+  value: 1546
+- year: 2024
+  value: 2349
+- year: 2025
+  value: 3047
+- year: 2026
+  value: 3466

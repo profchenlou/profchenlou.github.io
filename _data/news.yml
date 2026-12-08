@@ -1,0 +1,55 @@
+# News. Items with an image show as a cutting card. date can be a year or a full date.
+- date: '2026'
+  title: Chair of the AEJMC Advertising Division (2026 - 2027)
+  title_zh: 出任美国新闻与大众传播教育协会（AEJMC）广告分会主席（2026–2027 年）
+- date: '2026-11-12'
+  title: Keynote Speech, UNDIP Global Classroom, Faculty of Social and Political Sciences, Universitas Diponegoro, Semarang, Indonesia
+  title_zh: 在印度尼西亚三宝垄迪波内戈罗大学社会与政治科学学院全球课堂发表主旨演讲
+- date: '2026-09-20'
+  title: Quoted in The Straits Times
+  title_zh: 《海峡时报》引述 Chen Lou 的观点
+  url: https://www.straitstimes.com/singapore/more-young-sporeans-seeking-recovery-treatments-at-longevity-related-wellness-centres-and-clinics
+- date: '2026-03-01'
+  title: Co-PI, A*STAR project 'Susceptibility To Computational And Automated Manipulations (SCAM)', 1 March 2026 to 29 February 2028, S$817,570.00
+  title_zh: 担任新加坡科技研究局（A*STAR）项目「对计算与自动化操纵的易感性（SCAM）」共同首席研究员（2026 年 3 月 1 日至 2028 年 2 月 29 日，经费 817,570 新元）
+- date: '2026'
+  title: Nanyang Research Award (Young Investigator) 2025/26 Finalist
+  title_zh: 入围 2025/26 年度南洋研究奖（青年研究人员组）
+- date: '2025-10-18'
+  title: 'Keynote Speech, 14th International Conference on Intercultural Communication, Wuhan University: ''Cross-cultural advertising effects: Theoretical application & empirical evidence'''
+  title_zh: 在武汉大学第十四届跨文化传播国际会议发表主旨演讲「跨文化广告效果：理论应用与实证证据」
+- date: '2025-07-19'
+  title: 'Keynote Speech, 8th Annual Conference on Intelligence Science and Advertising Development (ISAD), Xinjiang University, Ürümqi: ''The role of Artificial Intelligence in Advertising: Nudging Consumer Choices'''
+  title_zh: 在新疆大学（乌鲁木齐）第八届智能科学与广告发展年会发表主旨演讲「人工智能在广告中的作用：引导消费者选择」
+- date: '2025'
+  title: Best Purpose Paper
+  title_zh: 最佳使命导向论文奖
+  desc: Best Purpose Paper, sponsored by University of Tennessee-Knoxville. Xuan Zhou, Chen Lou, and Xun (Irene) Huang.
+  desc_zh: 最佳使命导向论文奖由田纳西大学诺克斯维尔分校赞助。获奖作者为 Xuan Zhou、Chen Lou 和 Xun (Irene) Huang。
+  image: "/images/news/news-2025-best-purpose-paper.jpg"
+  thumbnail: /images/news/news-2025-best-purpose-paper-thumb.webp
+  image_alt: 'Award plaque: BEST PURPOSE PAPER, SPONSORED BY UNIVERSITY OF TENNESSEE-KNOXVILLE, XUAN ZHOU, CHEN LOU, AND XUN (IRENE) HUANG, 2025'
+- date: '2023'
+  title: Journal of Advertising Best Article Award
+  title_zh: 《广告学期刊》最佳论文奖
+  desc: Journal of Advertising Best Article Award, Chen Lou, 2023.
+  desc_zh: Chen Lou 获得 2023 年《广告学期刊》最佳论文奖。
+  image: "/images/news/news-2023-ja-best-article.jpg"
+  thumbnail: /images/news/news-2023-ja-best-article-thumb.webp
+  image_alt: 'Award plaque: Journal of Advertising, Best Article Award, Chen Lou, 2023'
+- date: '2021'
+  title: Mary Alice Shaver Promising Professor Award
+  title_zh: 玛丽·爱丽丝·谢弗杰出青年教授奖
+  desc: Mary Alice Shaver Promising Professor Award, Chen Lou, 2021 (American Academy of Advertising).
+  desc_zh: Chen Lou 获得美国广告学会颁发的 2021 年玛丽·爱丽丝·谢弗杰出青年教授奖。
+  image: "/images/news/news-2021-shaver-award.jpg"
+  thumbnail: /images/news/news-2021-shaver-award-thumb.webp
+  image_alt: 'Award plaque: Mary Alice Shaver, Promising Professor Award, Chen Lou, 2021'
+- date: '2019'
+  title: Journal of Interactive Advertising Best Article Award
+  title_zh: 《互动广告期刊》最佳论文奖
+  desc: Journal of Interactive Advertising Best Article Award, Chen Lou & Shupei Yuan, 2019.
+  desc_zh: Chen Lou 和 Shupei Yuan 获得 2019 年《互动广告期刊》最佳论文奖。
+  image: "/images/news/news-2019-jia-best-article.jpg"
+  thumbnail: /images/news/news-2019-jia-best-article-thumb.webp
+  image_alt: 'Award plaque: Journal of Interactive Advertising, Best Article Award, Chen Lou & Shupei Yuan, 2019'

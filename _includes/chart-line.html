@@ -1,0 +1,39 @@
+{%- comment -%} Inline-SVG line+area chart. Params: items, id, title, desc, unit, source, source_url, retrieved {%- endcomment -%}
+{%- assign items = include.items -%}
+{%- assign lk = include.lk | default: "label" -%}
+{%- assign vk = include.vk | default: "value" -%}
+{%- assign n = items | size -%}
+{%- assign max = 0 -%}
+{%- for i in items -%}{%- if i[vk] > max -%}{%- assign max = i[vk] -%}{%- endif -%}{%- endfor -%}
+{%- if max > 20 -%}{%- assign top = max | divided_by: 20.0 | ceil | times: 20 -%}{%- else -%}{%- assign top = max | divided_by: 4.0 | ceil | times: 4 | at_least: 4 -%}{%- endif -%}
+{%- assign step = 68 -%}
+{%- assign w = n | minus: 1 | times: step | plus: 96 -%}
+{%- assign view_width = w | plus: 12 -%}
+{%- capture pts -%}{%- for i in items -%}{%- assign px = forloop.index0 | times: step | plus: 46 -%}{%- assign ph = i[vk] | times: 1.0 | divided_by: top | times: 140 -%}{%- assign py = 160 | minus: ph -%}{{ px }},{{ py | round: 1 }} {% endfor -%}{%- endcapture -%}
+{%- assign lastx = n | minus: 1 | times: step | plus: 46 -%}
+<figure class="chart" id="{{ include.id }}">
+  <figcaption class="chart__title">{% if include.title_en %}{% include t.html tag="span" en=include.title_en zh=include.title_zh %}{% else %}{{ include.title }}{% endif %}</figcaption>
+  <div class="chart__plot" tabindex="0" role="group" aria-label="Citation history chart" data-label-zh="年度被引趋势图">
+  <svg class="chart__svg" width="{{ view_width }}" height="196" viewBox="-12 0 {{ view_width }} 196" role="img" aria-labelledby="{{ include.id }}-t {{ include.id }}-d" preserveAspectRatio="xMinYMid meet">
+    <title id="{{ include.id }}-t">{{ include.title_en | default: include.title | escape }}</title>
+    <desc id="{{ include.id }}-d">{{ include.desc_en | default: include.desc | escape }}</desc>
+    {%- for f in (0..4) -%}{%- assign gy = f | times: 35 | minus: 160 | times: -1 -%}
+      <line class="chart__grid" x1="36" x2="{{ w }}" y1="{{ gy }}" y2="{{ gy }}"/>
+      <text class="chart__tick" x="30" y="{{ gy | plus: 4 }}" text-anchor="end">{{ top | times: f | divided_by: 4 }}</text>
+    {%- endfor -%}
+    <polygon class="chart__area" points="46,160 {{ pts }}{{ lastx }},160"/>
+    <polyline class="chart__line" points="{{ pts }}"/>
+    {%- for i in items -%}
+      {%- assign px = forloop.index0 | times: step | plus: 46 -%}
+      {%- assign ph = i[vk] | times: 1.0 | divided_by: top | times: 140 -%}{%- assign py = 160 | minus: ph | round: 1 -%}
+      <circle class="chart__dot" cx="{{ px }}" cy="{{ py }}" r="4"><title>{{ i[lk] }}: {{ i[vk] }}</title></circle>
+      <text class="chart__val" x="{{ px }}" y="{{ py | minus: 10 }}" text-anchor="middle">{{ i[vk] }}</text>
+      <text class="chart__tick" x="{{ px }}" y="178" text-anchor="middle">{{ i[lk] }}</text>
+    {%- endfor -%}
+  </svg>
+  </div>
+  <details class="chart__data"><summary>{% if include.table_en %}{% include t.html en=include.table_en zh=include.table_zh %}{% else %}View as table{% endif %}</summary>
+    <table><thead><tr><th scope="col">{% if include.col1_en %}{% include t.html en=include.col1_en zh=include.col1_zh %}{% else %}{{ include.col1 | default: "Year" }}{% endif %}</th><th scope="col">{% if include.col2_en %}{% include t.html en=include.col2_en zh=include.col2_zh %}{% else %}{{ include.col2 | default: "Count" }}{% endif %}</th></tr></thead>
+    <tbody>{% for i in items %}<tr><th scope="row">{{ i[lk] }}</th><td>{{ i[vk] }}</td></tr>{% endfor %}</tbody></table></details>
+  {%- if include.source %}<p class="chart__source">{% if include.source_en %}{% include t.html en=include.source_en zh=include.source_zh %}{% else %}Source{% endif %}: {% if include.source_url %}<a href="{{ include.source_url }}">{{ include.source }}</a>{% else %}{{ include.source }}{% endif %}{% if include.retrieved %}, {% if include.retrieved_en %}{% include t.html en=include.retrieved_en zh=include.retrieved_zh %}{% else %}retrieved{% endif %} {% assign retrieved_en = include.retrieved | date: "%-d %B %Y" %}{% assign retrieved_zh = include.retrieved | date: "%Y年%-m月%-d日" %}{% include t.html en=retrieved_en zh=retrieved_zh %}{% endif %}.</p>{% endif -%}
+</figure>

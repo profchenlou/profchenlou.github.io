@@ -1,0 +1,11 @@
+{%- assign video_id = include.embed_id -%}
+<div class="media-embed">
+  <div class="media-embed__frame">
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/{{ video_id }}"
+      title="{{ include.media.title | escape }}"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen></iframe>
+  </div>
+</div>

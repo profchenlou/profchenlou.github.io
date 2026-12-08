@@ -1,0 +1,19 @@
+{%- comment -%}News rows sourced from the existing YAML. Optional image, description and external link remain independent.{%- endcomment -%}
+{%- assign news_start = include.from | default: 0 -%}
+{%- assign news_limit = include.limit | default: site.data.news.size -%}
+{%- assign items = site.data.news | slice: news_start, news_limit -%}
+<ul class="news-list">
+{%- for n in items -%}
+{%- assign date_text = n.date | append: "" -%}
+<li class="news-item" id="news-{{ forloop.index | plus: news_start }}">
+  <time class="news-item__date" datetime="{{ date_text | escape }}">{% if date_text.size > 4 %}{% assign date_en = date_text | date: "%-d %b %Y" %}{% assign date_zh = date_text | date: "%Y年%-m月%-d日" %}{% include t.html en=date_en zh=date_zh %}{% else %}{{ date_text }}{% endif %}</time>
+  <div class="news-item__content">
+    <p class="news-item__title">{% if n.url %}<a href="{{ n.url | escape }}">{% endif %}{% include t.html en=n.title zh=n.title_zh %}{% if n.url %}</a>{% endif %}</p>
+    {%- if n.desc %}<p class="news-item__desc">{% include t.html en=n.desc zh=n.desc_zh %}</p>{% endif %}
+  </div>
+  {%- if n.image %}
+  <button class="news-item__img" type="button" data-zoom="{{ n.image | relative_url }}" data-caption="{{ n.title | escape }}"{% if n.title_zh %} data-caption-zh="{{ n.title_zh | escape }}"{% endif %} aria-label="Enlarge image: {{ n.title | escape }}" data-label-zh="放大图片：{{ n.title_zh | default: n.title | escape }}"><img src="{{ n.thumbnail | default: n.image | relative_url }}" alt="{{ n.image_alt | escape }}" width="106" height="95" decoding="async"></button>
+  {%- endif %}
+</li>
+{%- endfor -%}
+</ul>

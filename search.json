@@ -1,0 +1,60 @@
+---
+layout: null
+permalink: /search.json
+---
+{%- capture records -%}
+{%- for n in site.data.news -%}
+{%- assign anchor = "/#news-" | append: forloop.index -%}
+,{"type":"News","title":{{ n.title | jsonify }},"title_zh":{{ n.title_zh | jsonify }},"url":{{ anchor | relative_url | jsonify }},"text":{{ n.desc | strip_html | normalize_whitespace | jsonify }},"text_zh":{{ n.desc_zh | jsonify }},"date":{{ n.date | append: "" | jsonify }}}
+{%- endfor -%}
+{%- assign publication_groups = site.data.publications | group_by: "type" -%}
+{%- for group in publication_groups -%}
+{%- for p in group.items -%}
+{%- assign anchor = "/research/#pub-" | append: group.name | append: "-" | append: forloop.index -%}
+{%- capture keywords -%}{{ p.authors }} {{ p.venue }} {{ p.citation }} {{ p.doi }} {{ p.year }} {{ p.status }}{%- endcapture -%}
+,{"type":"Publication","title":{{ p.title | default: p.citation | jsonify }},"url":{{ anchor | relative_url | jsonify }},"text":{{ keywords | normalize_whitespace | jsonify }},"summary":{{ p.venue | default: p.authors | jsonify }},"date":{{ p.year | append: "" | jsonify }}}
+{%- endfor -%}
+{%- endfor -%}
+{%- for m in site.data.media -%}
+{%- assign anchor = "/engagement/#media-" | append: forloop.index -%}
+,{"type":"Media","title":{{ m.title | jsonify }},"title_zh":{{ m.title_zh | jsonify }},"url":{{ anchor | relative_url | jsonify }},"lang":{% if m.language == "zh" %}"zh-Hans"{% else %}"en"{% endif %},"text":{{ m.outlet | append: " " | append: m.type | append: " " | append: m.url | jsonify }},"summary":{{ m.outlet | jsonify }},"summary_zh":{{ m.outlet_zh | jsonify }},"date":{{ m.date | append: "" | jsonify }}}
+{%- endfor -%}
+{%- for t in site.data.talks -%}
+,{"type":"Talk","title":{{ t.text | jsonify }},"title_zh":{{ t.text_zh | jsonify }},"url":{{ "/engagement/#talks" | relative_url | jsonify }},"date":{{ t.year | append: "" | jsonify }}}
+{%- endfor -%}
+{%- for c in site.data.courses -%}
+,{"type":"Course","title":{{ c.code | append: " " | append: c.title | strip | jsonify }},"title_zh":{{ c.title_zh | jsonify }},"url":{{ "/teaching/#courses" | relative_url | jsonify }},"text":{{ c.institution | jsonify }}}
+{%- endfor -%}
+{%- for g in site.data.grants -%}
+,{"type":"Grant","title":{{ g.title | jsonify }},"title_zh":{{ g.title_zh | jsonify }},"url":{{ "/grants-awards/#grants" | relative_url | jsonify }},"text":{{ g.funder | append: " " | append: g.role | append: " " | append: g.amount | jsonify }},"text_zh":{{ g.funder_zh | append: " " | append: g.role_zh | jsonify }},"date":{{ g.year | append: "" | jsonify }}}
+{%- endfor -%}
+{%- for a in site.data.awards -%}
+{%- assign anchor = "/grants-awards/#awards" -%}
+{%- if a.kind == "students" -%}{%- assign anchor = "/grants-awards/#awards-won-by-supervised-students" -%}{%- endif -%}
+,{"type":"Award","title":{{ a.text | jsonify }},"title_zh":{{ a.text_zh | jsonify }},"url":{{ anchor | relative_url | jsonify }},"date":{{ a.year | append: "" | jsonify }}}
+{%- endfor -%}
+{%- for member in site.data.team -%}
+{%- assign group_zh = member.group -%}
+{%- if member.group == "Ph.D." -%}{%- assign group_zh = "博士生" -%}{%- elsif member.group contains "M.A." -%}{%- assign group_zh = "传播学硕士生" -%}{%- endif -%}
+,{"type":"Student","title":{{ member.name | jsonify }},"url":{{ "/team/" | relative_url | jsonify }},"text":{{ member.group | append: " " | append: member.thesis | append: " " | append: member.years | jsonify }},"text_zh":{{ group_zh | append: " " | append: member.years | jsonify }},"summary":{{ member.group | jsonify }},"summary_zh":{{ group_zh | jsonify }}}
+{%- endfor -%}
+{%- for group in site.data.service -%}
+{%- assign fragment = group.title | slugify -%}
+{%- assign anchor = "/miscellaneous/#" | append: fragment -%}
+{%- for item in group.items -%}
+,{"type":"Service","title":{{ item.text | jsonify }},"title_zh":{{ item.text_zh | jsonify }},"url":{{ anchor | relative_url | jsonify }},"text":{{ group.title | append: " " | append: item.years | jsonify }},"text_zh":{{ group.title_zh | append: " " | append: item.years_zh | jsonify }},"summary":{{ group.title | jsonify }},"summary_zh":{{ group.title_zh | jsonify }}}
+{%- endfor -%}
+{%- endfor -%}
+{%- for item in site.data.cv.education -%}
+,{"type":"CV","title":{{ item.degree | jsonify }},"title_zh":{{ item.degree_zh | jsonify }},"url":{{ "/cv/" | relative_url | jsonify }},"text":{{ item.institution | append: " " | append: item.period | jsonify }},"text_zh":{{ item.institution_zh | jsonify }},"summary":{{ item.institution | jsonify }},"summary_zh":{{ item.institution_zh | jsonify }}}
+{%- endfor -%}
+{%- for item in site.data.cv.appointments -%}
+,{"type":"CV","title":{{ item.role | jsonify }},"title_zh":{{ item.role_zh | jsonify }},"url":{{ "/cv/" | relative_url | jsonify }},"text":{{ item.org | jsonify }},"text_zh":{{ item.org_zh | jsonify }},"summary":{{ item.org | jsonify }},"summary_zh":{{ item.org_zh | jsonify }}}
+{%- endfor -%}
+{%- for p in site.pages -%}
+{%- if p.title and p.layout == "default" and p.url != "/404.html" -%}
+,{"type":"Page","title":{{ p.title | jsonify }},"title_zh":{{ p.title_zh | jsonify }},"url":{{ p.url | relative_url | jsonify }},"text":{{ p.description | default: "" | jsonify }}}
+{%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+[{{ records | remove_first: "," }}]

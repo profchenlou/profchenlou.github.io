@@ -1,0 +1,59 @@
+{%- capture caret -%}{% include icon.html name="chevron" %}{%- endcapture -%}
+<header class="masthead" id="page-top">
+  <div class="masthead__inner">
+    <a class="masthead__brand" href="{{ '/' | relative_url }}" translate="no"{% if page.url == "/" %} aria-current="page"{% endif %}>{{ site.data.author.name }}</a>
+    <nav class="masthead__nav" aria-label="Main navigation" data-label-zh="主导航">
+      <ul class="masthead__links">
+        {%- for item in site.data.navigation.main %}
+        <li class="masthead__item{% if item.children %} has-dropdown{% endif %}">
+          <div class="masthead__row">
+            <a class="masthead__link" href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{% include t.html en=item.title zh=item.title_zh %}</a>
+            {%- if item.children %}
+            <button class="masthead__branch-toggle" type="button" aria-expanded="false" aria-controls="masthead-branch-{{ forloop.index }}" aria-label="{{ item.title | escape }} submenu" data-label-zh="{{ item.title_zh | default: item.title | escape }}子菜单">{{ caret }}</button>
+            {%- endif %}
+          </div>
+          {%- if item.children %}
+          <ul class="masthead__dropdown" id="masthead-branch-{{ forloop.index }}" inert>
+            {%- for child in item.children %}
+            <li><a href="{{ child.url | relative_url }}">{% include t.html en=child.title zh=child.title_zh %}</a></li>
+            {%- endfor %}
+          </ul>
+          {%- endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    <button id="mobileNavToggle" class="masthead__toggle" type="button" aria-label="Open menu" data-label-zh="打开菜单" aria-haspopup="dialog" aria-expanded="false" aria-controls="mobileNav">
+      {% include icon.html name="menu" %}
+    </button>
+  </div>
+  <div class="masthead__branch-space" aria-hidden="true"></div>
+</header>
+
+<dialog id="mobileNav" class="mobile-nav" aria-label="Site menu" data-label-zh="网站菜单">
+  <div class="mobile-nav__header">
+    <a class="masthead__brand" href="{{ '/' | relative_url }}" translate="no"{% if page.url == "/" %} aria-current="page"{% endif %}>{{ site.data.author.name }}</a>
+    <button type="button" class="mobile-nav__close" aria-label="Close menu" data-label-zh="关闭菜单" autofocus>{% include icon.html name="close" %}</button>
+  </div>
+  <nav aria-label="Main navigation" data-label-zh="主导航">
+    <ul class="mobile-nav__list">
+      {%- for item in site.data.navigation.main %}
+      <li class="mobile-nav__item{% if page.url == item.url %} active{% endif %}">
+        {%- if item.children %}
+        <details>
+          <summary class="mobile-nav__row">{% include t.html en=item.title zh=item.title_zh %}{{ caret }}</summary>
+          <ul class="mobile-nav__sub">
+            <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{% include t.html en="Overview" zh="概览" %}</a></li>
+            {%- for child in item.children %}
+            <li><a href="{{ child.url | relative_url }}">{% include t.html en=child.title zh=child.title_zh %}</a></li>
+            {%- endfor %}
+          </ul>
+        </details>
+        {%- else %}
+        <a class="mobile-nav__row" href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{% include t.html en=item.title zh=item.title_zh %}{% include icon.html name="arrow-right" %}</a>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </nav>
+</dialog>

@@ -1,0 +1,30 @@
+# Navbar. Her name (top left) is the Home link, so there is no Home item.
+# title_zh is shown in Chinese mode; please have a native speaker check it.
+main:
+  - {title: "CV", title_zh: "简历", url: "/cv/"}
+  - title: "Research"
+    title_zh: "研究"
+    url: "/research/"
+    children:
+      - {title: "Research themes", title_zh: "研究方向", url: "/research/#themes"}
+      - {title: "Publications", title_zh: "学术成果", url: "/research/#publications"}
+  - title: "Teaching"
+    title_zh: "教学"
+    url: "/teaching/"
+    children:
+      - {title: "Courses", title_zh: "课程", url: "/teaching/#courses"}
+      - {title: "Supervision", title_zh: "学生指导", url: "/teaching/#supervision"}
+  - title: "Grants & Awards"
+    title_zh: "科研项目与荣誉"
+    url: "/grants-awards/"
+    children:
+      - {title: "Grants", title_zh: "科研项目", url: "/grants-awards/#grants"}
+      - {title: "Awards", title_zh: "奖项荣誉", url: "/grants-awards/#awards"}
+  - {title: "Team", title_zh: "团队", url: "/team/"}
+  - title: "Engagement"
+    title_zh: "媒体与交流"
+    url: "/engagement/"
+    children:
+      - {title: "Media coverage", title_zh: "媒体报道", url: "/engagement/#media"}
+      - {title: "Talks", title_zh: "讲座", url: "/engagement/#talks"}
+  - {title: "Miscellaneous", title_zh: "学术服务", url: "/miscellaneous/"}

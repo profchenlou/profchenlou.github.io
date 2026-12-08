@@ -1,0 +1,53 @@
+# Interface text in English and Simplified Chinese.
+skip: {en: "Skip to content", zh: "跳至正文"}
+menu: {en: "Menu", zh: "菜单"}
+search: {en: "Search", zh: "搜索"}
+search_site: {en: "Search this site", zh: "搜索本站"}
+search_ph: {en: "Type to search", zh: "输入关键词"}
+close: {en: "Close", zh: "关闭"}
+to_zh: {en: "Switch to Chinese", zh: "切换到中文"}
+to_en: {en: "Switch to English", zh: "切换到英文"}
+night: {en: "Switch to night mode", zh: "切换到夜间模式"}
+day: {en: "Switch to day mode", zh: "切换到日间模式"}
+theme: {en: "Day / night", zh: "日间 / 夜间"}
+top: {en: "Back to top", zh: "回到顶部"}
+about: {en: "About", zh: "简介"}
+interests: {en: "Research interests", zh: "研究兴趣"}
+news: {en: "News", zh: "新闻"}
+earlier_news: {en: "Earlier news", zh: "往期新闻"}
+new_tag: {en: "New", zh: "新"}
+selected_pubs: {en: "Selected publications", zh: "代表性论文"}
+all_pubs: {en: "All publications", zh: "全部论文"}
+themes: {en: "Research themes", zh: "研究方向"}
+publications: {en: "Publications", zh: "学术成果"}
+journal: {en: "Journal articles", zh: "期刊论文"}
+chapter: {en: "Book chapters", zh: "著作章节"}
+editorial: {en: "Editorials", zh: "编者按与社论"}
+conference: {en: "Conference papers", zh: "会议论文"}
+thesis: {en: "Thesis", zh: "学位论文"}
+forthcoming: {en: "Forthcoming", zh: "即将发表"}
+filter_ph: {en: "Filter by title, author, venue or year", zh: "按标题、作者、发表来源或年份筛选"}
+all: {en: "All", zh: "全部"}
+shown: {en: "shown", zh: "条"}
+cited_by: {en: "Cited by", zh: "被引"}
+education: {en: "Education", zh: "教育背景"}
+appointments: {en: "Appointments", zh: "任职经历"}
+memberships: {en: "Memberships", zh: "专业学会会员资格"}
+honours: {en: "Student honours", zh: "学生时期荣誉"}
+courses: {en: "Courses", zh: "课程"}
+supervision: {en: "Supervision", zh: "学生指导"}
+grants: {en: "Grants", zh: "科研项目"}
+awards: {en: "Awards", zh: "奖项荣誉"}
+team: {en: "Graduated students", zh: "已毕业学生"}
+media: {en: "Media coverage", zh: "媒体报道"}
+talks: {en: "Talks", zh: "讲座"}
+service: {en: "Service", zh: "学术服务"}
+contact: {en: "Contact", zh: "联系方式"}
+download_cv: {en: "Download CV (PDF)", zh: "下载简历 (PDF)"}
+rights: {en: "All rights reserved.", zh: "版权所有。"}
+updated: {en: "Last updated", zh: "最后更新"}
+chart_pubs: {en: "Journal articles per year", zh: "每年期刊论文数"}
+chart_cites: {en: "Citations per year", zh: "每年被引次数"}
+no_results: {en: "No results", zh: "没有结果"}
+results: {en: "results", zh: "条结果"}
+enlarge: {en: "Enlarge", zh: "放大"}

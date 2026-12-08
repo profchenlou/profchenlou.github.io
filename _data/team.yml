@@ -1,0 +1,16 @@
+# Students listed on the original site. Images are the portraits used there.
+- group: Ph.D.
+  name: Xu Duan
+  years: 2018-2022
+  image: /images/team/xu-duan.jpg
+- group: Ph.D.
+  name: Xuan Zhou
+  years: 2020-2024
+  image: /images/team/xuan-zhou.jpg
+- group: M.A. (Master of Communication Studies)
+  name: Tingting Yang
+  image: /images/team/tingting-yang.jpg
+- group: M.A. (Master of Communication Studies)
+  name: Yufeng Song
+  image: /images/team/yufeng-song.jpg
+  co_supervisor: true

@@ -1,0 +1,183 @@
+# Service (Miscellaneous page). Each group: title, title_zh and items (text, text_zh, years, years_zh, url)
+- title: Editorial roles
+  title_zh: 编辑职务
+  items:
+  - text: Associate Editor, International Journal of Advertising
+    text_zh: 《国际广告学刊》（International Journal of Advertising）副主编
+    years: 2022 -- present
+    years_zh: 2022 年 – 至今
+    url: https://www.tandfonline.com/toc/rina20/current
+  - text: Associate Editor, Journal of Interactive Advertising
+    text_zh: 《互动广告期刊》（Journal of Interactive Advertising）副主编
+    years: 2021 -- present
+    years_zh: 2021 年 – 至今
+    url: https://www.tandfonline.com/toc/ujia20/current
+  - text: Editorial Review Board, Journal of Advertising
+    text_zh: 《广告学期刊》（Journal of Advertising）编委会成员
+    years: 2022 -- present
+    years_zh: 2022 年 – 至今
+    url: https://www.tandfonline.com/toc/ujoa20/current
+  - text: Editorial Review Board, Journal of Advertising Research
+    text_zh: 《广告研究期刊》（Journal of Advertising Research）编委会成员
+    years: 2022 -- present
+    years_zh: 2022 年 – 至今
+    url: http://www.journalofadvertisingresearch.com/
+  - text: Editorial Review Board, Journal of Current Issues & Research in Advertising
+    text_zh: 《广告当代议题与研究期刊》（Journal of Current Issues & Research in Advertising）编委会成员
+    years: 2021 -- present
+    years_zh: 2021 年 – 至今
+    url: https://www.tandfonline.com/action/journalInformation?show=editorialBoard&journalCode=ujci20
+- title: Special issue guest editor
+  title_zh: 特刊客座编辑
+  items:
+  - text: 'Lou, C. & Jin, V. — Untapped and Understudied Issues in Influencer Advertising, Journal of Interactive Advertising (in progress)'
+    text_zh: 'Lou, C. 与 Jin, V.：网红广告中尚未充分探讨的议题，《互动广告期刊》（Journal of Interactive Advertising）特刊（进行中）'
+    url: https://think.taylorandfrancis.com/special_issues/untapped-understudied-issues-influencer-advertising/
+  - text: 'Chen, H., Wang, Y., Lou, C. & Lee, Y. — New Technologies in Advertising Research and Practice, Journal of Business Research (in progress)'
+    text_zh: 'Chen, H.、Wang, Y.、Lou, C. 与 Lee, Y.：广告研究与实践中的新技术，《商业研究期刊》（Journal of Business Research）特刊（进行中）'
+    url: https://journals.elsevier.com/journal-of-business-research/call-for-papers/new-technologies-in-advertising-research-and-practice
+  - text: 'Hudders, L. & Lou, C. (2022) — Future Trends in Influencer Marketing, International Journal of Advertising (submissions closed)'
+    text_zh: 'Hudders, L. 与 Lou, C.（2022）：网红营销的未来趋势，《国际广告学刊》（International Journal of Advertising）特刊（已截止投稿）'
+- title: Committees and boards
+  title_zh: 委员会与理事会
+  items:
+  - text: American Academy of Advertising (AAA) Global and Multicultural Committee Chair
+    text_zh: 美国广告学会（AAA）全球与多元文化委员会主席
+    years: 2023-present
+    years_zh: 2023 年 – 至今
+  - text: AEJMC Advertising Division Executive Committee
+    text_zh: 美国新闻与大众传播教育协会（AEJMC）广告分会执行委员会成员
+    years: 2022-present
+    years_zh: 2022 年 – 至今
+  - text: International Liaison of Information Systems Division at ICA
+    text_zh: 国际传播学会（ICA）信息系统分会国际联络人
+    years: 2019-2022
+    years_zh: 2019 – 2022
+  - text: Asia Pacific Advertising Symposium, NTU Central Secretariat & Controller
+    text_zh: 亚太广告研讨会南洋理工大学中央秘书处与财务主管
+    years: 2018-2019
+    years_zh: 2018 – 2019
+  - text: AEJMC Presidential Task Force on Careers Committee member
+    text_zh: 美国新闻与大众传播教育协会（AEJMC）会长职业发展工作组委员会成员
+    years: 2017-2019
+    years_zh: 2017 – 2019
+  - text: AEJMC Graduate Student Interest Group (GSIG) division, Assistant Research Chair
+    text_zh: 美国新闻与大众传播教育协会（AEJMC）研究生兴趣组（GSIG）助理研究主席
+    years: 2015-2016
+    years_zh: 2015 – 2016
+- title: Reviewing
+  title_zh: 审稿工作
+  items:
+  - text: Journal of Interactive Marketing
+    text_zh: 《互动营销期刊》（Journal of Interactive Marketing）
+  - text: Journal of Business Research
+    text_zh: 《商业研究期刊》（Journal of Business Research）
+  - text: Journal of Retailing and Consumer Services
+    text_zh: 《零售与消费者服务期刊》（Journal of Retailing and Consumer Services）
+  - text: Journal of Computer-Mediated Communication
+    text_zh: 《计算机中介传播期刊》（Journal of Computer-Mediated Communication）
+  - text: Media Psychology
+    text_zh: 《媒体心理学》（Media Psychology）
+  - text: Computers in Human Behavior
+    text_zh: 《人类行为中的计算机》（Computers in Human Behavior）
+  - text: Journalism & Mass Communication Quarterly
+    text_zh: 《新闻与大众传播季刊》（Journalism & Mass Communication Quarterly）
+  - text: Journal of Broadcasting & Electronic Media
+    text_zh: 《广播与电子媒体期刊》（Journal of Broadcasting & Electronic Media）
+  - text: Environmental Communication
+    text_zh: 《环境传播》（Environmental Communication）
+  - text: Journal of the Association for Information Science and Technology
+    text_zh: 《信息科学与技术协会期刊》（Journal of the Association for Information Science and Technology）
+  - text: Health Communication
+    text_zh: 《健康传播》（Health Communication）
+  - text: Journal of Marketing Communications
+    text_zh: 《营销传播期刊》（Journal of Marketing Communications）
+  - text: Journal of Customer Behaviour
+    text_zh: 《消费者行为期刊》（Journal of Customer Behaviour）
+  - text: Journal of Marketing Management
+    text_zh: 《营销管理期刊》（Journal of Marketing Management）
+  - text: International Marketing Review
+    text_zh: 《国际营销评论》（International Marketing Review）
+  - text: Journal of Research in Interactive Marketing
+    text_zh: 《互动营销研究期刊》（Journal of Research in Interactive Marketing）
+  - text: Big Data & Society
+    text_zh: 《大数据与社会》（Big Data & Society）
+  - text: Journal of Organizational Computing and Electronic Commerce
+    text_zh: 《组织计算与电子商务期刊》（Journal of Organizational Computing and Electronic Commerce）
+  - text: Chinese Journal of Communication
+    text_zh: 《中华传播学刊》（Chinese Journal of Communication）
+  - text: Asian Journal of Communication
+    text_zh: 《亚洲传播期刊》（Asian Journal of Communication）
+  - text: Social Media and Society
+    text_zh: 《社交媒体与社会》（Social Media and Society）
+  - text: ICA conference
+    text_zh: 国际传播学会（ICA）年会
+    years: 2014 -- present
+    years_zh: 2014 年 – 至今
+  - text: AEJMC conference (including Advertising Division discussant, 2020)
+    text_zh: 美国新闻与大众传播教育协会（AEJMC）年会（含 2020 年广告分会评议人）
+    years: 2015 -- present
+    years_zh: 2015 年 – 至今
+  - text: AAA conference
+    text_zh: 美国广告学会（AAA）年会
+    years: 2019 -- present
+    years_zh: 2019 年 – 至今
+  - text: AMA Marketing and Public Policy Conference
+    text_zh: 美国营销学会（AMA）营销与公共政策会议
+    years: 2018 -- present
+    years_zh: 2018 年 – 至今
+- title: School and university service
+  title_zh: 学院与大学服务
+  items:
+  - text: Department Lead
+    text_zh: 系部负责人
+    years: 2024 July 1 to 2026 June 30
+    years_zh: 2024 年 7 月 1 日至 2026 年 6 月 30 日
+  - text: Programme Director, Graduate Programmes (MA/PhD)
+    text_zh: 研究生项目主任（硕士／博士）
+    years: 2024 May - 2026 June
+    years_zh: 2024 年 5 月 – 2026 年 6 月
+  - text: Graduate Research Committee
+    text_zh: 研究生研究委员会
+    years: 2021 - 2026 Oct
+    years_zh: 2021 年 – 2026 年 10 月
+  - text: Liaison & Discussant for Zhejiang University – Nanyang Technological University Joint PhD Symposium, Singapore
+    text_zh: 新加坡浙江大学—南洋理工大学联合博士生研讨会联络人及评议人
+    years: 2024 Oct.; 2023 Sept.; 2022 Nov (online); 2020 Oct (online)
+    years_zh: 2024年10月、2023年9月、2022年11月（线上）、2020年10月（线上）
+  - text: Undergraduate admission interviewer
+    text_zh: 本科招生面试官
+    years: '2021'
+  - text: Undergraduate Admission - Online Interview rater
+    text_zh: 本科招生线上面试评审
+    years: 2020, 2021
+  - text: Undergraduate Curriculum Review Committee
+    text_zh: 本科课程审查委员会
+    years: 2020 - present
+    years_zh: 2020 年 – 至今
+  - text: Advertising Lecturer Hire Search Committee
+    text_zh: 广告学讲师招聘遴选委员会
+    years: '2020'
+  - text: WKWSCI Sharing Session for E-learning
+    text_zh: 黄金辉传播与信息学院（WKWSCI）电子学习经验分享会
+    years: 2020 June
+    years_zh: 2020 年 6 月
+  - text: International Liaison with Zhejiang University UG summer school + Ph.D. symposium & Undergraduate Summer program
+    text_zh: 浙江大学本科暑期学校、博士生研讨会及本科生暑期项目国际联络人
+    years: 2019 - present
+    years_zh: 2019 年 – 至今
+- title: Memberships
+  title_zh: 学会会员
+  items:
+  - text: International Communication Association, Information Systems Division
+    text_zh: 国际传播学会（ICA）信息系统分会
+    years: 2014 - Present
+    years_zh: 2014 年 – 至今
+  - text: Association for Education in Journalism and Mass Communication, Advertising Division
+    text_zh: 美国新闻与大众传播教育协会（AEJMC）广告分会
+    years: 2015 - Present
+    years_zh: 2015 年 – 至今
+  - text: American Academy of Advertising
+    text_zh: 美国广告学会（AAA）
+    years: 2019 - Present
+    years_zh: 2019 年 – 至今

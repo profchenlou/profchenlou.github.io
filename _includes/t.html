@@ -1,0 +1,4 @@
+{%- comment -%}Bilingual text. {% include t.html en=item.title zh=item.title_zh %}  (tag="div" for blocks, md=true to markdownify). Missing zh keeps English, tagged lang="en".{%- endcomment -%}
+{%- assign tag = include.tag | default: "span" -%}
+{%- if include.md -%}{%- assign en_out = include.en | markdownify -%}{%- assign zh_out = include.zh | markdownify -%}{%- else -%}{%- assign en_out = include.en -%}{%- assign zh_out = include.zh -%}{%- endif -%}
+{%- if include.zh and include.zh != "" -%}<{{ tag }} class="t-en" lang="en">{{ en_out }}</{{ tag }}><{{ tag }} class="t-zh" lang="zh-Hans" hidden>{{ zh_out }}</{{ tag }}>{%- else -%}<{{ tag }} class="t-fallback" lang="en">{{ en_out }}</{{ tag }}>{%- endif -%}

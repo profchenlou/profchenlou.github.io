@@ -1,0 +1,59 @@
+# Courses taught
+- code: CI7109
+  title: Advertising Theory & Consumer Psychology
+  title_zh: 广告理论与消费者心理学
+  level: PG
+  institution: NTU
+  terms: AY22 S1
+- code: CS4074
+  title: Consumer Behavior
+  title_zh: 消费者行为
+  level: UG
+  institution: NTU
+  terms: AY18 S1, AY19 S1, AY20 S2, AY21 S2, AY23 S1, AY24 S1
+- code: CS4032
+  title: Communication Campaign
+  title_zh: 传播策划
+  level: UG
+  institution: NTU
+  terms: AY16 S2, AY17 S2, AY19 S2, AY19 SS, AY21 S1 - AY22 S1, AY23 S1, AY23 S2, AY24 S1
+- code: CS4004
+  title: Final Year Project (Campaign)
+  title_zh: 毕业设计（传播策划）
+  level: UG
+  institution: NTU
+  terms: AY18 - AY19, AY20 - AY21
+- code: CS4004
+  title: Final Year Project (Research)
+  title_zh: 毕业设计（研究）
+  level: UG
+  institution: NTU
+  terms: AY19 - AY20
+- code: CS2102
+  title: Introduction to Advertising, Society, and Consumer Analytics
+  title_zh: 广告、社会与消费者分析导论
+  level: UG
+  institution: NTU
+  terms: AY20 S1, AY21 S1, AY23 S2, AY24 S2, AY25 S2
+- code: CS2008
+  title: Fundamentals of Research
+  title_zh: 研究基础
+  level: UG
+  institution: NTU
+  terms: AY17 S1
+- code: CS4032
+  title: Communication Campaigns
+  title_zh: 传播策划
+  institution: NTU
+- code: CS4004
+  title: Final Year Project -- Campaigns
+  title_zh: 毕业设计（传播策划）
+  institution: NTU
+- code: ADV430
+  title: Social Marketing Strategy & Practice
+  title_zh: 社会营销策略与实践
+  institution: MSU
+- code: ADV436
+  title: Promotion & Sponsorships
+  title_zh: 促销与赞助
+  institution: MSU

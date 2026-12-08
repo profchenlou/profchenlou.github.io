@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light"{% if page.title_zh %} data-title-zh="{{ page.title_zh | escape }} | {{ site.data.author.name | escape }}"{% endif %}>
+<head>
+{% include head.html %}
+</head>
+<body{% if page.url == "/" %} class="site-home"{% endif %}>
+  <a class="skip-link" href="#content">{% include i18n.html key="skip" %}</a>
+  {% include header.html %}
+  <main id="main">
+    {% include sidebar.html %}
+    <article class="page" id="content" tabindex="-1">
+      <h1 class="page__title">{% include t.html en=page.title zh=page.title_zh %}</h1>
+      <section class="page__content">
+        {{ content }}
+      </section>
+    </article>
+  </main>
+  {% include footer.html %}
+  {% include fab.html %}
+  <script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+</body>
+</html>

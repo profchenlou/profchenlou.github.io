@@ -1,0 +1,12 @@
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+.DS_Store
+.claude/
+*.studio-tmp
+node_modules/
+studio/node_modules/
+studio/config.json
+studio/test-results/
+studio/.DS_Store

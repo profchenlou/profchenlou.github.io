@@ -1,0 +1,63 @@
+# Baseline snapshot, taken 2026-12-03 11:54:09 by 06-check-readonly.sh --snapshot
+# Lines starting with # are ignored by the check.
+== chenlou-site ==
+files: 167
+newest: 1796208862 2026-12-02 16:24:22 /Users/manan/Documents/chenlou-site/Students _ Chenlou_files/thunderbolt-commons.5fc31d89.bundle.min.js
+manifest_sha1: 0afc9eb2135bdae8104ab5b8f68c64c28cd37dc7
+git: not a repo
+== wenjunzhu ==
+files: 239
+newest: 1796209183 2026-12-02 16:29:43 /Users/manan/Documents/wenjunzhu/朱文君 _ 南洋理工大学南洋商学院_files/typography-refinement.css
+manifest_sha1: 5ce878b159a691d3cfab5a9eee35d65f6983d7d4
+git: not a repo
+== site-studio ==
+files: 809
+newest: 1795122321 2026-11-20 02:35:21 /Users/manan/Documents/site-studio/CHECKLIST.md
+manifest_sha1: ce6d9fe48384ebe6e014fc2bc57f54a5c23c903c
+git_head: 8356d5607e9fb6a499d9b1682c5b3fab2765a139
+git_branch: main
+git_refs_sha1: aaed820b413a01c2cfa6da3b0968bda30cb1fc41
+git_status_lines: 0
+git_status_porcelain:
+== koreanstudieslab ==
+files: 118
+newest: 1795462867 2026-11-24 01:11:07 /Users/manan/Documents/koreanstudieslab/_pages/about.md
+manifest_sha1: c2cc80e66092b02919dfd2d13776c00a03ef3c36
+git_head: 09d7638ee8fa39ee2b70622da2c85e2220344c7d
+git_branch: main
+git_refs_sha1: 4f93715a0a2e9d914bde09eba1aa1fa04bcd6e30
+git_status_lines: 0
+git_status_porcelain:
+== hail ==
+files: 98
+newest: 1795122132 2026-11-20 02:32:12 /Users/manan/Documents/hail/assets/css/main.css
+manifest_sha1: b058ace15cdb5be405c4a192df57b3e1ea317150
+git_head: bf8605c2ae65631dbcffe3c51b5f70ac9efc3dee
+git_branch: main
+git_refs_sha1: 9d6dc736fe48dc85bbd51d9881833bb65a92e1bf
+git_status_lines: 0
+git_status_porcelain:
+== profkwanminlee.github.io ==
+files: 67
+newest: 1795337866 2026-11-22 14:27:46 /Users/manan/Documents/profkwanminlee.github.io/assets/pubs.md
+manifest_sha1: 25befef078498b9187cd1e8a26dd705b6658758c
+git_head: 487ba7b2088366ec504f6c6c30031bfbc9f01932
+git_branch: main
+git_refs_sha1: f753fff23edae1273cde50101d503d914e73c77b
+git_status_lines: 0
+git_status_porcelain:
+== ksl-archive ==
+files: 818
+newest: 1795046126 2026-11-19 05:25:26 /Users/manan/Documents/ksl-archive/git-backups/hail.git/objects/f2/da3377b7894f503a6af3233920536f932500f7
+manifest_sha1: 87b7736777637b2457f6d045fe95670434cf9a9e
+git: not a repo
+== profchenlou.github.io (outside _planning, rule 2/3) ==
+dot_git_present: no
+files_outside_planning: 14
+manifest_sha1: 32c2bb74607c4d12da962f57f02045c214b6dc79
+top_level_entries: .gitignore .jekyll-cache .studio-optimized.json _planning profile.jpg 
+== Documents top-level entries matching *chen* *lou* *studio* *planning* (FYI) ==
+  /Users/manan/Documents/2026 CHEN LOU_CV_Oct_27.doc
+  /Users/manan/Documents/chenlou-site
+  /Users/manan/Documents/profchenlou.github.io
+  /Users/manan/Documents/site-studio

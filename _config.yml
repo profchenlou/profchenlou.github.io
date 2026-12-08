@@ -1,0 +1,26 @@
+title: Chen Lou
+tagline: Associate Professor, Wee Kim Wee School of Communication and Information, NTU Singapore
+description: Chen Lou is an Associate Professor at the Wee Kim Wee School of Communication and Information, Nanyang Technological University, Singapore. Her research covers consumer psychology, influencer advertising, AI-enabled advertising and AI ethics.
+url: "https://profchenlou.github.io"
+baseurl: ""
+lang: en
+timezone: Asia/Singapore
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# Pages live in _pages (same as the other sites edited with Site Studio)
+include:
+  - _pages
+
+exclude:
+  - _planning
+  - studio/
+  - profile.jpg
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - .claude

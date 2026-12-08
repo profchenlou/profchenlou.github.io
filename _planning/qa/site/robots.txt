@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://profchenlou.github.io/sitemap.xml
