@@ -7,6 +7,10 @@
   name: Xuan Zhou
   years: 2020-2024
   image: /images/team/xuan-zhou.jpg
+- group: Ph.D.
+  name: Bernice Xiangting Lin
+  years: 2021-2025
+  thesis: Avatar Diversity in Virtual Social Environments
 - group: M.A. (Master of Communication Studies)
   name: Tingting Yang
   image: /images/team/tingting-yang.jpg
@@ -14,3 +18,8 @@
   name: Yufeng Song
   image: /images/team/yufeng-song.jpg
   co_supervisor: true
+- group: M.A. (Master of Communication Studies)
+  name: Xuan Wang
+  years: 2021-2023
+  co_supervisor: true
+  thesis: "Self-disclosure, Task-solving, and Need Fulfillment: Investigating Relationship Development with Embodied Conversational Agents"

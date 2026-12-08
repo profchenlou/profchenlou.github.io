@@ -16,7 +16,7 @@ description: Education, appointments and memberships of Chen Lou.
 ## {% include i18n.html key="appointments" %} {#appointments}
 
 <div class="cv-list">
-{% for e in site.data.cv.appointments %}<div class="cv-row"><div><strong>{% include t.html en=e.role zh=e.role_zh %}</strong>{% if e.org %}, {% include t.html en=e.org zh=e.org_zh %}{% endif %}</div>{% unless e.period contains "[NOT FOUND]" %}{% if e.period and e.period != "" %}<div class="cv-row__when">{% include t.html en=e.period zh=e.period_zh %}</div>{% endif %}{% endunless %}</div>
+{% for e in site.data.cv.appointments %}<div class="cv-row"><div><strong>{% include t.html en=e.role zh=e.role_zh %}</strong>{% if e.org %}, {% include t.html en=e.org zh=e.org_zh %}{% endif %}</div>{% if e.period and e.period != "" %}<div class="cv-row__when">{% include t.html en=e.period zh=e.period_zh %}</div>{% endif %}</div>
 {% endfor %}</div>
 
 ## {% include i18n.html key="memberships" %} {#memberships}

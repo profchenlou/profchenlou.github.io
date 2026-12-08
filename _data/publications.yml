@@ -2,7 +2,7 @@
 - type: chapter
   citation: Lou, C., Lin, B. X., Li, Z., Chattoraj, D., & Lee, X. Y. (In progress). In J. E. Hoewe & B. I. Sherrick (Eds), A Research Agenda in Media Psychology, Edward Elgar Publishing.
 - type: chapter
-  citation: Gangadharbatla, H., & Lou, C. (In progress).Social Media and Advertising Theory. In S. Rodgers & E. Thorson (Eds.), Advertising Theory, 3rd Edition. Taylor & Francis.
+  citation: Gangadharbatla, H., & Lou, C. (In progress). Social Media and Advertising Theory. In S. Rodgers & E. Thorson (Eds.), Advertising Theory, 3rd Edition. Taylor & Francis.
 - year: 2026
   type: chapter
   title: Follower–influencer relationships
@@ -28,7 +28,7 @@
 - year: 2026
   type: conference
   authors: Sun, M., & Lou, C.
-  citation: Sun, M., & Lou, C. (2026). Who wrote this post? Examining consumer responses to AI-generated influencer-sponsored content. Paper presented at the 2026 American Academy of Advertising (AAA) annual confernce, Austin, TX.
+  citation: Sun, M., & Lou, C. (2026). Who wrote this post? Examining consumer responses to AI-generated influencer-sponsored content. Paper presented at the 2026 American Academy of Advertising (AAA) annual conference, Austin, TX.
 - year: 2026
   type: conference
   authors: Gu, R., & Lou, C.
@@ -40,11 +40,11 @@
 - year: 2026
   type: conference
   authors: Ong, D., Lim, S. A., Sun, M., Li, Z., & Lou, C.
-  citation: 'Ong, D., Lim, S. A., Sun, M., Li, Z., & Lou, C. (2026). AI vs. human touch: How source disclosure and lanaguage cues in online review summaries shape consumer resposnes? Paper accepted at the 2026 AEJMC annual conference, New Orleans, Louisiana.'
+  citation: 'Ong, D., Lim, S. A., Sun, M., Li, Z., & Lou, C. (2026). AI vs. human touch: How source disclosure and language cues in online review summaries shape consumer responses? Paper accepted at the 2026 AEJMC annual conference, New Orleans, Louisiana.'
 - year: 2026
   type: conference
   authors: Lou, C., Zhou, X., & Ai, P.
-  citation: 'Lou, C., Zhou, X., & Ai, P. (2026). From Crush to Connection: Scale Development and Validation of Trans-Parasocial Relationships in Influencer Advertising. Presented at the Internatoinal Conference on Advertising Research. Hong Kong Baptist University.'
+  citation: 'Lou, C., Zhou, X., & Ai, P. (2026). From Crush to Connection: Scale Development and Validation of Trans-Parasocial Relationships in Influencer Advertising. Presented at the International Conference on Advertising Research. Hong Kong Baptist University.'
 - year: 2026
   type: journal
   title: "#GrannyGoals: the appeal of granfluencers and their strategies for branding and sponsorship"
@@ -77,16 +77,21 @@
   doi: 10.1080/00913367.2026.2652377
 - year: 2026
   type: journal
+  title: 'Into the blackbox: Laypeople’s folk theories about GAI chatbots'
+  authors: Li, Z., Kim, N., & Lou, C.
+  venue: Big Data & Society
+- year: 2026
+  type: journal
   title: 'Persuasion knowledge in algorithmically curated advertising on social media: insights from TikTok’s for you page'
   authors: Kang, H., Lou, C., Tan, M., & Win, Y. T.
   venue: International Journal of Advertising
   pages: 1-21
   doi: 10.1080/02650487.2026.2679840
-- year: 2025
-  type: chapter
-  authors: Lou, C., & Huang, J.
-  citation: 'Lou, C., & Huang, J. (2025). Catalysts of consumer behavior: Tracing the evoluation of sources of influence. De Gruyter Handbook of Media Psychology, 15, 311.'
-  doi: 10.1515/9783111292144-028
+- year: 2026
+  type: journal
+  title: 'Thematic Framing, Geographic Location, and Temporal Patterns in Depression Discourse on a Chinese Lifestyle Platform: Computational Analysis Using LDA and Sentiment Analysis'
+  authors: Kong, J., Lou, C., & Wang, W.
+  venue: JMIR Formative Research
 - year: 2025
   type: chapter
   title: 'Catalysts of Consumer Behavior: Tracing the Evolution of Sources of Influence'
@@ -114,19 +119,19 @@
 - year: 2025
   type: conference
   authors: Zhou, X., Lou, C., & Huang, X.
-  citation: 'Zhou, X., Lou, C., & Huang, X. (2025). Emotion Expression in Online Brand Activism: Gender Stereotyping, Political Ideology, and Pathways to Persuasion. Paper accepted the 2025 American Academy of Advertising (AAA) annual confernce, Pittsburgh, PA.'
+  citation: 'Zhou, X., Lou, C., & Huang, X. (2025). Emotion Expression in Online Brand Activism: Gender Stereotyping, Political Ideology, and Pathways to Persuasion. Paper accepted at the 2025 American Academy of Advertising (AAA) annual conference, Pittsburgh, PA.'
 - year: 2025
   type: conference
   authors: Lou, C., Zhou, X., & Ai, P.
-  citation: 'Lou, C., Zhou, X., & Ai, P. (2025). Assessing social media influencers’ impact: Validating a three-factor model of trans-parasocial relation. Paper accepted at the 2025 American Academy of Advertising (AAA) annual confernce, Pittsburgh, PA.'
+  citation: 'Lou, C., Zhou, X., & Ai, P. (2025). Assessing social media influencers’ impact: Validating a three-factor model of trans-parasocial relation. Paper accepted at the 2025 American Academy of Advertising (AAA) annual conference, Pittsburgh, PA.'
 - year: 2025
   type: conference
   authors: Kong, J., & Lou, C.
-  citation: 'Kong, J., & Lou, C. (2025). Beyond persuasion knowledge: Exploring visual cues through the lens of self-concep. Paper presented at the 2025 the 22nd International Conference on Research in Advertising (ICORIA), Greece.'
+  citation: 'Kong, J., & Lou, C. (2025). Beyond persuasion knowledge: Exploring visual cues through the lens of self-concept. Paper presented at the 2025 the 22nd International Conference on Research in Advertising (ICORIA), Greece.'
 - year: 2025
   type: conference
   authors: Kang, H., Lou, C., Tan, L. S. M., & Yupar Tin Win
-  citation: 'Kang, H., Lou, C., Tan, L. S. M., & Yupar Tin Win (2025). Ads on my TikTok FYP: How advertising contexs shaped by user-algorithm interactions influence consumer behavior. Paper presented at the 2025 AEJMC annual conference, San Francisco, CA.'
+  citation: 'Kang, H., Lou, C., Tan, L. S. M., & Yupar Tin Win (2025). Ads on my TikTok FYP: How advertising contexts shaped by user-algorithm interactions influence consumer behavior. Paper presented at the 2025 AEJMC annual conference, San Francisco, CA.'
 - year: 2025
   type: conference
   authors: Lou, C., Zhou, X., Tandoc, E., Chen, T., Lim, E., & Chattoraj, D.
@@ -134,7 +139,7 @@
 - year: 2025
   type: conference
   authors: Sun, Y., Lou, C., Wang Y., & Yang Q.
-  citation: 'Sun, Y., Lou, C., Wang Y., & Yang Q. (2025). When activism beocmes artificial: Examining the effects of AI on brand activism. Paper accepted at 2025 American Academy of Advertising (AAA) annual confernce, Pittsburgh, PA.'
+  citation: 'Sun, Y., Lou, C., Wang Y., & Yang Q. (2025). When activism becomes artificial: Examining the effects of AI on brand activism. Paper accepted at 2025 American Academy of Advertising (AAA) annual conference, Pittsburgh, PA.'
 - year: 2025
   type: conference
   authors: Li, Z., Kim, N., & Lou, C.
@@ -189,16 +194,6 @@
   pages: 1895-1927
   doi: 10.1080/02650487.2025.2576361
   cited_by: 4
-- year: 2024
-  type: chapter
-  authors: "##^ Lou, C., Tan, H., & Lim, J."
-  citation: "##^ Lou, C., Tan, H., & Lim, J. (2024). Being an influencer. In Kanako Taku & Todd K. Shackelford (eds), pp 365-378. The Routledge International Handbook of Changes in Human Perceptions and Behaviors. Routledge. [Tier 1]"
-  doi: 10.4324/9781003316602-26
-- year: 2024
-  type: chapter
-  authors: "#^ Lou, C., & Jin, S. V."
-  citation: "#^ Lou, C., & Jin, S. V. (2024). Charting new waters in influencer advertising: Summary of recent inquires. Invited Editorial for a special issue in the Journal of Interactive Advertising, 24 (2), 103-106. [IF = 7.10] [SCImago Q1]"
-  doi: 10.1080/15252019.2024.2330254
 - year: 2024
   type: chapter
   title: Being an Influencer
@@ -274,7 +269,7 @@
 - year: 2024
   type: journal
   title: What else is new about social media influencers? Uncovering their relation and content strategies, and the downsides of being famous
-  authors: Lou., C., & Zhou, X.
+  authors: Lou, C., & Zhou, X.
   venue: Frontiers in Psychology
   doi: 10.3389/fpsyg.2024.1437384
   cited_by: 37
@@ -309,7 +304,7 @@
 - year: 2023
   type: journal
   title: Do cultural orientations moderate the effect of online review features on review helpfulness? A case study of online movie reviews
-  authors: Kong, J., & Lou. C.
+  authors: Kong, J., & Lou, C.
   venue: Journal of Retailing and Consumer Services
   pages: '103374'
   doi: 10.1016/j.jretconser.2023.103374
@@ -362,19 +357,19 @@
 - year: 2022
   type: conference
   authors: Zhou, X., Lou, C., & Huang, X.
-  citation: 'Zhou, X., Lou, C., & Huang, X. (2022). When Shopping Meets Streaming: How Streamer Characteristics and Platform Affordances Affect Consumer Purchases in Live Streaming E-Commerce. Paper presented at the One World, One Network‽,International Communication Association (ICA), Paris, France, 28 May. [Tier 1]'
+  citation: 'Zhou, X., Lou, C., & Huang, X. (2022). When Shopping Meets Streaming: How Streamer Characteristics and Platform Affordances Affect Consumer Purchases in Live Streaming E-Commerce. Paper presented at the One World, One Network‽,International Communication Association (ICA), Paris, France, 28 May.'
 - year: 2022
   type: conference
   authors: Kang, H., & Lou, C.
-  citation: 'Kang, H., & Lou, C. (2022). AI Agency vs. Human Agency: Understanding Human-AI Interactions on TikTok and Their Implications on User Experience. Paper presented at the One World, One Network‽, International Communication Association (ICA), Paris, France, 30 May. [Tier 1]'
+  citation: 'Kang, H., & Lou, C. (2022). AI Agency vs. Human Agency: Understanding Human-AI Interactions on TikTok and Their Implications on User Experience. Paper presented at the One World, One Network‽, International Communication Association (ICA), Paris, France, 30 May.'
 - year: 2022
   type: conference
   authors: Zhou, X., Lou, C., Huang, X.
-  citation: 'Zhou, X., Lou, C., Huang, X. (2022). Crafting Brand Manifesto with Monochrome: The Interplay Between Color and Regulatory Focus in Brand Activism Advertising. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), Detroit, MI, 3 Aug. [Tier 1].'
+  citation: 'Zhou, X., Lou, C., Huang, X. (2022). Crafting Brand Manifesto with Monochrome: The Interplay Between Color and Regulatory Focus in Brand Activism Advertising. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), Detroit, MI, 3 Aug..'
 - year: 2022
   type: conference
   authors: Goh, E., Tan H., Yap X., Zhang X., & Lou, C.
-  citation: 'Goh, E., Tan H., Yap X., Zhang X., & Lou, C. (2022). Brand Activism: Investigating Consumers’ Perceptions of Characteristics, Authenticity and Effectiveness. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), Detroit, MI, 4 Aug. [Tier 1]'
+  citation: 'Goh, E., Tan H., Yap X., Zhang X., & Lou, C. (2022). Brand Activism: Investigating Consumers’ Perceptions of Characteristics, Authenticity and Effectiveness. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), Detroit, MI, 4 Aug.'
 - year: 2022
   type: journal
   title: 'A new era of influencer marketing: Lessons from Recent Inquires and Thoughts on Future Directions'
@@ -384,13 +379,6 @@
   doi: 10.1080/02650487.2022.2031729
   cited_by: 125
   highly_cited: true
-- year: 2022
-  type: journal
-  title: 'AI Agency vs. Human Agency: Understanding Human-AI Interactions on TikTok and Their Implications on User Experience'
-  authors: Kang, H., & Lou, C.
-  venue: Journal of Computer-Mediated Communication
-  status: published
-  doi: 10.1093/jcmc/zmac014
 - year: 2022
   type: journal
   title: 'AI agency vs. human agency: understanding human–AI interactions on TikTok and their implications for user engagement'
@@ -442,21 +430,14 @@
   doi: 10.1080/02650487.2022.2137318
   cited_by: 183
   highly_cited: true
-- year: 2022
-  type: journal
-  title: 'Understanding the Impact of Negative Follower Comments on the Persuasiveness of Sponsored Instagram Posts: The Moderating Role of Influencer Response Strategies'
-  authors: Hudders, L., Lou, C., & de Brabandere, M.
-  venue: International Journal of Advertising
-  status: published
-  doi: 10.1080/02650487.2021.1963554
 - year: 2021
   type: conference
   authors: Yang, T., Lou, C., & Tandoc, E. C.
-  citation: 'Yang, T., Lou, C., & Tandoc, E. C. (2021). Realistic skin vs. Flawless skin: An investigation of the appeal of retouch-free advertising. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), virtual conference, 5 Aug. [Tier 1]'
+  citation: 'Yang, T., Lou, C., & Tandoc, E. C. (2021). Realistic skin vs. Flawless skin: An investigation of the appeal of retouch-free advertising. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), virtual conference, 5 Aug.'
 - year: 2021
   type: conference
   authors: Kiew, S. T., Phua, Z., Ong, J. E., Lee, T. Y., & Lou, C.
-  citation: Kiew, S. T., Phua, Z., Ong, J. E., Lee, T. Y., & Lou, C. (2021). Investigating the marketing effectiveness of virtual influencers. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), virtual conference, 6 Aug. [Tier 1]
+  citation: Kiew, S. T., Phua, Z., Ong, J. E., Lee, T. Y., & Lou, C. (2021). Investigating the marketing effectiveness of virtual influencers. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), virtual conference, 6 Aug.
 - year: 2021
   type: journal
   title: 'Bots vs. humans: how schema congruity, contingency-based interactivity, and sympathy influence consumer perceptions and patronage intentions'
@@ -507,29 +488,22 @@
   pages: 934-952
   doi: 10.1080/1461670x.2021.1906299
   cited_by: 66
-- year: 2021
-  type: journal
-  title: Which Model Looks Most Like Me? Explicating the impact of Body Image Advertisements on Female Consumer Well-Being and Consumption Behavior across Brand Categories
-  authors: Lou, C., & Tse, C. H.
-  venue: International Journal of Advertising
-  status: published
-  doi: 10.1080/02650487.2020.1822059
 - year: 2020
   type: conference
   authors: Xie, Q., & Lou, C.
-  citation: 'Xie, Q., & Lou, C. (2020). Deconstructing luxury content marketing on YouTube: the roles of content values in brand prestige brand exclusivity, customer intimacy, and brand loyalty. Paper presented at the Open Communication, International Communication Association (ICA), virtual convention, 21-26 May. [Tier 1]'
+  citation: 'Xie, Q., & Lou, C. (2020). Deconstructing luxury content marketing on YouTube: the roles of content values in brand prestige brand exclusivity, customer intimacy, and brand loyalty. Paper presented at the Open Communication, International Communication Association (ICA), virtual convention, 21-26 May.'
 - year: 2020
   type: conference
   authors: Lou, C., & Xie, Q.
-  citation: Lou, C., & Xie, Q. (2020). Something Social, Something Entertaining? Maximizing the Value of Digital Content Marketing in Brand Experience and Brand Loyalty. Paper presented at the American Academy of Advertising (AAA), virtual conference, 26-29 March [Tier 1]
+  citation: Lou, C., & Xie, Q. (2020). Something Social, Something Entertaining? Maximizing the Value of Digital Content Marketing in Brand Experience and Brand Loyalty. Paper presented at the American Academy of Advertising (AAA), virtual conference, 26-29 March
 - year: 2020
   type: conference
   authors: Lou, C., & Kim, H.
-  citation: 'Lou, C., & Kim, H. (2020). YouTubers and Instagrammers are my best friends: Explicating the roles of influencer content, credibility, and parental mediation in adolescents’ parasocial relationship, materialism, and purchase intentions. Paper presented at the Open Communication, International Communication Association (ICA), virtual convention, 21-26 May. [Tier 1]'
+  citation: 'Lou, C., & Kim, H. (2020). YouTubers and Instagrammers are my best friends: Explicating the roles of influencer content, credibility, and parental mediation in adolescents’ parasocial relationship, materialism, and purchase intentions. Paper presented at the Open Communication, International Communication Association (ICA), virtual convention, 21-26 May.'
 - year: 2020
   type: conference
   authors: Feng, Y., & Lou, C.
-  citation: 'Feng, Y., & Lou, C. (2020). Consumer responses to sponsored posts on Instagram: The roles of selfie, account verification, and valence of caption. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), virtual conference, 9 Aug. [Tier 1]'
+  citation: 'Feng, Y., & Lou, C. (2020). Consumer responses to sponsored posts on Instagram: The roles of selfie, account verification, and valence of caption. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), virtual conference, 9 Aug.'
 - year: 2020
   type: journal
   title: A Sponsorship Disclosure is Not Enough? How Advertising Literacy Intervention Affects Consumer Reactions to Sponsored Influencer Posts
@@ -573,13 +547,6 @@
   cited_by: 4
 - year: 2020
   type: journal
-  title: 'Opportunities and challenges: Professional development programming in media & communication education'
-  authors: Crawford, J., Boyles, J., Hernandez, T., Lou, C., Cheng, H., & Perlmutter D.
-  venue: Journalism and Mass Communication Educator
-  status: published
-  doi: 10.1177/1077695820926835
-- year: 2020
-  type: journal
   title: Something social, something entertaining? How digital content marketing augments consumer experience and brand loyalty
   authors: Lou, C., & Xie, Q.
   venue: International Journal of Advertising
@@ -606,15 +573,15 @@
 - year: 2019
   type: conference
   authors: Lou, C., & Ju, I.
-  citation: 'Lou, C., & Ju, I. (2019). “Normal-Sized” Models Do Sell: An Investigation from the User-Imagery Perspective. Paper presented at the American Academy of Advertising (AAA), Dallas, TX, 28-31 March. [Tier 1]'
+  citation: 'Lou, C., & Ju, I. (2019). “Normal-Sized” Models Do Sell: An Investigation from the User-Imagery Perspective. Paper presented at the American Academy of Advertising (AAA), Dallas, TX, 28-31 March.'
 - year: 2019
   type: conference
   authors: Tandoc, E. C., Lou, C. & Oh, K.
-  citation: Tandoc, E. C., Lou, C. & Oh, K. (2019). Making You Green with Envy? How Facebook Use Can Make You Feel Blue". Paper presented at the Communication Beyond Boarders, International Communication Association (ICA), Washington DC, 25 May. [Tier 1]
+  citation: Tandoc, E. C., Lou, C. & Oh, K. (2019). Making You Green with Envy? How Facebook Use Can Make You Feel Blue". Paper presented at the Communication Beyond Boarders, International Communication Association (ICA), Washington DC, 25 May.
 - year: 2019
   type: conference
   authors: Ju, I., & Lou, C.
-  citation: 'Ju, I., & Lou, C. (2019). Influencer Marketing: Relationship Norm Moderates the Effect of Influencer-Product Congruence on Social Media. Paper presented at the American Academy of Advertising (AAA), Dallas, TX, 28-31 March. [Tier 1]'
+  citation: 'Ju, I., & Lou, C. (2019). Influencer Marketing: Relationship Norm Moderates the Effect of Influencer-Product Congruence on Social Media. Paper presented at the American Academy of Advertising (AAA), Dallas, TX, 28-31 March.'
 - year: 2019
   type: journal
   title: Does non-hard-sell content really work? Leveraging the value of branded content marketing in brand building
@@ -675,19 +642,19 @@
 - year: 2018
   type: conference
   authors: Lou, C., & Feng, Y.
-  citation: 'Lou, C., & Feng, Y. (2018). With or Without “#sponsored” in Influencer Marketing: How an Advertising Literacy Intervention Can Help Mitigate Advertising effects. Paper presented at the Voices, International Communication Association (ICA), Prague, 27 May. [Tier 1]'
+  citation: 'Lou, C., & Feng, Y. (2018). With or Without “#sponsored” in Influencer Marketing: How an Advertising Literacy Intervention Can Help Mitigate Advertising effects. Paper presented at the Voices, International Communication Association (ICA), Prague, 27 May.'
 - year: 2018
   type: conference
   authors: Lou, C., Marsoof, A., & Chee, K.
-  citation: Lou, C., Marsoof, A., & Chee, K. (2018). The effects of plain cigarette packaging on Singaporeans’ brand attitudes, demand for cigarettes, and visual attention to the warning. Paper presented at the Voices, International Communication Association (ICA), Prague, 28 May. [Tier 1]
+  citation: Lou, C., Marsoof, A., & Chee, K. (2018). The effects of plain cigarette packaging on Singaporeans’ brand attitudes, demand for cigarettes, and visual attention to the warning. Paper presented at the Voices, International Communication Association (ICA), Prague, 28 May.
 - year: 2018
   type: conference
   authors: Lou, C., & Yuan, S.
-  citation: 'Lou, C., & Yuan, S. (2018). Understanding Social Media Influencer Marketing and Its Influence on Consumer Behavior: A Theoretical Framework and Empirical Evidence. Paper presented at the American Academy of Advertising (AAA), New York, NY, 22-25 March. [Tier 1]'
+  citation: 'Lou, C., & Yuan, S. (2018). Understanding Social Media Influencer Marketing and Its Influence on Consumer Behavior: A Theoretical Framework and Empirical Evidence. Paper presented at the American Academy of Advertising (AAA), New York, NY, 22-25 March.'
 - year: 2018
   type: conference
   authors: Lou, C., Tan, S., & Chen, X.
-  citation: 'Lou, C., Tan, S., & Chen, X. (2018). Mining Influencer Marketing Messages: Investigating Consumer Responses to Brand- vs. Influencer-Generated ads. Paper presented at the American Academy of Advertising (AAA), New York, NY, 22-25 March. [Tier 1]'
+  citation: 'Lou, C., Tan, S., & Chen, X. (2018). Mining Influencer Marketing Messages: Investigating Consumer Responses to Brand- vs. Influencer-Generated ads. Paper presented at the American Academy of Advertising (AAA), New York, NY, 22-25 March.'
 - year: 2018
   type: journal
   title: 'Pathways to Virality: Psychophysiological Responses Preceding Likes,Shares, Comments, and Status Updates on Facebook'
@@ -708,11 +675,11 @@
 - year: 2017
   type: conference
   authors: Lou, C., & Alhabash, S.
-  citation: 'Lou, C., & Alhabash, S. (2017). Effects of Conspicuity and Integration of Warning Messages in Instagram Alcohol Ads: Providing Strategic Solution that Balances Between Persuasion and Reactance among Underage Youth. Paper presented at the Interventions: Communication Research and Practice, International Communication Association (ICA), San Diego, 28 May. [Tier 1]'
+  citation: 'Lou, C., & Alhabash, S. (2017). Effects of Conspicuity and Integration of Warning Messages in Instagram Alcohol Ads: Providing Strategic Solution that Balances Between Persuasion and Reactance among Underage Youth. Paper presented at the Interventions: Communication Research and Practice, International Communication Association (ICA), San Diego, 28 May.'
 - year: 2017
   type: conference
   authors: Almutairi, N., Kim, W., Lou, C.
-  citation: 'Almutairi, N., Kim, W., Lou, C. (2017). Psychophysiological Responses Preceding Likes, Shares, Comments, and Status Updates on Facebook. Paper presented at the Interventions: Communication Research and Practice, International Communication Association (ICA), San Diego, 28 May. [Tier 1]'
+  citation: 'Almutairi, N., Kim, W., Lou, C. (2017). Psychophysiological Responses Preceding Likes, Shares, Comments, and Status Updates on Facebook. Paper presented at the Interventions: Communication Research and Practice, International Communication Association (ICA), San Diego, 28 May.'
 - year: 2017
   type: journal
   title: 'Understanding Non-Profit and For-Profit Social Marketing on Social Media: The Case of Anti-Texting While Driving'
@@ -724,7 +691,7 @@
 - year: 2016
   type: conference
   authors: Lou, C., & Alhabash, S.
-  citation: 'Lou, C., & Alhabash, S. (2016). It’s not about who says it, it is about whether they should say it: Effects of source type and congruence on persuasiveness of anti-texting while driving PSAs on Facebook. Paper presented at the Communicating with Power, International Communication Association (ICA), Fukuoka, Japan, 10 June. [Tier 1]'
+  citation: 'Lou, C., & Alhabash, S. (2016). It’s not about who says it, it is about whether they should say it: Effects of source type and congruence on persuasiveness of anti-texting while driving PSAs on Facebook. Paper presented at the Communicating with Power, International Communication Association (ICA), Fukuoka, Japan, 10 June.'
 - year: 2016
   type: journal
   title: Does being a jerk work? Examining the effect of aggressive risk communication in the context of science blogs
@@ -749,6 +716,11 @@
   pages: 44-58
   doi: 10.1080/15252019.2016.1160330
   cited_by: 44
+- year: 2016
+  type: thesis
+  title: 'Effects of Conspicuity and Integration of Warning Messages in Social Media Alcohol Ads: Balancing between Persuasion and Reactance among Underage Youth'
+  authors: Chen Lou
+  venue: Michigan State University (PhD dissertation)
 - year: 2015
   type: chapter
   title: Presence or Absence of Unit Price Display and Its Influence on Snack Food Choices
@@ -760,39 +732,39 @@
 - year: 2015
   type: conference
   authors: Lou, C.
-  citation: 'Lou, C. (2015). Visual attention to Anti-drunk driving PSAs with different emotionality: Explicating how messages’ emotionality affects “seeing” and “believing.” Paper presented at the Communication Across the Life Span, International Communication Association (ICA), San Juan, Puerto Rico, 25 May. [Tier 1]'
+  citation: 'Lou, C. (2015). Visual attention to Anti-drunk driving PSAs with different emotionality: Explicating how messages’ emotionality affects “seeing” and “believing.” Paper presented at the Communication Across the Life Span, International Communication Association (ICA), San Juan, Puerto Rico, 25 May.'
 - year: 2015
   type: conference
   authors: Lou, C., & Alhabash, S.
-  citation: 'Lou, C., & Alhabash, S. (2015). The Link Between Affect and Behavioral Intention: How Emotions Elicited by Social Marketing Messages of Anti-drunk Driving on Social media Influence Cognition and Conation. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), San Francisco, CA, 6-9 Aug. [Tier 1]'
+  citation: 'Lou, C., & Alhabash, S. (2015). The Link Between Affect and Behavioral Intention: How Emotions Elicited by Social Marketing Messages of Anti-drunk Driving on Social media Influence Cognition and Conation. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), San Francisco, CA, 6-9 Aug.'
 - year: 2015
   type: conference
   authors: Lou, C.
-  citation: 'Lou, C. (2015). The effectiveness of anti-drug public service announcements on cognitive processing and behavioral intention: A systematic review of current research. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), San Francisco, CA, 6-9 Aug. [Tier 1]'
+  citation: 'Lou, C. (2015). The effectiveness of anti-drug public service announcements on cognitive processing and behavioral intention: A systematic review of current research. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), San Francisco, CA, 6-9 Aug.'
 - year: 2015
   type: conference
   authors: Lou, C., & Li, K.
-  citation: 'Lou, C., & Li, K. (2015). Being More Attractive or Outgoing on Facebook?: Modeling How Self-presentation and Personality on Facebook Affect Social Capital. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), San Francisco, CA, 6-9 Aug. [Tier 1]'
+  citation: 'Lou, C., & Li, K. (2015). Being More Attractive or Outgoing on Facebook?: Modeling How Self-presentation and Personality on Facebook Affect Social Capital. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), San Francisco, CA, 6-9 Aug.'
 - year: 2015
   type: conference
   authors: Kim, W., & Lou, C.
-  citation: 'Kim, W., & Lou, C. (2015). Friend''s Tagging You on Facebook: Examining How Individual Traits Affect Consumers’ Reaction to Electronic-Word-of-Mouth and Social Media Metrics. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), San Francisco, CA, 6-9 Aug. [Tier 1]'
+  citation: 'Kim, W., & Lou, C. (2015). Friend''s Tagging You on Facebook: Examining How Individual Traits Affect Consumers’ Reaction to Electronic-Word-of-Mouth and Social Media Metrics. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), San Francisco, CA, 6-9 Aug.'
 - year: 2015
   type: conference
   authors: Alhabash, S., Cash, S., Cunningham, C., & Lou, C.
-  citation: Alhabash, S., Cash, S., Cunningham, C., & Lou, C. (2015). How much is your Facebook account worth? The monetary value of Facebook as a function of its uses and gratifications using the second-price auction technique. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), San Francisco, CA, 6-9 Aug. [Tier 1]
+  citation: Alhabash, S., Cash, S., Cunningham, C., & Lou, C. (2015). How much is your Facebook account worth? The monetary value of Facebook as a function of its uses and gratifications using the second-price auction technique. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), San Francisco, CA, 6-9 Aug.
 - year: 2015
   type: conference
   authors: Al-Riyami, A., Almutairi, N., Eisele, M., Johnson, E., Kim, W., Lou, C., & Alhabash, S.
-  citation: Al-Riyami, A., Almutairi, N., Eisele, M., Johnson, E., Kim, W., Lou, C., & Alhabash, S. (2015). Psychophysiological responses to likes, shares, comments, and status updates on Facebook. Paper presented at the Society for Psychophysiological Researh (SPR), Seattle, WA, 30 Sept.
+  citation: Al-Riyami, A., Almutairi, N., Eisele, M., Johnson, E., Kim, W., Lou, C., & Alhabash, S. (2015). Psychophysiological responses to likes, shares, comments, and status updates on Facebook. Paper presented at the Society for Psychophysiological Research (SPR), Seattle, WA, 30 Sept.
 - year: 2015
   type: conference
   authors: Kim, W., Lou, C., Peng, W., & Tang, L.
-  citation: 'Kim, W., Lou, C., Peng, W., & Tang, L. (2015). Dual Processing of Information in Social Media: Interaction Effects of Outcome Involvement with Argument Quality and the Group Identity Heuristic. Paper presented at the Communication Across the Life Span, International Communication Association (ICA), San Juan, Puerto Rico, 24 May. [Tier 1]'
+  citation: 'Kim, W., Lou, C., Peng, W., & Tang, L. (2015). Dual Processing of Information in Social Media: Interaction Effects of Outcome Involvement with Argument Quality and the Group Identity Heuristic. Paper presented at the Communication Across the Life Span, International Communication Association (ICA), San Juan, Puerto Rico, 24 May.'
 - year: 2015
   type: conference
   authors: Alhabash, S., McAlister, A. R., Kim, W., Lou, C., Cunningham, C., Quilliam, E. T., & Richards, J. I.
-  citation: Alhabash, S., McAlister, A. R., Kim, W., Lou, C., Cunningham, C., Quilliam, E. T., & Richards, J. I. (2015). Saw it on Facebook, drank it at the bar! Effects of exposure to Facebook alcohol ads on alcohol consumption. Paper presented at the Communication Across the Life Span, International Communication Association (ICA), San Juan, Puerto Rico, 23 May. [Tier 1]
+  citation: Alhabash, S., McAlister, A. R., Kim, W., Lou, C., Cunningham, C., Quilliam, E. T., & Richards, J. I. (2015). Saw it on Facebook, drank it at the bar! Effects of exposure to Facebook alcohol ads on alcohol consumption. Paper presented at the Communication Across the Life Span, International Communication Association (ICA), San Juan, Puerto Rico, 23 May.
 - year: 2015
   type: journal
   title: 'Alcohol''s Getting a Bit More Social: When Alcohol Marketing Messages on Facebook Increase Young Adults’ Intentions to Imbibe'
@@ -819,23 +791,23 @@
 - year: 2014
   type: conference
   authors: Lou, C., & Alhabash, S.
-  citation: 'Lou, C., & Alhabash, S. (2014). Beyond gory or happy sensation on Facebook: Effects of emotionality in anti-drunk driving PSAs on college students’ drunk-driving attitudes and behavioral intention. Paper presented at the Association for Education in Journalism and Mass Communication Conference (AEJMC), Montreal, Canada, 6-9 Aug. [Tier 1]'
+  citation: 'Lou, C., & Alhabash, S. (2014). Beyond gory or happy sensation on Facebook: Effects of emotionality in anti-drunk driving PSAs on college students’ drunk-driving attitudes and behavioral intention. Paper presented at the Association for Education in Journalism and Mass Communication Conference (AEJMC), Montreal, Canada, 6-9 Aug.'
 - year: 2014
   type: conference
   authors: Lou, C., Pradnya, J., & Joo, E.
-  citation: 'Lou, C., Pradnya, J., & Joo, E. (2014). Anonymous vs. non-anonymous online comments: the effect of comments’ visual anonymity and valence on consumers’ attitude and purchase intention. Paper presented at the Association for Education in Journalism and Mass Communication Conference (AEJMC), Montreal, Canada, 6-9 Aug. [Tier 1]'
+  citation: 'Lou, C., Pradnya, J., & Joo, E. (2014). Anonymous vs. non-anonymous online comments: the effect of comments’ visual anonymity and valence on consumers’ attitude and purchase intention. Paper presented at the Association for Education in Journalism and Mass Communication Conference (AEJMC), Montreal, Canada, 6-9 Aug.'
 - year: 2014
   type: conference
   authors: Alhabash, S., Quilliam, E. T., McAlister, A. R., Lou, C., & Richards, J. I.
-  citation: 'Alhabash, S., Quilliam, E. T., McAlister, A. R., Lou, C., & Richards, J. I. (2014). Is it me or is it just virality?: How motivational reactivity, attitudes, and viral behavioral intentions for alcohol marketing messages on Facebook predict drinking intentions. Paper presented at the American Academy of Advertising (AAA), Atlanta, GA, 27-30 March. [Tier 1]'
+  citation: 'Alhabash, S., Quilliam, E. T., McAlister, A. R., Lou, C., & Richards, J. I. (2014). Is it me or is it just virality?: How motivational reactivity, attitudes, and viral behavioral intentions for alcohol marketing messages on Facebook predict drinking intentions. Paper presented at the American Academy of Advertising (AAA), Atlanta, GA, 27-30 March.'
 - year: 2014
   type: conference
   authors: Besley, J., Oh, H. J., Khan, L., & Lou, C.
-  citation: Besley, J., Oh, H. J., Khan, L., & Lou, C. (2014). Testing the impact of aggressive communication in the context of health and environmental risk. Paper presented at the Communication and the Good Life, International Communication Association (ICA), Seattle, 25 May. [Tier 1]
+  citation: Besley, J., Oh, H. J., Khan, L., & Lou, C. (2014). Testing the impact of aggressive communication in the context of health and environmental risk. Paper presented at the Communication and the Good Life, International Communication Association (ICA), Seattle, 25 May.
 - year: 2014
   type: conference
   authors: Alhabash, S., McAlister, A. R., Lou, C., & Hagerstrom, A.
-  citation: 'Alhabash, S., McAlister, A. R., Lou, C., & Hagerstrom, A. (2014). From clicks to behaviors: The mediating effect of viral behavioral intention on the relationship between attitudes and offline behavioral intentions. Paper presented at the Association for Education in Journalism and Mass Communication Conference (AEJMC), Montreal, Canada, 6-9 Aug. [Tier 1]'
+  citation: 'Alhabash, S., McAlister, A. R., Lou, C., & Hagerstrom, A. (2014). From clicks to behaviors: The mediating effect of viral behavioral intention on the relationship between attitudes and offline behavioral intentions. Paper presented at the Association for Education in Journalism and Mass Communication Conference (AEJMC), Montreal, Canada, 6-9 Aug.'
 - year: 2014
   type: conference
   authors: Cash, S. B., McAlister, A. R., & Lou, C.
@@ -847,7 +819,7 @@
 - year: 2013
   type: conference
   authors: Lou, C., Wagner, C. B., & Joo, E.
-  citation: 'Lou, C., Wagner, C. B., & Joo, E. (2013). The Moderating Role of Prior Knowledge in Framing Effects: An Experimental Study of Responses to Valenced Frames. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), Washington, DC, 8-11 Aug [Tier 1]'
+  citation: 'Lou, C., Wagner, C. B., & Joo, E. (2013). The Moderating Role of Prior Knowledge in Framing Effects: An Experimental Study of Responses to Valenced Frames. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), Washington, DC, 8-11 Aug'
 - year: 2013
   type: conference
   authors: McAlister, A., Kim, S., & Lou, C.
@@ -862,7 +834,7 @@
 - year: 2011
   type: conference
   authors: Lou, C.
-  citation: 'Lou, C. (2011). HIV/AIDS coverage in Chinese media: A case study of the “girl with AIDS.” Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), St. Louis, MO, 10-13 Aug. [Tier 1]'
+  citation: 'Lou, C. (2011). HIV/AIDS coverage in Chinese media: A case study of the “girl with AIDS.” Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), St. Louis, MO, 10-13 Aug.'
 - year: 2011
   type: thesis
   title: 'News Framing of the 1984 Bhopal Gas Leak in India and the 2010 BP Oil Spill in the Gulf of Mexico: A Content Analysis'
@@ -872,4 +844,4 @@
 - year: 2010
   type: conference
   authors: Doyle, D., Lou, C., & Meyer, H.
-  citation: 'Doyle, D., Lou, C., & Meyer, H. (2010). Incremental versus impressionistic: Seeking credibility difference in online political news. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), Denver, CO, 4-7 Aug. [Tier 1]'
+  citation: 'Doyle, D., Lou, C., & Meyer, H. (2010). Incremental versus impressionistic: Seeking credibility difference in online political news. Paper presented at the Association for Education in Journalism and Mass Communication (AEJMC), Denver, CO, 4-7 Aug.'

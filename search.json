@@ -49,7 +49,7 @@ permalink: /search.json
 ,{"type":"CV","title":{{ item.degree | jsonify }},"title_zh":{{ item.degree_zh | jsonify }},"url":{{ "/cv/" | relative_url | jsonify }},"text":{{ item.institution | append: " " | append: item.period | jsonify }},"text_zh":{{ item.institution_zh | jsonify }},"summary":{{ item.institution | jsonify }},"summary_zh":{{ item.institution_zh | jsonify }}}
 {%- endfor -%}
 {%- for item in site.data.cv.appointments -%}
-,{"type":"CV","title":{{ item.role | jsonify }},"title_zh":{{ item.role_zh | jsonify }},"url":{{ "/cv/" | relative_url | jsonify }},"text":{{ item.org | jsonify }},"text_zh":{{ item.org_zh | jsonify }},"summary":{{ item.org | jsonify }},"summary_zh":{{ item.org_zh | jsonify }}}
+,{"type":"CV","title":{{ item.role | jsonify }},"title_zh":{{ item.role_zh | jsonify }},"url":{{ "/cv/" | relative_url | jsonify }},"text":{{ item.org | default: "" | jsonify }},"text_zh":{{ item.org_zh | default: "" | jsonify }},"summary":{{ item.org | default: "" | jsonify }},"summary_zh":{{ item.org_zh | default: "" | jsonify }}}
 {%- endfor -%}
 {%- for p in site.pages -%}
 {%- if p.title and p.layout == "default" and p.url != "/404.html" -%}

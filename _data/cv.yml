@@ -23,30 +23,48 @@ appointments:
   role_zh: 终身教职副教授
   org: Wee Kim Wee School of Communication and Information, Nanyang Technological University, Singapore
   org_zh: 新加坡南洋理工大学黄金辉传播与信息学院
-  period: by 2024-03 (exact start [NOT FOUND]) - present
+  period: March 2023 - present
+  period_zh: 2023 年 3 月 – 至今
+- role: Research Director, Humanities, Social Sciences and Research Communication
+  role_zh: 人文、社会科学与研究传播科研主任
+  org: Nanyang Technological University, Singapore
+  org_zh: 新加坡南洋理工大学
+  period: ""
+  period_zh: ""
 - role: Assistant Professor (Integrated Marketing Communication)
   role_zh: 整合营销传播助理教授
   org: Wee Kim Wee School of Communication and Information, NTU
   org_zh: 南洋理工大学黄金辉传播与信息学院
-  period: about 2017 - about 2023 (exact dates [NOT FOUND])
-- role: Instructor (ADV430 Social Marketing Strategy and Practice; ADV436 Promotion and Sponsorships)
-  role_zh: 课程讲师（ADV430 社会营销策略与实践；ADV436 促销与赞助）
-  org: Michigan State University, Department of Advertising and Public Relations
+  period: Jan 2017 - Feb 2023
+  period_zh: 2017 年 1 月 – 2023 年 2 月
+- role: Graduate Research/Teaching Assistant & Instructor (ADV430 Social Marketing Strategy and Practice; ADV436 Promotion and Sponsorships)
+  role_zh: 研究生科研/教学助理及讲师（ADV430 社会营销策略与实践；ADV436 促销与赞助）
+  org: Department of Advertising and Public Relations, Michigan State University
   org_zh: 密歇根州立大学广告与公共关系系
-  period: "[NOT FOUND] (during PhD, 2012-2016)"
+  period: Aug 2012 - Dec 2016
+  period_zh: 2012 年 8 月 – 2016 年 12 月
+- role: Research Assistant
+  role_zh: 研究助理
+  org: E. W. Scripps School of Journalism, Ohio University
+  org_zh: 俄亥俄大学 E. W. 斯克里普斯新闻学院
+  period: Sep 2009 - June 2010
+  period_zh: 2009 年 9 月 – 2010 年 6 月
 - role: Principal Investigator, Digital Advertising and Consumer Psychology (DACP) Lab, IN-cube
   role_zh: 数字广告与消费者心理实验室（DACP Lab，IN-cube）负责人
   org: NTU
   org_zh: 南洋理工大学
-  period:
+  period: Oct 2022 - present
+  period_zh: 2022 年 10 月 – 至今
 - role: Associate Editor, Journal of Interactive Advertising
   role_zh: 《互动广告期刊》副主编
-  org:
+  org: ""
+  org_zh: ""
   period: 2021 - present
   period_zh: 2021 年 – 至今
 - role: Associate Editor, International Journal of Advertising
   role_zh: 《国际广告学刊》副主编
-  org:
+  org: ""
+  org_zh: ""
   period: 2022 - present
   period_zh: 2022 年 – 至今
 memberships:

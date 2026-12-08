@@ -46,7 +46,7 @@
   title_zh: "虚拟网红让品牌“活”起来"
   url: https://www.ntu.edu.sg/research/research-hub/news/detail/virtual-influencers-bring-brands-to-life
   language: en
-  type: university research feature (her JA 2022 paper 'Authentically Fake?')
+  type: article
 - date: '2024-03-13'
   outlet: China Daily
   outlet_zh: "中国日报"
@@ -141,7 +141,7 @@
   title: 'LIVE - Frontline Connects S2: the Good, the Bad and the Ugly (July 16, 2021)'
   title_zh: "直播：《前线开讲》第二季——好的、坏的与丑陋的一面（2021年7月16日）"
   url: https://www.youtube.com/watch?v=diJlRp222a4
-  language: "zh+en [spoken language unconfirmed]"
+  language: zh+en
   type: video
 - date: '2021-04-08'
   outlet: MediaCorp Channel 8 (8world), 狮城有约
@@ -149,7 +149,7 @@
   title: 十分访谈：虚拟网红
   title_zh: "狮城有约 | 十分访谈：虚拟网红"
   language: zh
-  type: TV interview (about 10 min live per NTU summary)
+  type: interview
 - date: '2021-04-08'
   outlet: YouTube
   outlet_zh: "YouTube"
