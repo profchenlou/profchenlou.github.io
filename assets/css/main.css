@@ -334,7 +334,7 @@ html[data-lang="zh"] .t-zh[hidden] { display: revert !important; }
   align-items: start;
 }
 .team-person { display: grid; align-content: start; gap: 10px; padding-block: 5px 12px; border: 0; }
-.team-person__image { width: auto; height: 160px; max-width: 100%; }
+.team-person__image { width: 163px; height: 160px; max-width: 100%; object-fit: cover; }
 .team-person__details { min-width: 0; }
 .team-person__name { display: block; font-size: 1.07rem; }
 .team-person__years { display: block; }
