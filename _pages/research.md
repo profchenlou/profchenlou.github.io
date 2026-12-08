@@ -19,17 +19,6 @@ description: Chen Lou’s research on consumer psychology, advertising effects, 
 {%- assign publication_types = publication_type_list | split: "," | compact -%}
 <h2 id="publications">{% include i18n.html key="publications" %}</h2>
 
-{% include publication-summary.html categories=publication_types %}
-
-{% assign citation_metrics = site.data.metrics %}
-{% if citation_metrics.citations_by_year and citation_metrics.citations_by_year.size > 0 %}
-<details class="research-citations" open>
-  <summary>{% include t.html en="Citation history" zh="年度被引趋势" %}</summary>
-  <p>{% include t.html en="Annual citations indexed by OpenAlex for works associated with this author. The current year is partial; figures are a dated snapshot and may change as the index updates." zh="此图展示 OpenAlex 收录的该作者相关成果年度被引次数。当前年份数据尚不完整；图中数字为特定日期的快照，可能随数据库更新而变化。" %}</p>
-  {% include chart-line.html items=citation_metrics.citations_by_year lk="year" vk="value" id="research-citations-chart" title_en="Citations by year" title_zh="年度被引次数" desc_en="Annual citation counts from 2016 through 2026, with 2026 partial through December 3, 2026." desc_zh="展示 2016 至 2026 年的年度被引次数；2026 年数据截至 2026 年 12 月 3 日，尚不完整。" col1_en="Year" col1_zh="年份" col2_en="Citations" col2_zh="被引次数" table_en="View data table" table_zh="查看数据表" source=citation_metrics.source source_url=citation_metrics.url retrieved=citation_metrics.retrieved source_en="Source" source_zh="数据来源" retrieved_en="retrieved" retrieved_zh="检索日期" %}
-</details>
-{% endif %}
-
 <div class="pub-tools" role="search">
   <label class="pub-filter" for="pubFilter">
     {% include icon.html name="search" %}
