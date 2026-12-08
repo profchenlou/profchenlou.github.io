@@ -303,7 +303,7 @@ html[data-lang="zh"] .t-zh[hidden] { display: revert !important; }
   gap: 18px;
 }
 #news + .news-list { border-top: 1px solid var(--color-border); }
-.news-item__date, .news-item__desc, .media-item__meta, .team-person__years, .team-person__note,
+.news-item__date, .news-item__desc, .media-item__meta, .team-person__years, .team-person__note, .team-person__placement,
 .cv-row__when, .record-meta, .service-list__years, .meta, .research-source, .pub__links {
   color: var(--color-ink-muted);
   font-size: .9375rem;
@@ -329,16 +329,18 @@ html[data-lang="zh"] .t-zh[hidden] { display: revert !important; }
 .media-embed__frame iframe { display: block; width: 100%; height: 100%; border: 0; }
 .team-list {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 220px));
-  gap: clamp(14px, 3vw, 30px);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.5vw, 28px);
+  align-items: start;
 }
 .team-person { display: grid; align-content: start; gap: 10px; padding-block: 5px 12px; border: 0; }
-.team-person__image { width: auto; height: 160px; max-width: none; }
+.team-person__image { width: auto; height: 160px; max-width: 100%; }
 .team-person__details { min-width: 0; }
 .team-person__name { display: block; font-size: 1.07rem; }
 .team-person__years { display: block; }
-.team-person__thesis, .record-meta, .service-list__role { display: block; }
-.team-person__thesis { margin-top: 4px; }
+.team-person__thesis, .team-person__placement, .record-meta, .service-list__role { display: block; }
+.team-person__thesis { margin-top: 6px; font-size: .9375rem; line-height: 1.5; }
+.team-person__placement { margin-top: 4px; }
 .year-list > li { display: grid; gap: 12px; grid-template-columns: 72px minmax(0, 1fr); }
 .year-list .year, .course-code { font-weight: 750; color: var(--color-accent); }
 .course-list > li { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 12px; }
@@ -635,9 +637,10 @@ dialog::backdrop { background: var(--color-scrim); }
   .cv-row { flex-direction: column; gap: 2px; }
   .service-list__item { flex-direction: column; }
   .year-list > li { grid-template-columns: 50px minmax(0, 1fr); gap: 9px; }
+  .team-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @keyframes page-enter { from { opacity: .76; } to { opacity: 1; } }
-@media (max-width: 376px) { .team-list { grid-template-columns: minmax(0, 180px); } }
+@media (max-width: 376px) { .team-list { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
   @view-transition { navigation: auto; }

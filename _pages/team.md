@@ -24,6 +24,7 @@ description: Students supervised by Chen Lou.
       {% if m.co_supervisor %}<span class="team-person__note">{% include t.html en="Co-supervised" zh="共同指导" %}</span>{% endif %}
       {% if m.years %}<span class="team-person__years">{{ m.years }}</span>{% endif %}
       {% if m.thesis %}<span class="team-person__thesis">{{ m.thesis }}</span>{% endif %}
+      {% if m.placement %}<span class="team-person__placement">{{ m.placement }}</span>{% endif %}
     </div>
   </li>
 {% endfor %}
