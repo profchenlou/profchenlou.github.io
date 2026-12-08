@@ -6,7 +6,6 @@ _site/
 .claude/
 *.studio-tmp
 node_modules/
-studio/node_modules/
-studio/config.json
-studio/test-results/
-studio/.DS_Store
+studio/
+_planning/
+
