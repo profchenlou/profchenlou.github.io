@@ -1,4 +1,3 @@
-{%- capture caret -%}{% include icon.html name="chevron" %}{%- endcapture -%}
 <header class="masthead" id="page-top">
   <div class="masthead__inner">
     <a class="masthead__brand" href="{{ '/' | relative_url }}" translate="no"{% if page.url == "/" %} aria-current="page"{% endif %}>{{ site.data.author.name }}</a>
@@ -9,7 +8,7 @@
           <div class="masthead__row">
             <a class="masthead__link" href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{% include t.html en=item.title zh=item.title_zh %}</a>
             {%- if item.children %}
-            <button class="masthead__branch-toggle" type="button" aria-expanded="false" aria-controls="masthead-branch-{{ forloop.index }}" aria-label="{{ item.title | escape }} submenu" data-label-zh="{{ item.title_zh | default: item.title | escape }}子菜单">{{ caret }}</button>
+            <button class="masthead__branch-toggle" type="button" aria-expanded="false" aria-controls="masthead-branch-{{ forloop.index }}" aria-label="{{ item.title | escape }} submenu" data-label-zh="{{ item.title_zh | default: item.title | escape }}子菜单">{% include icon.html name="chevron" %}</button>
             {%- endif %}
           </div>
           {%- if item.children %}
@@ -41,7 +40,7 @@
       <li class="mobile-nav__item{% if page.url == item.url %} active{% endif %}">
         {%- if item.children %}
         <details>
-          <summary class="mobile-nav__row">{% include t.html en=item.title zh=item.title_zh %}{{ caret }}</summary>
+          <summary class="mobile-nav__row">{% include t.html en=item.title zh=item.title_zh %}{% include icon.html name="chevron" %}</summary>
           <ul class="mobile-nav__sub">
             <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{% include t.html en="Overview" zh="概览" %}</a></li>
             {%- for child in item.children %}

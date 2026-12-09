@@ -5,15 +5,15 @@ title_zh: 媒体与交流
 permalink: /engagement/
 description: Media coverage, interviews and talks by Chen Lou.
 ---
-## {% include i18n.html key="media" %} {#media}
-
-<ul class="media-list">
+<section class="page-section">
+<h2 id="media"><span class="t-en" lang="en">Media coverage</span><span class="t-zh" lang="zh-Hans" hidden>媒体报道</span></h2>
+<ul class="media-list" data-edit-list="media">
 {% for m in site.data.media %}
 {% assign video_id = "" %}
 {% if m.url contains "youtube.com/watch?v=" %}
   {% assign video_id = m.url | split: "v=" | last | split: "&" | first %}
 {% endif %}
-<li class="media-item" id="media-{{ forloop.index }}">
+<li class="media-item" data-edit-item="media" id="media-{{ forloop.index }}">
   <div class="media-item__content">
     <p class="media-item__meta">
       {% include t.html en=m.outlet zh=m.outlet_zh %} <span aria-hidden="true">·</span>
@@ -31,16 +31,28 @@ description: Media coverage, interviews and talks by Chen Lou.
 </li>
 {% endfor %}
 </ul>
+</section>
 
-## {% include i18n.html key="talks" %} {#talks}
+<section class="page-section">
+<h2 id="talks"><span class="t-en" lang="en">Talks</span><span class="t-zh" lang="zh-Hans" hidden>讲座</span></h2>
 
-{% assign kinds = "keynote,invited,panel,internal" | split: "," %}
-{% assign names = "Keynote speeches,Invited talks,Panels and pre-conferences,Talks at NTU" | split: "," %}
-{% assign names_zh = "主旨演讲,特邀演讲,专题讨论与会前会议,南洋理工大学讲座" | split: "," %}
-{% for k in kinds %}{% assign list = site.data.talks | where: "kind", k %}{% assign category_en = names[forloop.index0] %}{% assign category_zh = names_zh[forloop.index0] %}{% if list.size > 0 %}
-### {% include t.html en=category_en zh=category_zh %} {#{{ category_en | slugify }}}
-
-<ul class="dot-list">
-{% for t in list %}{% assign talk_en = t.text | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" %}{% assign talk_zh = t.text_zh | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" %}<li>{% include t.html en=talk_en zh=talk_zh %}</li>
+<h3 id="keynote-speeches"><span class="t-en" lang="en">Keynote speeches</span><span class="t-zh" lang="zh-Hans" hidden>主旨演讲</span></h3>
+<ul class="dot-list" data-edit-list="talks" data-edit-prefill='{"kind":"keynote"}'>
+{% assign list = site.data.talks | where: "kind", "keynote" %}{% for t in list %}{% assign talk_en = t.text | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" %}{% assign talk_zh = t.text_zh | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" %}<li data-edit-item="talks">{% include t.html en=talk_en zh=talk_zh %}</li>
 {% endfor %}</ul>
-{% endif %}{% endfor %}
+
+<h3 id="invited-talks"><span class="t-en" lang="en">Invited talks</span><span class="t-zh" lang="zh-Hans" hidden>特邀演讲</span></h3>
+<ul class="dot-list" data-edit-list="talks" data-edit-prefill='{"kind":"invited"}'>
+{% assign list = site.data.talks | where: "kind", "invited" %}{% for t in list %}{% assign talk_en = t.text | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" %}{% assign talk_zh = t.text_zh | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" %}<li data-edit-item="talks">{% include t.html en=talk_en zh=talk_zh %}</li>
+{% endfor %}</ul>
+
+<h3 id="panels-and-pre-conferences"><span class="t-en" lang="en">Panels and pre-conferences</span><span class="t-zh" lang="zh-Hans" hidden>专题讨论与会前会议</span></h3>
+<ul class="dot-list" data-edit-list="talks" data-edit-prefill='{"kind":"panel"}'>
+{% assign list = site.data.talks | where: "kind", "panel" %}{% for t in list %}{% assign talk_en = t.text | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" %}{% assign talk_zh = t.text_zh | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" %}<li data-edit-item="talks">{% include t.html en=talk_en zh=talk_zh %}</li>
+{% endfor %}</ul>
+
+<h3 id="talks-at-ntu"><span class="t-en" lang="en">Talks at NTU</span><span class="t-zh" lang="zh-Hans" hidden>南洋理工大学讲座</span></h3>
+<ul class="dot-list" data-edit-list="talks" data-edit-prefill='{"kind":"internal"}'>
+{% assign list = site.data.talks | where: "kind", "internal" %}{% for t in list %}{% assign talk_en = t.text | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" %}{% assign talk_zh = t.text_zh | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" %}<li data-edit-item="talks">{% include t.html en=talk_en zh=talk_zh %}</li>
+{% endfor %}</ul>
+</section>

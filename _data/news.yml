@@ -1,4 +1,4 @@
-# News. Items with an image show as a cutting card. date can be a year or a full date.
+# News (2023 onwards; older items were removed). Items with an image show as a cutting card. date can be a year or a full date.
 - date: '2026'
   title: Chair of the AEJMC Advertising Division (2026 - 2027)
   title_zh: 出任美国新闻与大众传播教育协会（AEJMC）广告分会主席（2026–2027 年）
@@ -37,19 +37,3 @@
   image: "/images/news/news-2023-ja-best-article.jpg"
   thumbnail: /images/news/news-2023-ja-best-article-thumb.webp
   image_alt: 'Award plaque: Journal of Advertising, Best Article Award, Chen Lou, 2023'
-- date: '2021'
-  title: Mary Alice Shaver Promising Professor Award
-  title_zh: 玛丽·爱丽丝·谢弗杰出青年教授奖
-  desc: Mary Alice Shaver Promising Professor Award, Chen Lou, 2021 (American Academy of Advertising).
-  desc_zh: Chen Lou 获得美国广告学会颁发的 2021 年玛丽·爱丽丝·谢弗杰出青年教授奖。
-  image: "/images/news/news-2021-shaver-award.jpg"
-  thumbnail: /images/news/news-2021-shaver-award-thumb.webp
-  image_alt: 'Award plaque: Mary Alice Shaver, Promising Professor Award, Chen Lou, 2021'
-- date: '2019'
-  title: Journal of Interactive Advertising Best Article Award
-  title_zh: 《互动广告期刊》最佳论文奖
-  desc: Journal of Interactive Advertising Best Article Award, Chen Lou & Shupei Yuan, 2019.
-  desc_zh: Chen Lou 和 Shupei Yuan 获得 2019 年《互动广告期刊》最佳论文奖。
-  image: "/images/news/news-2019-jia-best-article.jpg"
-  thumbnail: /images/news/news-2019-jia-best-article-thumb.webp
-  image_alt: 'Award plaque: Journal of Interactive Advertising, Best Article Award, Chen Lou & Shupei Yuan, 2019'

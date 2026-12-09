@@ -1,22 +1,43 @@
-{%- comment -%}Publications of one type, grouped by year. Param: type (journal | chapter | editorial | conference | thesis). _data/publications.yml is newest first.{%- endcomment -%}
+{%- comment -%}Publication cards of one type (journal | chapter | editorial), newest first as in _data/publications.yml.
+Each card: title, authors (year), venue, short summary, DOI · SSRN · PDF links, topics, and an optional figure carousel.{%- endcomment -%}
 {%- assign items = site.data.publications | where: "type", include.type -%}
-{%- assign cur = "none" -%}
+{%- assign total = items | size -%}
+<ul class="pub-list">
 {%- for p in items -%}
 {%- assign y = p.year | append: "" -%}
-{%- if y == "" -%}{%- assign y = "Forthcoming" -%}{%- endif -%}
-{%- if y != cur -%}
-{%- unless forloop.first %}</ul>{% endunless -%}
-<h4 class="pub-year" data-year="{{ y | escape }}">{% if y == "Forthcoming" %}{% include i18n.html key="forthcoming" %}{% else %}{{ y }}{% endif %}</h4>
-<ul class="pub-list">
-{%- assign cur = y -%}
-{%- endif -%}
-<li class="pub" id="pub-{{ include.type }}-{{ forloop.index }}" data-q="{{ p.title | append: ' ' | append: p.authors | append: ' ' | append: p.venue | append: ' ' | append: y | append: ' ' | append: p.citation | downcase | escape }}">
-{%- if p.citation -%}
-{{ p.citation | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" }}
-{%- else -%}
-{{ p.authors | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" | replace: "Chen Lou", "<strong>Chen Lou</strong>" }}{% if p.year %} ({{ p.year }}){% endif %}. <span class="pub__title">{{ p.title }}</span>. <span class="pub__venue">{{ p.venue }}</span>{% if p.pages %}, {{ p.pages }}{% endif %}{% if p.status %} ({{ p.status | replace: "_", " " }}){% endif %}.
-{%- endif %}
-{%- if p.doi %}<br><span class="pub__links"><a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">doi:{{ p.doi }}</a></span>{% endif %}
+<li class="pub{% if p.figures %} has-figure{% endif %}" data-edit-item="publications" id="pub-{{ include.type }}-{{ forloop.index }}" data-topics="{{ p.topics | join: ' ' }}" data-q="{{ p.title | append: ' ' | append: p.authors | append: ' ' | append: p.venue | append: ' ' | append: y | append: ' ' | append: p.citation | append: ' ' | append: p.summary | downcase | escape }}">
+  <div class="pub__copy">
+    <h4 class="pub__heading"><span class="pub__n">[{{ total | minus: forloop.index0 }}]</span> <span class="pub__title">{% if p.title %}{{ p.title }}{% else %}{{ p.citation | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" }}{% endif %}</span></h4>
+    {%- if p.title %}
+    <p class="pub__authors">{{ p.authors | escape | replace: "Lou, C.", "<strong>Lou, C.</strong>" | replace: "Chen Lou", "<strong>Chen Lou</strong>" }}{% if p.year %} ({{ p.year }}){% endif %}</p>
+    <p class="pub__venue">{{ p.venue }}{% if p.pages %}, {{ p.pages }}{% endif %}{% if p.status %} ({{ p.status | replace: "_", " " }}){% endif %}</p>
+    {%- endif %}
+    {%- if p.summary %}<p class="pub__summary">{% include t.html en=p.summary zh=p.summary_zh %}</p>{% endif %}
+    {%- if p.doi or p.ssrn or p.pdf or p.pdf_url %}
+    <p class="pub__links">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}{% if p.ssrn %}{% if p.doi %}<span aria-hidden="true"> · </span>{% endif %}<a href="{{ p.ssrn | escape }}" target="_blank" rel="noopener">SSRN</a>{% endif %}{% assign pdf = p.pdf | default: p.pdf_url %}{% if pdf %}{% if p.doi or p.ssrn %}<span aria-hidden="true"> · </span>{% endif %}<a href="{{ pdf | relative_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}</p>
+    {%- endif %}
+    {%- if p.topics and p.topics.size > 0 %}
+    <ul class="pub__topics" aria-label="Research topics" data-label-zh="研究主题">{% for id in p.topics %}{% assign topic = site.data.topics | where: "id", id | first %}{% if topic %}<li>{% include t.html en=topic.title zh=topic.title_zh %}</li>{% endif %}{% endfor %}</ul>
+    {%- endif %}
+  </div>
+  {%- if p.figures and p.figures.size > 0 %}
+  <div class="pub__figures" data-carousel role="region" aria-roledescription="carousel" aria-label="Figures from this paper" data-label-zh="论文图表">
+    {%- for f in p.figures %}
+    <figure class="pub__figure"{% unless forloop.first %} hidden{% endunless %}>
+      <button class="pub__zoom" type="button" data-zoom="{{ f.src | relative_url }}" data-caption="{{ f.caption | escape }}"{% if f.caption_zh %} data-caption-zh="{{ f.caption_zh | escape }}"{% endif %} aria-label="Enlarge figure"><img src="{{ f.src | relative_url }}" alt="{{ f.alt | default: f.caption | escape }}" loading="lazy" decoding="async"></button>
+      {%- if f.caption %}<figcaption>{% include t.html en=f.caption zh=f.caption_zh %}</figcaption>{% endif %}
+    </figure>
+    {%- endfor %}
+    {%- if p.figures.size > 1 %}
+    <div class="carousel__controls">
+      <button type="button" data-carousel-prev aria-label="Previous figure" data-label-zh="上一张">{% include icon.html name="chevron" %}</button>
+      <span class="carousel__count" aria-live="polite"><span class="t-en" lang="en">Figure <b data-carousel-at>1</b> of {{ p.figures.size }}</span><span class="t-zh" lang="zh-Hans" hidden>第 <b data-carousel-at>1</b> / {{ p.figures.size }} 张</span></span>
+      <button type="button" data-carousel-pause aria-label="Pause" data-label-zh="暂停" aria-pressed="false">{% include icon.html name="pause" %}</button>
+      <button type="button" data-carousel-next aria-label="Next figure" data-label-zh="下一张">{% include icon.html name="chevron" %}</button>
+    </div>
+    {%- endif %}
+  </div>
+  {%- endif %}
 </li>
-{%- if forloop.last %}</ul>{% endif -%}
 {%- endfor -%}
+</ul>

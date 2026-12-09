@@ -2,12 +2,7 @@
 <aside class="sidebar" aria-label="Profile" data-label-zh="个人资料">
   <div class="author__box">
     <div class="author__avatar">
-      <picture>
-        {%- if a.portrait_small and a.portrait_webp %}
-        <source type="image/webp" srcset="{{ a.portrait_small | relative_url }} 112w, {{ a.portrait_webp | relative_url }} 336w" sizes="(max-width: 1000px) 48px, 168px">
-        {%- endif %}
-        <img src="{{ a.portrait | relative_url }}" alt="{{ a.portrait_alt | escape }}" width="600" height="750" fetchpriority="high">
-      </picture>
+      <img src="{{ a.portrait | relative_url }}" alt="{{ a.portrait_alt | escape }}" width="600" height="750" fetchpriority="high">
     </div>
     <div class="author__content">
       <h2 class="author__name" translate="no">{{ a.name }}</h2>
@@ -15,10 +10,10 @@
     </div>
     <button class="author__connect" type="button" aria-expanded="false" aria-controls="authorUrls">{% include i18n.html key="contact" %}{% include icon.html name="chevron" %}</button>
   </div>
-  <ul class="author__urls" id="authorUrls">
+  <ul class="author__urls" id="authorUrls" data-edit-list="author_links">
     <li>{% include icon.html name="mail" %}<a href="mailto:{{ a.email }}">{{ a.email }}</a></li>
     {%- if a.office != "" %}
-    <li class="author__office">{% include icon.html name="pin" %}<address>{% include t.html en=a.office zh=a.office_zh %}</address></li>
+    <li class="author__office">{% include icon.html name="pin" %}<address>{% if a.office_map %}<a href="{{ a.office_map | escape }}" target="_blank" rel="noopener">{% endif %}{% include t.html en=a.office zh=a.office_zh %}{% if a.office_map %}</a>{% endif %}</address></li>
     {%- endif %}
     {%- for link in a.links %}
     <li>{% include icon.html name=link.icon %}<a href="{{ link.url | escape }}">{% include t.html en=link.title zh=link.title_zh %}</a></li>

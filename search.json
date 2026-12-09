@@ -11,8 +11,8 @@ permalink: /search.json
 {%- for group in publication_groups -%}
 {%- for p in group.items -%}
 {%- assign anchor = "/research/#pub-" | append: group.name | append: "-" | append: forloop.index -%}
-{%- capture keywords -%}{{ p.authors }} {{ p.venue }} {{ p.citation }} {{ p.doi }} {{ p.year }} {{ p.status }}{%- endcapture -%}
-,{"type":"Publication","title":{{ p.title | default: p.citation | jsonify }},"url":{{ anchor | relative_url | jsonify }},"text":{{ keywords | normalize_whitespace | jsonify }},"summary":{{ p.venue | default: p.authors | jsonify }},"date":{{ p.year | append: "" | jsonify }}}
+{%- capture keywords -%}{{ p.authors }} {{ p.venue }} {{ p.citation }} {{ p.doi }} {{ p.year }} {{ p.status }} {{ p.summary }}{%- endcapture -%}
+,{"type":"Publication","title":{{ p.title | default: p.citation | jsonify }},"url":{{ anchor | relative_url | jsonify }},"text":{{ keywords | normalize_whitespace | jsonify }},"summary":{{ p.summary | default: p.venue | default: p.authors | jsonify }},"summary_zh":{{ p.summary_zh | jsonify }},"date":{{ p.year | append: "" | jsonify }}}
 {%- endfor -%}
 {%- endfor -%}
 {%- for m in site.data.media -%}

@@ -146,7 +146,13 @@
       topButton.classList.toggle('is-visible', visible);
       topButton.inert = !visible;
     };
+    // Scroll events alone miss Chrome's restored scroll positions (back/forward cache, reload, #links),
+    // so also watch the header leaving the screen and re-check whenever the page is shown again.
     window.addEventListener('scroll', syncTopButton, { passive: true });
+    window.addEventListener('pageshow', syncTopButton);
+    window.addEventListener('load', syncTopButton);
+    window.addEventListener('hashchange', syncTopButton);
+    if ('IntersectionObserver' in window && $('.masthead')) new IntersectionObserver(syncTopButton).observe($('.masthead'));
     syncTopButton();
     topButton.addEventListener('click', event => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -396,7 +402,9 @@
     const sections = $$('.pub-section');
     const count = $('.pub-count');
     const total = $$('.pub').length;
+    const topicButtons = $$('.pub-topic-filter button');
     let type = 'all';
+    let topic = 'all';
     function filterPublications() {
       const query = terms(publicationsInput.value);
       let shown = 0;
@@ -404,7 +412,8 @@
         const matchesType = type === 'all' || type === section.dataset.type;
         let found = false;
         $$('.pub', section).forEach(entry => {
-          entry.hidden = !matchesType || !query.every(term => normalize(entry.dataset.q).includes(term));
+          const matchesTopic = topic === 'all' || (entry.dataset.topics || '').split(' ').includes(topic);
+          entry.hidden = !matchesType || !matchesTopic || !query.every(term => normalize(entry.dataset.q).includes(term));
           if (!entry.hidden) { shown++; found = true; }
         });
         $$('.pub-year', section).forEach(heading => {
@@ -416,6 +425,7 @@
     }
     revealPublication = () => {
       publicationsInput.value = '';
+      topicButtons.find(button => button.dataset.topic === 'all')?.click();
       tabs.find(tab => tab.dataset.type === 'all')?.click();
     };
     publicationsInput.addEventListener('input', filterPublications);
@@ -424,6 +434,41 @@
       tabs.forEach(item => item.setAttribute('aria-pressed', String(item === tab)));
       filterPublications();
     }));
+    topicButtons.forEach(button => button.addEventListener('click', () => {
+      topic = button.dataset.topic;
+      topicButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      filterPublications();
+    }));
     filterPublications();
   }
+
+  // Figure carousels on publication cards: previous / next / pause; advances by itself unless the
+  // visitor prefers reduced motion, is pointing at it, or has focus inside it.
+  $$('[data-carousel]').forEach(carousel => {
+    const slides = $$('.pub__figure', carousel);
+    if (slides.length < 2) return;
+    const pause = $('[data-carousel-pause]', carousel);
+    let at = 0;
+    let paused = reducedMotion.matches;
+    let held = false;
+    const show = index => {
+      at = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => { slide.hidden = i !== at; });
+      $$('[data-carousel-at]', carousel).forEach(counter => { counter.textContent = at + 1; });
+    };
+    const syncPause = () => {
+      pause.setAttribute('aria-pressed', String(paused));
+      pause.setAttribute('aria-label', paused ? localized('Play', '播放') : localized('Pause', '暂停'));
+      pause.innerHTML = paused ? '<svg class="site-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m8 5 11 7-11 7Z"/></svg>' : '<svg class="site-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>';
+    };
+    $('[data-carousel-prev]', carousel).addEventListener('click', () => show(at - 1));
+    $('[data-carousel-next]', carousel).addEventListener('click', () => show(at + 1));
+    pause.addEventListener('click', () => { paused = !paused; syncPause(); });
+    carousel.addEventListener('pointerenter', () => { held = true; });
+    carousel.addEventListener('pointerleave', () => { held = false; });
+    carousel.addEventListener('focusin', () => { held = true; });
+    carousel.addEventListener('focusout', () => { held = carousel.matches(':hover'); });
+    setInterval(() => { if (!paused && !held && !document.hidden && !carousel.closest('[hidden]')) show(at + 1); }, 6500);
+    syncPause();
+  });
 })();

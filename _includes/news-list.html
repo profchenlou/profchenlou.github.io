@@ -2,10 +2,10 @@
 {%- assign news_start = include.from | default: 0 -%}
 {%- assign news_limit = include.limit | default: site.data.news.size -%}
 {%- assign items = site.data.news | slice: news_start, news_limit -%}
-<ul class="news-list">
+<ul class="news-list" data-edit-list="news">
 {%- for n in items -%}
 {%- assign date_text = n.date | append: "" -%}
-<li class="news-item" id="news-{{ forloop.index | plus: news_start }}">
+<li class="news-item" data-edit-item="news" id="news-{{ forloop.index | plus: news_start }}">
   <time class="news-item__date" datetime="{{ date_text | escape }}">{% if date_text.size > 4 %}{% assign date_en = date_text | date: "%-d %b %Y" %}{% assign date_zh = date_text | date: "%Y年%-m月%-d日" %}{% include t.html en=date_en zh=date_zh %}{% else %}{{ date_text }}{% endif %}</time>
   <div class="news-item__content">
     <p class="news-item__title">{% if n.url %}<a href="{{ n.url | escape }}">{% endif %}{% include t.html en=n.title zh=n.title_zh %}{% if n.url %}</a>{% endif %}</p>

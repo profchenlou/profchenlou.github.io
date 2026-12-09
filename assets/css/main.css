@@ -271,7 +271,7 @@ html[data-lang="zh"] .t-zh[hidden] { display: revert !important; }
 @media (forced-colors: active) {
   .page__content a:is(:hover, :focus-visible) { text-decoration: underline; }
 }
-.page__content > p { max-width: 71ch; margin: 0 0 15px; }
+.page__content > p, .page-section > p { max-width: 71ch; margin: 0 0 15px; }
 .page__content h2 {
   margin: 38px 0 13px;
   font-size: clamp(1.4rem, 2.4vw, 1.68rem);
@@ -279,7 +279,7 @@ html[data-lang="zh"] .t-zh[hidden] { display: revert !important; }
   letter-spacing: -.012em;
   line-height: 1.27;
 }
-.page__content > h2:first-child { margin-top: 0; }
+.page__content > h2:first-child, .page__content > .page-section:first-child > h2:first-child { margin-top: 0; }
 .page__content h3 { margin: 25px 0 8px; font-size: 1.19rem; font-weight: 650; line-height: 1.4; }
 .page__content h4 { margin: 18px 0 5px; font-size: 1.0625rem; font-weight: 650; }
 .page__content [id] { scroll-margin-top: 20px; }
@@ -562,6 +562,41 @@ dialog::backdrop { background: var(--color-scrim); }
 .lightbox figure { margin: 0; }
 .lightbox img { max-height: 72dvh; margin: auto; object-fit: contain; }
 .lightbox figcaption { max-width: 70ch; margin: 8px auto 0; text-align: center; }
+
+/* Home news: a fixed-height box that scrolls (newest first) */
+.news-scroll { max-height: 27rem; overflow-y: auto; scrollbar-gutter: stable; padding-right: 10px; overscroll-behavior-y: contain; border-block: 1px solid var(--color-border); }
+.news-scroll .news-list { margin: 0; }
+.news-scroll .news-item:last-child { border-bottom: 0; }
+.news-scroll:focus-visible { outline-offset: 2px; }
+
+/* Publication cards: title, authors (year), venue, summary, links, topics, figure carousel */
+.pub { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px 28px; padding-block: 20px; }
+.pub.has-figure { grid-template-columns: minmax(0, 1fr) minmax(200px, 34%); }
+.pub__heading { margin: 0 0 6px; font-size: 1.08rem; font-weight: 650; line-height: 1.45; }
+.pub__n { color: var(--color-accent); font-variant-numeric: tabular-nums; }
+.pub__authors, .pub__venue { margin: 0; font-size: .9375rem; color: var(--color-ink-muted); }
+.pub__summary { margin: 9px 0 0; font-size: .9375rem; line-height: 1.6; max-width: 72ch; }
+.page__content .pub__links { display: block; margin: 9px 0 0; font-size: .9375rem; }
+.pub__links a { font-weight: 720; }
+.pub__topics { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 11px 0 0 !important; }
+.page__content .pub__topics li { margin: 0; padding: 2px 10px; font-size: .8125rem; font-weight: 600; color: var(--color-accent); background: var(--color-surface-warm); border-radius: 999px; }
+.pub__figures { min-width: 0; }
+.pub__figure { margin: 0; }
+.pub__zoom { display: block; width: 100%; padding: 0; border: 1px solid var(--color-border); border-radius: var(--image-radius); background: #fff; cursor: zoom-in; overflow: hidden; }
+.pub__zoom img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 0; background: #fff; }
+.pub__figure figcaption { margin-top: 6px; font-size: .8125rem; line-height: 1.45; color: var(--color-ink-muted); }
+.carousel__controls { display: flex; align-items: center; gap: 4px; margin-top: 6px; font-size: .8125rem; color: var(--color-ink-muted); }
+.carousel__controls button { display: grid; place-items: center; width: 34px; height: 34px; padding: 0; border: 1px solid var(--color-border); border-radius: 6px; background: var(--color-surface); color: var(--color-accent); }
+.carousel__controls button:hover { background: var(--color-surface-warm); }
+[data-carousel-prev] .site-icon { transform: rotate(90deg); }
+[data-carousel-next] .site-icon { transform: rotate(-90deg); }
+.carousel__count { margin-inline: auto; }
+.pub-topic-filter { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.pub-topic-filter button { min-height: 36px; padding: 4px 12px; border: 1px solid var(--color-border); border-radius: 999px; background: var(--color-surface); font-size: .875rem; font-weight: 600; }
+.pub-topic-filter button:hover { color: var(--color-accent); }
+.pub-topic-filter button[aria-pressed="true"] { color: #fff; background: var(--color-accent); border-color: var(--color-accent); }
+:root[data-theme="dark"] .pub-topic-filter button[aria-pressed="true"] { color: #111319; }
+@media (max-width: 700px) { .pub.has-figure { grid-template-columns: minmax(0, 1fr); } }
 
 @media (max-width: 1000px) {
   :root { --header-height: 66px; --gutter: 25px; }

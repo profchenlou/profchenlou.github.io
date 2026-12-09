@@ -4,8 +4,8 @@
   <div class="footer-inner">
     <span>&copy; {{ site.time | date: "%Y" }}</span>
     <span aria-hidden="true">·</span>
-    <span>{% include i18n.html key="rights" %}</span>
+    <span><span class="t-en" lang="en">All rights reserved.</span><span class="t-zh" lang="zh-Hans" hidden>版权所有。</span></span>
     <span aria-hidden="true">·</span>
-    <span>{% include i18n.html key="updated" %} <time datetime="{{ site.time | date: '%Y-%m-%d' }}">{% include t.html en=updated_en zh=updated_zh %}</time></span>
+    <span><span class="t-en" lang="en">Last updated</span><span class="t-zh" lang="zh-Hans" hidden>最后更新</span> <time datetime="{{ site.time | date: '%Y-%m-%d' }}">{% include t.html en=updated_en zh=updated_zh %}</time></span>
   </div>
 </footer>

@@ -1,0 +1,19 @@
+# Research topics. Publications list the ids of their topics; the Research page filters by them.
+- id: influencer
+  title: Influencer Marketing
+  title_zh: 网红营销
+- id: ai
+  title: AI & Advertising
+  title_zh: 人工智能与广告
+- id: social
+  title: Social Media & Consumer Behaviour
+  title_zh: 社交媒体与消费者行为
+- id: persuasion
+  title: Advertising Effects & Persuasion
+  title_zh: 广告效果与说服
+- id: health
+  title: Health, Body Image & Well-being
+  title_zh: 健康、身体意象与福祉
+- id: brand
+  title: Branding & Content Marketing
+  title_zh: 品牌与内容营销

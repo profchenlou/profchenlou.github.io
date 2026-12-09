@@ -5,24 +5,22 @@ title_zh: 教学
 permalink: /teaching/
 description: Courses taught and student supervision by Chen Lou.
 ---
-## {% include i18n.html key="courses" %} {#courses}
+<section class="page-section">
+<h2 id="courses"><span class="t-en" lang="en">Courses</span><span class="t-zh" lang="zh-Hans" hidden>课程</span></h2>
 
-{% assign institutions = site.data.courses | group_by: "institution" %}
-{% for institution in institutions %}
-{% if institution.name == "NTU" %}
-<h3>{% include t.html en="Nanyang Technological University" zh="南洋理工大学" %}</h3>
-{% elsif institution.name == "MSU" %}
-<h3>{% include t.html en="Michigan State University" zh="密歇根州立大学" %}</h3>
-{% elsif institution.name != "" %}
-<h3>{{ institution.name | escape }}</h3>
-{% endif %}
-<ul class="course-list">
-{% for c in institution.items %}<li>{% if c.code %}<span class="course-code">{{ c.code | escape }}</span>{% endif %}{% include t.html en=c.title zh=c.title_zh %}</li>
+<h3><span class="t-en" lang="en">Nanyang Technological University</span><span class="t-zh" lang="zh-Hans" hidden>南洋理工大学</span></h3>
+<ul class="course-list" data-edit-list="courses" data-edit-prefill='{"institution":"NTU"}'>
+{% assign list = site.data.courses | where: "institution", "NTU" %}{% for c in list %}<li data-edit-item="courses">{% if c.code %}<span class="course-code">{{ c.code | escape }}</span>{% endif %}{% include t.html en=c.title zh=c.title_zh %}</li>
 {% endfor %}</ul>
-{% endfor %}
 
-## {% include i18n.html key="supervision" %} {#supervision}
+<h3><span class="t-en" lang="en">Michigan State University</span><span class="t-zh" lang="zh-Hans" hidden>密歇根州立大学</span></h3>
+<ul class="course-list" data-edit-list="courses" data-edit-prefill='{"institution":"MSU"}'>
+{% assign list = site.data.courses | where: "institution", "MSU" %}{% for c in list %}<li data-edit-item="courses">{% if c.code %}<span class="course-code">{{ c.code | escape }}</span>{% endif %}{% include t.html en=c.title zh=c.title_zh %}</li>
+{% endfor %}</ul>
+</section>
 
-<p>{% include t.html en="I have supervised five PhD students and four master’s students, alongside final-year and URECA research projects." zh="我曾指导五名博士生和四名硕士生，也指导过毕业项目及本科生研究项目（URECA）。" %}</p>
-
-<p><a href="{{ '/team/' | relative_url }}">{% include t.html en="Graduated students" zh="已毕业学生" %}</a> · <a href="{{ '/grants-awards/#awards-won-by-supervised-students' | relative_url }}">{% include t.html en="Student awards" zh="学生获奖情况" %}</a></p>
+<section class="page-section">
+<h2 id="supervision"><span class="t-en" lang="en">Supervision</span><span class="t-zh" lang="zh-Hans" hidden>学生指导</span></h2>
+<p><span class="t-en" lang="en">I have supervised five PhD students and four master’s students, alongside final-year and URECA research projects.</span><span class="t-zh" lang="zh-Hans" hidden>我曾指导五名博士生和四名硕士生，也指导过毕业项目及本科生研究项目（URECA）。</span></p>
+<p><a href="/team/"><span class="t-en" lang="en">Graduated students</span><span class="t-zh" lang="zh-Hans" hidden>已毕业学生</span></a> · <a href="/grants-awards/#awards-won-by-supervised-students"><span class="t-en" lang="en">Student awards</span><span class="t-zh" lang="zh-Hans" hidden>学生获奖情况</span></a></p>
+</section>
