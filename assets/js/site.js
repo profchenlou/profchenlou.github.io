@@ -458,8 +458,8 @@
     };
     const syncPause = () => {
       pause.setAttribute('aria-pressed', String(paused));
-      pause.setAttribute('aria-label', paused ? localized('Play', '播放') : localized('Pause', '暂停'));
-      pause.innerHTML = paused ? '<svg class="site-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m8 5 11 7-11 7Z"/></svg>' : '<svg class="site-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>';
+      pause.querySelector('.t-en').textContent = paused ? 'Play' : 'Pause';
+      pause.querySelector('.t-zh').textContent = paused ? '播放' : '暂停';
     };
     $('[data-carousel-prev]', carousel).addEventListener('click', () => show(at - 1));
     $('[data-carousel-next]', carousel).addEventListener('click', () => show(at + 1));

@@ -52,14 +52,14 @@
   - social
   pdf: "/assets/papers/beautifully-diverse-self-representations-and-diversity-preferences-in-.pdf"
   figures:
-  - src: "/images/papers/beautifully-diverse-self-representations-and-diversity-preferences-in--p7-50.webp"
+  - src: "/images/papers/beautifully-diverse-self-representations-and-diver-p7-5.webp"
     caption: Example of platform with face-only avatars.
-    caption_zh: 仅含面部的虚拟形象平台示例。
-    alt: Six cartoon avatar faces with varied skin tones, hairstyles and hair colours
-  - src: "/images/papers/beautifully-diverse-self-representations-and-diversity-preferences-in--p10-67.webp"
+    caption_zh: 仅含面部头像的平台示例。
+    alt: Six cartoon face-only avatars of varied skin tones, hairstyles and eye colors in a 3-by-2 grid.
+  - src: "/images/papers/beautifully-diverse-self-representations-and-diver-p10-7.webp"
     caption: Moderating effect of perceived diversity on the link between attractiveness and likelihood of joining a platform (Study 1).
     caption_zh: 感知多样性对吸引力与加入平台意愿之间关系的调节作用(研究一)。
-    alt: Line chart of likelihood of joining a platform by low/high attractiveness for high vs low diversity; high diversity is higher and the gap widens at high attractiveness
+    alt: Line chart of likelihood of joining a platform by low versus high attractiveness, with steeper rise for the high-diversity line.
 - year: 2026
   type: journal
   title: 'Beyond ‘I fancy you’: measuring trans-parasocial relationships in influencer advertising'
@@ -154,8 +154,10 @@
   - ai
   pdf: "/assets/papers/avatar-diversity-perception-scale-adps-a-new-multidimensional-measure-.pdf"
   figures:
-  - src: "/images/papers/avatar-diversity-perception-scale-adps-a-new-multidimensional-measure--p8-69.webp"
-    alt: CFA path diagram with three latent factors (Divc, Con, Het) linked to numbered scale items with loadings and inter-factor correlations
+  - src: "/images/papers/avatar-diversity-perception-scale-adps-a-new-multi-p8-3.webp"
+    caption: 'Confirmatory factor analysis of a three-factor model: diversity concerns, context-dependent diversity and perceived heterogeneity.'
+    caption_zh: 三因素模型的验证性因子分析:多样性担忧、情境依赖的多样性与感知异质性。
+    alt: CFA path diagram with three latent factors (Divc, Con, Het) linked by weighted arrows to numbered scale items.
 - year: 2025
   type: journal
   title: 'Beyond persuasion Knowledge: Examining the roles of visual appeal, visual congruence, and social proof in influencer advertising'
@@ -190,14 +192,14 @@
   - ai
   pdf: "/assets/papers/planting-trees-in-the-metaverse-changes-self-identity-and-improves-pro.pdf"
   figures:
-  - src: "/images/papers/planting-trees-in-the-metaverse-changes-self-identity-and-improves-pro-p4-33.webp"
-    caption: Trees on the plot of land.
-    caption_zh: 地块上的树木。
-    alt: Virtual reality scene of three leafy trees on a grassy plot with rocky hills behind
-  - src: "/images/papers/planting-trees-in-the-metaverse-changes-self-identity-and-improves-pro-p4-30.webp"
-    caption: Sheds on the plot of land.
-    caption_zh: 地块上的棚屋。
-    alt: Virtual reality scene of three dilapidated wooden sheds on a grassy plot
+  - src: "/images/papers/planting-trees-in-the-metaverse-changes-self-ident-p8-2.webp"
+    caption: 'Mediation analysis: environmental self-identity mediates the effect of condition on interest in environmental news.'
+    caption_zh: 中介分析:环境自我认同在实验条件对环境新闻兴趣的影响中起中介作用。
+    alt: Path diagram from condition to environmental self-identity to interest in environmental news, with coefficients and indirect effect.
+  - src: "/images/papers/planting-trees-in-the-metaverse-changes-self-ident-p8-1.webp"
+    caption: 'Mediation analysis: environmental self-identity mediates the effect of condition on willingness to sacrifice for the environment.'
+    caption_zh: 中介分析:环境自我认同在实验条件对为环境做出牺牲的意愿的影响中起中介作用。
+    alt: Path diagram from condition to environmental self-identity to willingness to sacrifice for environment, with coefficients and indirect effect.
 - year: 2025
   type: journal
   title: 'Social Virtual Influencer Effectiveness: Environmental Factor and Source Trust'
@@ -338,7 +340,16 @@
   summary_zh: 该研究考察评论特征如何影响中国和美国在线电影评论的感知有用性，以及文化取向如何调节这些影响。评论长度、时效性、标题情感和情绪表达可预测有用性，文化差异调节了其中若干关系。
   topics:
   - social
-  pdf_url: https://doi.org/10.1016/j.jretconser.2023.103374
+  pdf: "/assets/papers/do-cultural-orientations-moderate-the-effect-of-online-review-features.pdf"
+  figures:
+  - src: "/images/papers/do-cultural-orientations-moderate-the-effect-of-on-p4-1.webp"
+    caption: Proposed conceptual model.
+    caption_zh: 拟议的概念模型。
+    alt: Diagram of four review features (length, timeliness, title sentiment, negative emotions) predicting review helpfulness, moderated by culture orientations.
+  - src: "/images/papers/do-cultural-orientations-moderate-the-effect-of-on-p8-4.webp"
+    caption: Interaction effects of review length, review timeliness, title sentiment and culture type on review helpfulness.
+    caption_zh: 评论长度、评论时效性、标题情感与文化类型对评论有用性的交互效应图。
+    alt: Three line plots comparing U.S. and China slopes of helpfulness votes against review length, timeliness and title sentiment.
 - year: 2023
   type: journal
   title: Explicating the effects of in- vs. out-group membership and collective action framing on social media activism messages
@@ -437,7 +448,12 @@
   topics:
   - ai
   - social
-  pdf_url: https://academic.oup.com/jcmc/article-pdf/27/5/zmac014/45473652/zmac014.pdf
+  pdf: "/assets/papers/ai-agency-vs-human-agency-understanding-human-ai-interactions-on-tikto.pdf"
+  figures:
+  - src: "/images/papers/ai-agency-vs-human-agency-understanding-human-ai-i-p9-1.webp"
+    caption: A conceptual flow explicating AI plus user agency and its influences on user engagement on TikTok.
+    caption_zh: 阐释人工智能与用户能动性及其对TikTok用户参与影响的概念流程。
+    alt: Flow diagram from AI-powered affordances through human-AI agency collaboration to engagement with the medium and social-interactive engagement.
 - year: 2022
   type: journal
   title: Authentically Fake? How Consumers Respond to the Influence of Virtual Influencers
@@ -506,7 +522,7 @@
   topics:
   - influencer
   - health
-  pdf_url: https://www.tandfonline.com/doi/epdf/10.1080/02650487.2022.2137318?needAccess=true&role=button
+  pdf: "/assets/papers/the-rosy-world-of-influencer-marketing-its-bright-and-dark-sides-and-f.pdf"
 - year: 2021
   type: journal
   title: 'Bots vs. humans: how schema congruity, contingency-based interactivity, and sympathy influence consumer perceptions and patronage intentions'
@@ -719,10 +735,14 @@
   - health
   pdf: "/assets/papers/fancying-the-new-rich-and-famous-explicating-the-roles-of-influencer-c.pdf"
   figures:
-  - src: "/images/papers/fancying-the-new-rich-and-famous-explicating-the-roles-of-influencer-c-p6-504.webp"
-    alt: 'Conceptual model: content, source and parental influence predicting parasocial relationship, materialism and purchase intentions (H1-H7)'
-  - src: "/images/papers/fancying-the-new-rich-and-famous-explicating-the-roles-of-influencer-c-p11-687.webp"
-    alt: Path model results with standardized coefficients and R-squared values for parasocial relationship, materialism and purchase intentions
+  - src: "/images/papers/fancying-the-new-rich-and-famous-explicating-the-r-p6-2.webp"
+    caption: Proposed conceptual model.
+    caption_zh: 拟议的概念模型。
+    alt: Model linking content, source and parental influence to parasocial relationship, materialism and purchase intentions, with hypotheses H1 to H7.
+  - src: "/images/papers/fancying-the-new-rich-and-famous-explicating-the-r-p11-4.webp"
+    caption: The structural model with path coefficients. Dashed lines indicate non-significant relationships.
+    caption_zh: 带路径系数的结构模型。虚线表示不显著的关系。
+    alt: Structural model with standardized path coefficients, R-squared values and dashed lines for non-significant paths.
 - year: 2019
   type: journal
   title: 'Influencer Marketing: How Message Value and Credibility Affect Consumer Trust of Branded Content on Social Media'

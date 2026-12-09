@@ -30,10 +30,13 @@ Each card: title, authors (year), venue, short summary, DOI · SSRN · PDF links
     {%- endfor %}
     {%- if p.figures.size > 1 %}
     <div class="carousel__controls">
-      <button type="button" data-carousel-prev aria-label="Previous figure" data-label-zh="上一张">{% include icon.html name="chevron" %}</button>
-      <span class="carousel__count" aria-live="polite"><span class="t-en" lang="en">Figure <b data-carousel-at>1</b> of {{ p.figures.size }}</span><span class="t-zh" lang="zh-Hans" hidden>第 <b data-carousel-at>1</b> / {{ p.figures.size }} 张</span></span>
-      <button type="button" data-carousel-pause aria-label="Pause" data-label-zh="暂停" aria-pressed="false">{% include icon.html name="pause" %}</button>
-      <button type="button" data-carousel-next aria-label="Next figure" data-label-zh="下一张">{% include icon.html name="chevron" %}</button>
+      <button type="button" data-carousel-prev><span class="t-en" lang="en">Previous</span><span class="t-zh" lang="zh-Hans" hidden>上一张</span></button>
+      <span aria-hidden="true">·</span>
+      <span class="carousel__count" aria-live="polite"><span class="t-en" lang="en">Figure <span data-carousel-at>1</span> of {{ p.figures.size }}</span><span class="t-zh" lang="zh-Hans" hidden>第 <span data-carousel-at>1</span> / {{ p.figures.size }} 张</span></span>
+      <span aria-hidden="true">·</span>
+      <button type="button" data-carousel-pause aria-pressed="false"><span class="t-en" lang="en">Pause</span><span class="t-zh" lang="zh-Hans" hidden>暂停</span></button>
+      <span aria-hidden="true">·</span>
+      <button type="button" data-carousel-next><span class="t-en" lang="en">Next</span><span class="t-zh" lang="zh-Hans" hidden>下一张</span></button>
     </div>
     {%- endif %}
   </div>
