@@ -1,36 +1,37 @@
-# Students listed on the original site and 2026 CV. Images are the portraits used on the original site.
-- group: Ph.D.
-  name: Xu Duan
-  years: 2018-2022
-  image: /images/team/xu-duan.jpg
-  thesis: "“Vlog My Life”: How the Development of Influencer–Follower Relationships Affect Information Processing and Effectiveness of Vlog Advertising"
-  placement: Assistant Professor, Business School, Shenzhen Technology University
-- group: Ph.D.
+# Students supervised by Chen Lou.
+- group: "Ph.D: Communication Studies"
+  name: Sun Mingxi
+  years: Jan 2025 - present (WKWSCI)
+  status: Passed QE
+  status_zh: 已通过博士资格考试（WKWSCI）
+- group: "Ph.D: Communication Studies"
+  name: Li Zhuoman
+  years: Jan 2022 - present (WKWSCI)
+  status: Passed QE
+  status_zh: 已通过博士资格考试（WKWSCI）
+- group: "Ph.D: Communication Studies"
+  name: Lin Xiangting Bernice
+  years: 2023 - 2025 (IGP)
+  placement: "First placement: Research Fellow at Global Asia Institute, NUS"
+  placement_zh: "毕业去向：新加坡国立大学（NUS）亚洲全球研究所研究员"
+- group: "Ph.D: Communication Studies"
   name: Xuan Zhou
-  years: 2020-2024
-  image: /images/team/xuan-zhou.jpg
-  thesis: "The Roles of Imagery Color and Message Framing in Brand Activism Advertisements: A Construal Level Theory Perspective"
-  placement: Lecturer (Assistant Professor), Business School, Singapore University of Social Sciences (SUSS)
-- group: Ph.D.
-  name: Bernice Xiangting Lin
-  years: 2021-2025
-  image: /images/team/placeholder.png
-  thesis: Avatar Diversity in Virtual Social Environments
-  placement: Research Fellow, Global Asia Institute, National University of Singapore (NUS)
-- group: M.A. (Master of Communication Studies)
-  name: Tingting Yang
-  years: 2019-2021
-  image: /images/team/tingting-yang.jpg
-  thesis: "Realistic Skin vs. Flawless Skin: An Investigation of the Appeal of Retouch-free Advertising Among Asian Women"
-- group: M.A. (Master of Communication Studies)
-  name: Yufeng Song
-  years: 2020-2022
-  image: /images/team/yufeng-song.jpg
-  co_supervisor: true
-  thesis: "Does Social Media Checking-in Make Me Feel Good about Myself? The Effects of Influencer Endorsement vs. Virality on Social Media Check-in Intentions"
-- group: M.A. (Master of Communication Studies)
+  years: 2020 - 2024
+  placement: "First placement: Lecturer (equivalent to Assistant Professor) in the Business School, Singapore University of Social Sciences (SUSS)"
+  placement_zh: "毕业去向：新跃社科大学（SUSS）商学院讲师（相当于助理教授）"
+- group: "Ph.D: Communication Studies"
+  name: Xu Duan
+  years: 2018 - 2022
+  placement: "First placement: Assistant Professor in the Business School, Shenzhen Technology University"
+  placement_zh: "毕业去向：深圳技术大学商学院助理教授"
+- group: "Master by Research: Communication Studies"
   name: Xuan Wang
-  years: 2021-2023
-  image: /images/team/placeholder.png
+  years: 2021 - 2023
   co_supervisor: true
-  thesis: "Self-disclosure, Task-solving, and Need Fulfillment: Investigating Relationship Development with Embodied Conversational Agents"
+- group: "Master by Research: Communication Studies"
+  name: Yufeng Song
+  years: 2020 - 2022
+  co_supervisor: true
+- group: "Master by Research: Communication Studies"
+  name: Tingting Yang
+  years: 2019 - 2021

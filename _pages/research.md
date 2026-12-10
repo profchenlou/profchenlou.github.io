@@ -6,9 +6,25 @@ permalink: /research/
 description: Chen Lou’s research on consumer psychology, advertising effects, influencer advertising and AI ethics.
 ---
 <section class="page-section">
-<h2 id="themes"><span class="t-en" lang="en">Research themes</span><span class="t-zh" lang="zh-Hans" hidden>研究方向</span></h2>
-<p><span class="t-en" lang="en">I study how people process marketing messages and how advertising shapes their attitudes and behaviour. My work draws on consumer psychology, information-processing theory and persuasion research.</span><span class="t-zh" lang="zh-Hans" hidden>我研究人们如何处理营销信息，以及广告如何影响他们的态度和行为。我的研究以消费者心理学、信息加工理论和说服研究为基础。</span></p>
-<p><span class="t-en" lang="en">My current work looks at influencer advertising and AI-enabled advertising, including how trust, transparency, knowledge of persuasive intent and algorithmic bias affect consumers.</span><span class="t-zh" lang="zh-Hans" hidden>我目前的研究关注网红广告与人工智能赋能的广告，探讨信任、透明度、说服意图认知以及算法偏见如何影响消费者。</span></p>
+<h2 id="record"><span class="t-en" lang="en">Research record</span><span class="t-zh" lang="zh-Hans" hidden>研究记录</span></h2>
+<div class="research-record">
+  <div class="research-record__card">
+    <strong class="research-record__value">14975</strong>
+    <span class="research-record__label"><span class="t-en" lang="en">Citations</span><span class="t-zh" lang="zh-Hans" hidden>引用次数</span></span>
+  </div>
+  <div class="research-record__card">
+    <strong class="research-record__value">33</strong>
+    <span class="research-record__label"><span class="t-en" lang="en">h-index</span><span class="t-zh" lang="zh-Hans" hidden>h 指数</span></span>
+  </div>
+  <div class="research-record__card">
+    <strong class="research-record__value"><span class="t-en" lang="en">Top 2%</span><span class="t-zh" lang="zh-Hans" hidden>前 2%</span></strong>
+    <span class="research-record__label"><span class="t-en" lang="en">Stanford/Elsevier Scientists</span><span class="t-zh" lang="zh-Hans" hidden>斯坦福/爱思唯尔全球顶尖科学家</span></span>
+  </div>
+  <div class="research-record__card">
+    <strong class="research-record__value"><span class="t-en" lang="en">Ranked #1</span><span class="t-zh" lang="zh-Hans" hidden>全球排名第一</span></strong>
+    <span class="research-record__label"><span class="t-en" lang="en">Highly Ranked Scholars in Advertisement, ScholarGPS</span><span class="t-zh" lang="zh-Hans" hidden>ScholarGPS 广告学高排名学者</span></span>
+  </div>
+</div>
 <p class="research-source"><a href="https://dr.ntu.edu.sg/entities/person/Chen-Lou"><span class="t-en" lang="en">Research profile at NTU</span><span class="t-zh" lang="zh-Hans" hidden>南洋理工大学学术主页</span></a></p>
 </section>
 

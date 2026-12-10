@@ -19,93 +19,137 @@ education:
   period: 2005 - 2009
   period_zh: 2005 – 2009
 appointments:
-- role: Associate Professor (tenured)
-  role_zh: 终身教职副教授
-  org: Wee Kim Wee School of Communication and Information, Nanyang Technological University, Singapore
-  org_zh: 新加坡南洋理工大学黄金辉传播与信息学院
-  period: March 2023 - present
-  period_zh: 2023 年 3 月 – 至今
 - role: Research Director, Humanities, Social Sciences and Research Communication
   role_zh: 人文、社会科学与研究传播科研主任
   org: Nanyang Technological University, Singapore
   org_zh: 新加坡南洋理工大学
-  period: ""
-  period_zh: ""
+  period: Dec 2026 - present
+  period_zh: 2026 年 12 月 – 至今
+  description: Leads strategic research direction and interdisciplinary research communication across the humanities and social sciences at NTU.
+  description_zh: 统筹南洋理工大学人文、社会科学及研究传播领域的跨学科科研发展与传播战略。
+- role: Associate Professor (tenured)
+  role_zh: 终身教职副教授
+  org: Wee Kim Wee School of Communication and Information, Nanyang Technological University, Singapore
+  org_zh: 新加坡南洋理工大学黄金辉传播与信息学院
+  period: Mar 2023 - present
+  period_zh: 2023 年 3 月 – 至今
+  description: Conducts research on consumer psychology, influencer advertising, AI-enabled advertising, and AI ethics while teaching and supervising graduate and undergraduate students.
+  description_zh: 开展消费者心理学、网红广告、人工智能广告与伦理研究，并承担本科及研究生教学与指导工作。
+- role: Principal Investigator, Digital Advertising and Consumer Psychology (DACP) Lab, IN-cube
+  role_zh: 数字广告与消费者心理实验室（DACP Lab，IN-cube）负责人
+  org: Nanyang Technological University, Singapore
+  org_zh: 新加坡南洋理工大学
+  period: Oct 2022 - present
+  period_zh: 2022 年 10 月 – 至今
+  description: Directs the DACP Lab within the Centre for Information Integrity and the Internet (IN-cube), investigating emerging digital advertising, influencer ecosystems, and AI-mediated persuasion.
+  description_zh: 主持信息诚信与互联网中心（IN-cube）下设的 DACP 实验室，聚焦数字广告、网红生态与人工智能说服机制研究。
 - role: Department Lead of Strategic Communication
   role_zh: 战略传播系主任
   org: Wee Kim Wee School of Communication and Information, NTU
   org_zh: 南洋理工大学黄金辉传播与信息学院
-  period: July 2024 - June 2026
+  period: Jul 2024 - Jun 2026
   period_zh: 2024 年 7 月 – 2026 年 6 月
+  description: Led faculty coordination, curriculum planning, and academic initiatives for the Strategic Communication department at WKWSCI.
+  description_zh: 负责黄金辉传播与信息学院战略传播系的师资协调、课程规划与学术发展事务。
 - role: Programme Director, Graduate Programmes (MA/PhD)
   role_zh: 研究生项目主任（硕士／博士）
   org: Wee Kim Wee School of Communication and Information, NTU
   org_zh: 南洋理工大学黄金辉传播与信息学院
-  period: May 2024 - June 2026
+  period: May 2024 - Jun 2026
   period_zh: 2024 年 5 月 – 2026 年 6 月
+  description: Oversaw graduate admissions, scholarship interviews, curriculum oversight, and academic progression for the MA and PhD programmes at WKWSCI.
+  description_zh: 负责黄金辉传播与信息学院研究型硕士及博士项目的招生面试、奖学金评审与培养管理工作。
 - role: Assistant Professor (Integrated Marketing Communication)
   role_zh: 整合营销传播助理教授
   org: Wee Kim Wee School of Communication and Information, NTU
   org_zh: 南洋理工大学黄金辉传播与信息学院
   period: Jan 2017 - Feb 2023
   period_zh: 2017 年 1 月 – 2023 年 2 月
-- role: Graduate Research/Teaching Assistant & Instructor (ADV430 Social Marketing Strategy and Practice; ADV436 Promotion and Sponsorships)
-  role_zh: 研究生科研/教学助理及讲师（ADV430 社会营销策略与实践；ADV436 促销与赞助）
-  org: Department of Advertising and Public Relations, Michigan State University
-  org_zh: 密歇根州立大学广告与公共关系系
-  period: Aug 2012 - Dec 2016
-  period_zh: 2012 年 8 月 – 2016 年 12 月
-- role: Research Assistant
-  role_zh: 研究助理
-  org: E. W. Scripps School of Journalism, Ohio University
-  org_zh: 俄亥俄大学 E. W. 斯克里普斯新闻学院
-  period: Sep 2009 - June 2010
-  period_zh: 2009 年 9 月 – 2010 年 6 月
-- role: Principal Investigator, Digital Advertising and Consumer Psychology (DACP) Lab, IN-cube
-  role_zh: 数字广告与消费者心理实验室（DACP Lab，IN-cube）负责人
-  org: NTU
-  org_zh: 南洋理工大学
-  period: Oct 2022 - present
-  period_zh: 2022 年 10 月 – 至今
-- role: Associate Editor, Journal of Interactive Advertising
-  role_zh: 《互动广告期刊》副主编
-  org: ""
-  org_zh: ""
-  period: 2021 - present
-  period_zh: 2021 年 – 至今
+  description: Taught integrated marketing communication courses and built a foundational research programme in social media, influencer marketing, and consumer persuasion.
+  description_zh: 讲授整合营销传播课程，并建立社交媒体、网红营销与消费者说服领域的系统研究项目。
+editorial_roles:
+- role: Editor-in-Chief, Asian Journal of Communication
+  role_zh: 《亚洲传播学刊》（Asian Journal of Communication）主编
+  period: "2027"
+  period_zh: 2027 年
+  description: Incoming Editor-in-Chief overseeing editorial vision, peer review standards, and scholarly direction for Asian communication research.
+  description_zh: 候任主编，统筹期刊的学术方向、同行评审标准与亚洲传播研究出版工作。
 - role: Associate Editor, International Journal of Advertising
-  role_zh: 《国际广告学刊》副主编
-  org: ""
-  org_zh: ""
+  role_zh: 《国际广告学刊》（International Journal of Advertising）副主编
+  url: https://www.tandfonline.com/toc/rina20/current
   period: 2022 - present
   period_zh: 2022 年 – 至今
-memberships:
-- years: 2014 - Present
-  years_zh: 2014 年 – 至今
-  body: International Communication Association, Information Systems Division
-  body_zh: 国际传播学会（ICA）信息系统分会
-- years: 2015 - Present
-  years_zh: 2015 年 – 至今
-  body: Association for Education in Journalism and Mass Communication, Advertising Division
-  body_zh: 美国新闻与大众传播教育协会（AEJMC）广告分会
-- years: 2019 - Present
-  years_zh: 2019 年 – 至今
-  body: American Academy of Advertising
-  body_zh: 美国广告学会
-honours:
-- en: 2016 Rasmussen Scholarship, Michigan State University
-  zh: 2016 年拉斯穆森奖学金（密歇根州立大学）
-- en: 2016 Summer Research Excellence Fellowship, Michigan State University
-  zh: 2016 年暑期研究卓越奖学金（密歇根州立大学）
-- en: 2015 Outstanding Doctoral Student, Department of Advertising and Public Relations, Michigan State University
-  zh: 2015 年密歇根州立大学广告与公共关系系杰出博士生
-- en: 2015 Summer Research Excellence Fellowship, Michigan State University
-  zh: 2015 年暑期研究卓越奖学金（密歇根州立大学）
-- en: 2014 Marie Louise Gephart Donnell Scholarship, Michigan State University
-  zh: 2014 年玛丽·路易丝·格法特·多内尔奖学金（密歇根州立大学）
-- en: 2013 Summer Research Excellence Fellowship, Michigan State University
-  zh: 2013 年暑期研究卓越奖学金（密歇根州立大学）
-- en: 2013 Scholarship for the Inter-University Consortium for Political and Social Research (ICPSR) in Quantitative Methods summer program (University of Michigan, Ann Arbor, MI), Michigan State University
-  zh: 2013 年密歇根大学安娜堡分校政治与社会研究校际联盟（ICPSR）定量方法暑期项目奖学金（密歇根州立大学）
-- en: 2009 Graduate Fellowship, Ohio University
-  zh: 2009 年俄亥俄大学研究生奖学金
+  description: Manages manuscript peer review and editorial decisions for a premier Tier 1A advertising journal in the field.
+  description_zh: 负责广告学顶尖期刊（Tier 1A）的稿件同行评审管理与审稿决策工作。
+- role: Editorial Review Board, Journal of Advertising
+  role_zh: 《广告学期刊》（Journal of Advertising）编委会成员
+  url: https://www.tandfonline.com/toc/ujoa20/current
+  period: 2022 - present
+  period_zh: 2022 年 – 至今
+  description: Reviews and evaluates empirical and theoretical submissions for the top-ranked Tier 1A+ journal in advertising.
+  description_zh: 为广告学排名第一的核心期刊（Tier 1A+）评审实证与理论研究稿件。
+- role: Editorial Review Board, Journal of Advertising Research
+  role_zh: 《广告研究期刊》（Journal of Advertising Research）编委会成员
+  url: http://www.journalofadvertisingresearch.com/
+  period: 2022 - 2026
+  period_zh: 2022 – 2026
+  description: Served on the editorial review board evaluating rigorous industry-relevant advertising scholarship for a Tier 1B journal.
+  description_zh: 担任 Tier 1B 期刊编委会成员，评审兼具学术严谨性与行业价值的广告研究论文。
+- role: Associate Editor, Journal of Interactive Advertising
+  role_zh: 《互动广告期刊》（Journal of Interactive Advertising）副主编
+  url: https://www.tandfonline.com/toc/ujia20/current
+  period: 2021 - present
+  period_zh: 2021 年 – 至今
+  description: Oversees editorial review and publication decisions for a leading SCImago Q1 journal on interactive and digital advertising.
+  description_zh: 负责互动与数字广告领域 Q1 核心期刊的稿件评审组织与录用决策工作。
+- role: Editorial Review Board, Journal of Current Issues & Research in Advertising
+  role_zh: 《广告当代议题与研究期刊》（Journal of Current Issues & Research in Advertising）编委会成员
+  url: https://www.tandfonline.com/action/journalInformation?show=editorialBoard&journalCode=ujci20
+  period: 2021 - 2026
+  period_zh: 2021 – 2026
+  description: Reviewed manuscripts addressing contemporary theoretical and empirical issues in advertising research.
+  description_zh: 担任编委会成员，负责审阅广告学前沿理论与实证研究稿件。
+special_issues:
+- title: Global Endorsers in Marketing
+  title_zh: 全球代言人营销特刊
+  venue: Journal of International Marketing
+  editors: Taylor, C. R., Okazaki, S., Lou, C., & Özsomer, A.
+  period: 2026 (in progress)
+  period_zh: 2026 年（进行中）
+  description: Co-guest editing an international marketing special issue examining cross-cultural and global celebrity/influencer endorsement strategies.
+  description_zh: 联合担任客座主编，聚焦跨文化与全球视角下的代言人营销策略。
+- title: The Changing Landscape of Influencer Advertising
+  title_zh: 网红广告的新格局特刊
+  venue: Journal of Interactive Advertising
+  editors: Lin, J., & Lou, C.
+  url: https://2025gmc.imweb.me/20
+  period: 2026 (in progress)
+  period_zh: 2026 年（进行中）
+  description: Co-guest editing a special issue investigating emerging platforms, AI-enabled tools, and evolving dynamics in influencer advertising.
+  description_zh: 联合担任客座主编，探讨新兴平台、人工智能工具与网红广告生态的演变。
+- title: Untapped and Understudied Issues in Influencer Advertising
+  title_zh: 网红广告中尚未充分探讨的议题特刊
+  venue: Journal of Interactive Advertising
+  editors: Lou, C., & Jin, V.
+  url: https://think.taylorandfrancis.com/special_issues/untapped-understudied-issues-influencer-advertising/
+  period: "2024"
+  period_zh: 2024 年
+  description: Co-guest edited and co-authored the invited editorial introducing new research directions on underexplored facets of influencer advertising.
+  description_zh: 联合担任客座主编并撰写特邀编者按，系统梳理网红广告中亟待深入研究的新议题。
+- title: New Technologies in Advertising Research and Practice
+  title_zh: 广告研究与实践中的新技术特刊
+  venue: Journal of Business Research
+  editors: Chen, H., Wang, Y., Lou, C., & Lee, Y.
+  url: https://journals.elsevier.com/journal-of-business-research/call-for-papers/new-technologies-in-advertising-research-and-practice
+  period: "2022"
+  period_zh: 2022 年
+  description: Co-guest edited a special issue examining how AI, VR, and interactive digital technologies transform advertising practice and consumer response.
+  description_zh: 联合担任客座主编，探讨人工智能、虚拟现实与互动数字技术对广告实践与消费者反应的影响。
+- title: Future Trends in Influencer Marketing
+  title_zh: 网红营销的未来趋势特刊
+  venue: International Journal of Advertising, 41(1), 1–204
+  editors: Hudders, L., & Lou, C.
+  period: "2022"
+  period_zh: 2022 年
+  description: Co-guest edited and authored the introductory editorial for a landmark issue on future directions in influencer marketing research.
+  description_zh: 联合担任客座主编并撰写导言，系统总结网红营销研究的前沿成果与未来方向。

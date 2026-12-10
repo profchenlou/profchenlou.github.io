@@ -1,9 +1,21 @@
 # Publications. Edit here or in Site Studio. type: journal | chapter | editorial. year empty = forthcoming. citation = full text shown instead of the built reference.
 - type: chapter
   citation: Lou, C., Lin, B. X., Li, Z., Chattoraj, D., & Lee, X. Y. (In progress). In J. E. Hoewe & B. I. Sherrick (Eds), A Research Agenda in Media Psychology, Edward Elgar Publishing.
+  summary: Forthcoming chapter in A Research Agenda in Media Psychology (edited by J. E. Hoewe & B. I. Sherrick), Edward Elgar Publishing.
+  summary_zh: 即将出版的著作章节，收录于《媒体心理学研究议程》（J. E. Hoewe 与 B. I. Sherrick 编，Edward Elgar 出版社）。
+  topics:
+  - social
 - type: chapter
-  citation: Gangadharbatla, H., & Lou, C. (In progress). Social Media and Advertising Theory. In S. Rodgers & E. Thorson (Eds.), Advertising Theory, 3rd Edition. Taylor & Francis.
-- year: 2026
+  title: Social Media and Advertising Theory
+  authors: Gangadharbatla, H., & Lou, C.
+  venue: Advertising Theory (3rd ed., Eds. S. Rodgers & E. Thorson), Taylor & Francis
+  status: in progress
+  summary: Forthcoming chapter in the third edition of Advertising Theory examining how social media platforms and interactive communication shape contemporary advertising theory.
+  summary_zh: 即将出版于《广告理论》（第三版）的著作章节，探讨社交媒体平台与互动传播如何塑造当代广告理论。
+  topics:
+  - social
+  - persuasion
+- year: June 2026
   type: chapter
   title: Follower–influencer relationships
   authors: Chen Lou, Xuan Zhou, & Yi Wu
@@ -14,7 +26,7 @@
   summary_zh: 本章梳理了网红与粉丝的关系如何从准社会关系发展为跨准社会关系。章节回顾了传统准社会关系的益处与局限，并介绍了适用于互动式媒体环境的新框架。
   topics:
   - influencer
-- year: 2026
+- year: September 2026
   type: chapter
   title: Theoretical Landscapes in Influencer Advertising
   authors: Chen Lou, Zhuoman Li, Mingxi Sun, Diotima Chattoraj, & Jiayue Sun
@@ -25,9 +37,9 @@
   summary_zh: 本章梳理了网红广告研究中最常用的理论框架，并提出了对未来研究的理论启示。
   topics:
   - influencer
-- year: 2026
+- year: July 2026
   type: journal
-  title: "#GrannyGoals: the appeal of granfluencers and their strategies for branding and sponsorship"
+  title: '#GrannyGoals: the appeal of granfluencers and their strategies for branding and sponsorship'
   authors: Lou, C., Wang, L., Li, Z., Chang, D., Ng, Y. Y., & Nur, F.
   venue: International Journal of Advertising
   pages: 1-29
@@ -38,7 +50,13 @@
   topics:
   - influencer
   - brand
-- year: 2026
+  pdf: /assets/papers/GrannyGoalstheappealofgranfluencersandtheirstrategiesforbrandingandsponsorship-2.pdf
+  figures:
+  - src: /images/papers/grannygoals-the-appeal-of-granfluencers-and-their-st-p11-fig1.webp
+    caption: Figure 1. Coding flowchart.
+    caption_zh: 图 1：研究流程与编码示意图。
+    alt: Figure 1. Coding flowchart.
+- year: June 2026
   type: journal
   title: Beautifully diverse? Self-representations and diversity preferences in avatar-mediated virtual environments
   authors: Xiangting Bernice Lin, Chen Lou, Ruoxi Fan, & Lin Qiu
@@ -50,17 +68,17 @@
   topics:
   - ai
   - social
-  pdf: "/assets/papers/beautifully-diverse-self-representations-and-diversity-preferences-in-.pdf"
+  pdf: /assets/papers/beautifully-diverse-self-representations-and-diversity-preferences-in-.pdf
   figures:
-  - src: "/images/papers/beautifully-diverse-self-representations-and-diver-p7-5.webp"
+  - src: /images/papers/beautifully-diverse-self-representations-and-diver-p7-5.webp
     caption: Example of platform with face-only avatars.
     caption_zh: 仅含面部头像的平台示例。
     alt: Six cartoon face-only avatars of varied skin tones, hairstyles and eye colors in a 3-by-2 grid.
-  - src: "/images/papers/beautifully-diverse-self-representations-and-diver-p10-7.webp"
+  - src: /images/papers/beautifully-diverse-self-representations-and-diver-p10-7.webp
     caption: Moderating effect of perceived diversity on the link between attractiveness and likelihood of joining a platform (Study 1).
     caption_zh: 感知多样性对吸引力与加入平台意愿之间关系的调节作用(研究一)。
     alt: Line chart of likelihood of joining a platform by low versus high attractiveness, with steeper rise for the high-diversity line.
-- year: 2026
+- year: March 2026
   type: journal
   title: 'Beyond ‘I fancy you’: measuring trans-parasocial relationships in influencer advertising'
   authors: Lou, C., Zhou, X., & Ai, P.
@@ -72,7 +90,13 @@
   summary_zh: 该研究通过四项研究开发并验证了一个三因子量表，用于测量跨准社会关系，即网红与粉丝之间的互惠、互动与共创关系。该量表有助于理论检验，并可用于评估与粉丝的关系强度。
   topics:
   - influencer
-- year: 2026
+  pdf: /assets/papers/BeyondIfancyyoumeasuringtrans-parasocialrelationshipsininfluenceradvertising.pdf
+  figures:
+  - src: /images/papers/beyond-i-fancy-you-measuring-trans-parasocial-relati-p6-fig1.webp
+    caption: Figure 1. The trajectory evolving from PSR to trans-PSR.
+    caption_zh: 图 1：论文图表。
+    alt: Figure 1. The trajectory evolving from PSR to trans-PSR.
+- year: April 2026
   type: journal
   title: 'Cultural Lag, Consumer Literacy, and Coping in AI-Enabled Advertising: A Theoretical Explication and Managerial Solutions'
   authors: Lou, C., Zhou, X., Lim, E. A., Chen, T., Tandoc, E. C., & Chattoraj, D.
@@ -85,12 +109,25 @@
   - ai
   - persuasion
   pdf_url: https://www.tandfonline.com/doi/pdf/10.1080/00913367.2026.2652377?needAccess=true
-- year: 2026
+  pdf: /assets/papers/CulturalLagConsumerLiteracyandCopinginAI-EnabledAdvertisingATheoreticalExplicationandManagerialSolutions.pdf
+  figures:
+  - src: /images/papers/cultural-lag-consumer-literacy-and-coping-in-ai-enab-p18-fig1.webp
+    caption: Figure 1. A timeline visualizing the cultural lag pertaining to AI-enabled advertising, consumer literacy and coping strategies, and solutions for consumer protection.
+    caption_zh: 图 1：研究流程与编码示意图。
+    alt: Figure 1. A timeline visualizing the cultural lag pertaining to AI-enabled advertising, consumer literacy and coping strategies, and solutions for consumer protection.
+- year: May 2026
   type: journal
   title: 'Into the blackbox: Laypeople’s folk theories about GAI chatbots'
   authors: Li, Z., Kim, N., & Lou, C.
   venue: Big Data & Society
-- year: 2026
+  pdf: /assets/papers/Into_the_black_box_Laypeoples_folk_theories_about.pdf
+  doi: 10.1177/20539517261447838
+  summary: 'Drawing on focus group discussions, this study examines laypeople''s folk theories about generative AI chatbots across three areas: knowledge sources and mechanisms, perceived characteristics, and user expectations. It shows how users build these mental models through terminology, direct interaction, and analogies, shaping their prompting and interaction strategies.'
+  summary_zh: 本研究通过焦点小组讨论，从知识来源与机制、感知特征和用户期望三个维度探讨普通用户对生成式人工智能聊天机器人的民间理论，揭示用户如何通过专业术语、直接互动和类比构建心理模型并指导交互策略。
+  topics:
+  - ai
+  - persuasion
+- year: June 2026
   type: journal
   title: 'Persuasion knowledge in algorithmically curated advertising on social media: insights from TikTok’s for you page'
   authors: Kang, H., Lou, C., Tan, M., & Win, Y. T.
@@ -103,12 +140,29 @@
   - persuasion
   - ai
   pdf_url: https://www.tandfonline.com/doi/pdf/10.1080/02650487.2026.2679840
-- year: 2026
+  pdf: /assets/papers/PersuasionknowledgeinalgorithmicallycuratedadvertisingonsocialmediainsightsfromTikToksforyoupage.pdf
+- year: December 2026
   type: journal
   title: 'Thematic Framing, Geographic Location, and Temporal Patterns in Depression Discourse on a Chinese Lifestyle Platform: Computational Analysis Using LDA and Sentiment Analysis'
   authors: Kong, J., Lou, C., & Wang, W.
   venue: JMIR Formative Research
-- year: 2025
+  doi: 10.2196/94706
+  pages: Vol. 10, e94706
+  summary: Using Latent Dirichlet Allocation topic modeling and sentiment analysis on Xiaohongshu (RedNote), this computational study investigates thematic framing, geographic distribution, and temporal patterns in depression-related discourse on a major Chinese lifestyle platform.
+  summary_zh: 本研究利用LDA主题模型与情感分析方法，对小红书平台上的抑郁症相关讨论进行计算内容分析，揭示其主题框架、地理分布及时间变化规律。
+  topics:
+  - social
+  pdf: /assets/papers/formative-2026-1-e94706.pdf
+  figures:
+  - src: /images/papers/thematic-framing-depression-discourse-p3-fig1.webp
+    caption: Figure 1. Topic coherence (C_v) and held-out log-perplexity across candidate topic numbers (K=4–12); the selected 8-topic solution is indicated.
+    caption_zh: 图 1：不同主题数（K=4–12）下的主题一致性与留出集对数困惑度，虚线标出最终选定的 8 主题模型。
+    alt: Line charts of topic coherence and model log perplexity across K=4 to 12 with a vertical dashed line at K=8.
+  - src: /images/papers/thematic-framing-depression-discourse-p7-fig2.webp
+    caption: Figure 2. Percentage of negative comments by IP-based location (regions with at least 50 comments; N=5038).
+    caption_zh: 图 2：按 IP 属地划分的负面评论比例（样本量至少 50 条的地区；N=5038）。
+    alt: Horizontal bar chart of negative comment percentages across Chinese provinces and Malaysia, ranging from 25.0% in Shanxi to 5.6% in Inner Mongolia.
+- year: October 2025
   type: chapter
   title: 'Catalysts of Consumer Behavior: Tracing the Evolution of Sources of Influence'
   authors: Chen Lou, & Junru Huang
@@ -121,15 +175,20 @@
   topics:
   - social
   - influencer
-- year: 2025
+- year: July 2025
   type: chapter
   title: 'Evolution of Ideals: Body Image Portrayals and Implications'
   authors: Chen Lou, Diotima Chattoraj, & Xiaotong Yu
-  venue: Rethinking Advertising
+  venue: 'Rethinking Advertising: Ethics and Effectiveness (Eds. K. M. Vandenberg & M. Tinger)'
   pages: 209-232
   doi: 10.1007/978-3-031-86536-7_12
   cited_by: 1
-- year: 2025
+  summary: Chapter 12 examines how body image portrayals in advertising have evolved and argues that diverse body sizes in media visuals are both commercially viable and essential for fostering healthier body image, calling for greater media literacy and representation across social platforms.
+  summary_zh: 第12章回顾了广告中身体形象呈现的演变，指出媒体视觉中多元体型的呈现兼具商业可行性与健康意义，呼吁提升媒体素养并推动跨平台的多元代表性。
+  topics:
+  - brand
+  - social
+- year: February 2025
   type: chapter
   title: Public Communication in the Age of Fake News
   authors: Shruti Malviya, Wong Pei Wen, Chen Lou, Hyunjin Kang, Edson C. Tandoc, & Andrew Duffy
@@ -141,7 +200,7 @@
   summary_zh: 本章通过深度访谈，考察假新闻的兴起如何影响新加坡公共传播者的角色、资源和日常工作。章节探讨了政府机构的传播人员如何看待并应对假新闻危机。
   topics:
   - social
-- year: 2025
+- year: November 2025
   type: journal
   title: 'Avatar diversity perception scale (ADPS): a new multidimensional measure for perceived human avatar diversity'
   authors: Xiangting Bernice Lin, Chen Lou, & Moon-Ho Ringo Ho
@@ -152,13 +211,13 @@
   summary_zh: 该研究通过访谈、问卷和验证性因子分析，开发了一个感知虚拟形象多样性的测量工具。该量表包含三个维度:感知异质性、多样性担忧和情境依赖的多样性。
   topics:
   - ai
-  pdf: "/assets/papers/avatar-diversity-perception-scale-adps-a-new-multidimensional-measure-.pdf"
+  pdf: /assets/papers/avatar-diversity-perception-scale-adps-a-new-multidimensional-measure-.pdf
   figures:
-  - src: "/images/papers/avatar-diversity-perception-scale-adps-a-new-multi-p8-3.webp"
+  - src: /images/papers/avatar-diversity-perception-scale-adps-a-new-multi-p8-3.webp
     caption: 'Confirmatory factor analysis of a three-factor model: diversity concerns, context-dependent diversity and perceived heterogeneity.'
     caption_zh: 三因素模型的验证性因子分析:多样性担忧、情境依赖的多样性与感知异质性。
     alt: CFA path diagram with three latent factors (Divc, Con, Het) linked by weighted arrows to numbered scale items.
-- year: 2025
+- year: August 2025
   type: journal
   title: 'Beyond persuasion Knowledge: Examining the roles of visual appeal, visual congruence, and social proof in influencer advertising'
   authors: Juan Kong, & Chen Lou
@@ -166,7 +225,22 @@
   pages: '104502'
   doi: 10.1016/j.jretconser.2025.104502
   cited_by: 40
-- year: 2025
+  pdf: /assets/papers/BeyondpersuasionKnowledge.pdf
+  summary: Grounded in self-congruity theory and the Elaboration Likelihood Model, a survey of 292 participants shows how visual congruence, visual appeal, and social proof boost consumer engagement with sponsored influencer content despite sponsorship disclosures, with ideal self-congruence acting as a key mediator.
+  summary_zh: 基于自我一致性理论与精细加工可能性模型，通过对292名受访者的调查，揭示视觉一致性、视觉吸引力与社会认同如何在存在赞助披露的情况下通过理想自我一致性提升消费者对网红赞助内容的参与度。
+  topics:
+  - influencer
+  - persuasion
+  figures:
+  - src: /images/papers/beyond-persuasion-knowledge-examining-the-roles-of-v-p4-fig1.webp
+    caption: Fig. 1. Research model.
+    caption_zh: 图 1：研究概念模型。
+    alt: Fig. 1. Research model.
+  - src: /images/papers/beyond-persuasion-knowledge-examining-the-roles-of-v-p7-fig2.webp
+    caption: Fig. 2. Research model with result Output.
+    caption_zh: 图 2：研究概念模型。
+    alt: Fig. 2. Research model with result Output.
+- year: November 2025
   type: journal
   title: 'Online brand activism in global controversies: emotion expression, gender stereotyping, and ideological responses'
   authors: Zhou, X., Lou, C., & Huang, X.
@@ -179,7 +253,21 @@
   topics:
   - brand
   - persuasion
-- year: 2025
+  pdf: /assets/papers/Onlinebrandactivisminglobalcontroversiesemotionexpressiongenderstereotypingandideologicalresponses-2.pdf
+  figures:
+  - src: /images/papers/online-brand-activism-in-global-controversies-emotio-p8-fig1.webp
+    caption: Figure 1. Conceptual model.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Conceptual model.
+  - src: /images/papers/online-brand-activism-in-global-controversies-emotio-p13-fig2.webp
+    caption: Figure 2. Interaction between brand gender and emotion expression (Experiment 1).
+    caption_zh: 图 2：交互效应与调节分析结果。
+    alt: Figure 2. Interaction between brand gender and emotion expression (Experiment 1).
+  - src: /images/papers/online-brand-activism-in-global-controversies-emotio-p16-fig4.webp
+    caption: Figure 4. Interaction between brand gender and emotion expression (Experiment 2).
+    caption_zh: 图 4：交互效应与调节分析结果。
+    alt: Figure 4. Interaction between brand gender and emotion expression (Experiment 2).
+- year: April 2025
   type: journal
   title: Planting trees in the metaverse changes self-identity and improves pro-environmental interests and attitudes towards the physical world
   authors: Lam J., Qin, L., Xie T., Lou, C., & Chan, S. H. M.,
@@ -190,17 +278,17 @@
   summary_zh: 两项实验考察在虚拟现实中进行环保行为是否会影响环境自我认同及对现实世界的态度。种植虚拟树木提高了环境自我认同，进而提升了对自然的环保兴趣与态度。
   topics:
   - ai
-  pdf: "/assets/papers/planting-trees-in-the-metaverse-changes-self-identity-and-improves-pro.pdf"
+  pdf: /assets/papers/planting-trees-in-the-metaverse-changes-self-identity-and-improves-pro.pdf
   figures:
-  - src: "/images/papers/planting-trees-in-the-metaverse-changes-self-ident-p8-2.webp"
+  - src: /images/papers/planting-trees-in-the-metaverse-changes-self-ident-p8-2.webp
     caption: 'Mediation analysis: environmental self-identity mediates the effect of condition on interest in environmental news.'
     caption_zh: 中介分析:环境自我认同在实验条件对环境新闻兴趣的影响中起中介作用。
     alt: Path diagram from condition to environmental self-identity to interest in environmental news, with coefficients and indirect effect.
-  - src: "/images/papers/planting-trees-in-the-metaverse-changes-self-ident-p8-1.webp"
+  - src: /images/papers/planting-trees-in-the-metaverse-changes-self-ident-p8-1.webp
     caption: 'Mediation analysis: environmental self-identity mediates the effect of condition on willingness to sacrifice for the environment.'
     caption_zh: 中介分析:环境自我认同在实验条件对为环境做出牺牲的意愿的影响中起中介作用。
     alt: Path diagram from condition to environmental self-identity to willingness to sacrifice for environment, with coefficients and indirect effect.
-- year: 2025
+- year: May 2025
   type: journal
   title: 'Social Virtual Influencer Effectiveness: Environmental Factor and Source Trust'
   authors: Chen, H., Lou, C., Wang, Y., & Lee Y.
@@ -213,7 +301,13 @@
   topics:
   - influencer
   - ai
-- year: 2025
+  pdf: /assets/papers/chen-et-al-2025-social-virtual-influencer-effectiveness-environmental-factor-and-source-trust.pdf
+  figures:
+  - src: /images/papers/social-virtual-influencer-effectiveness-environmenta-p8-fig1.webp
+    caption: Figure 1. A conceptual model.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. A conceptual model.
+- year: October 2025
   type: journal
   title: 'Vlog my life: how vloggers’ self-disclosure and co-creation with consumers influence relationship-building and advertising outcomes'
   authors: Duan, X., Lou, C., & Kim, H.
@@ -226,7 +320,21 @@
   topics:
   - influencer
   - brand
-- year: 2024
+  pdf: /assets/papers/Vlogmylifehowvloggersself-disclosureandco-creationwithconsumersinfluencerelationship-buildingandadvertisingoutcomes.pdf
+  figures:
+  - src: /images/papers/vlog-my-life-how-vloggers-self-disclosure-and-co-cre-p12-fig1.webp
+    caption: Figure 1. Proposed conceptual model.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Proposed conceptual model.
+  - src: /images/papers/vlog-my-life-how-vloggers-self-disclosure-and-co-cre-p22-fig5.webp
+    caption: Figure 5. Range of significant differences in perceived authenticity with the Johnson-Neyman point in study 2.
+    caption_zh: 图 5：交互效应与调节分析结果。
+    alt: Figure 5. Range of significant differences in perceived authenticity with the Johnson-Neyman point in study 2.
+  - src: /images/papers/vlog-my-life-how-vloggers-self-disclosure-and-co-cre-p24-fig6.webp
+    caption: Figure 6. Moderated serial mediation model in study 2.
+    caption_zh: 图 6：结构模型与路径系数结果。
+    alt: Figure 6. Moderated serial mediation model in study 2.
+- year: May 2024
   type: chapter
   title: Being an Influencer
   authors: Lou, C., Tan, H., & Lim, J.
@@ -238,7 +346,8 @@
   summary_zh: 本章通过对社交媒体网红的一对一深度访谈，考察他们如何处理与客户和品牌的合作。研究发现，网红需在真实性与客户及粉丝需求之间取得平衡，接受合作前会考虑多方面因素，并面临无薪或延迟付款等挑战。
   topics:
   - influencer
-- year: 2024
+  pdf: /assets/papers/Ch22_final_Beinganinfluencer.pdf
+- year: March 2024
   type: journal
   title: 'Charting New Waters in Influencer Advertising: Summary of Recent Inquiries'
   authors: Chen Lou, & S. Venus Jin
@@ -251,7 +360,8 @@
   topics:
   - influencer
   pdf_url: https://www.tandfonline.com/doi/pdf/10.1080/15252019.2024.2330254?download=true
-- year: 2024
+  pdf: /assets/papers/LouJin2024.ChartingNewWatersinInfluencerAdvertisingSummaryofRecentInquiries.pdf
+- year: February 2024
   type: journal
   title: I Feel Like Owning It! Exploring the Antecedents of Psychological Ownership and Its Impact on Brand Loyalty in Digital Content Marketing
   authors: Xie, Q., & Lou, C.
@@ -264,7 +374,13 @@
   topics:
   - brand
   - social
-- year: 2024
+  pdf: /assets/papers/XieLou2024.IFeelLikeOwningItExploringtheAntecedentsofPsychologicalOwnershipandItsImpactonBrandLoyaltyinDigitalContentMarketing.pdf
+  figures:
+  - src: /images/papers/i-feel-like-owning-it-exploring-the-antecedents-of-p-p13-fig2.webp
+    caption: Figure 2. Partial least squares–based structural equation modeling results. The R2 value for each endogenous variable is listed inside the parentheses. * p < .05; * p < .01; * p < .001.
+    caption_zh: 图 2：结构模型与路径系数结果。
+    alt: Figure 2. Partial least squares–based structural equation modeling results. The R2 value for each endogenous variable is listed inside the parentheses. * p < .05; * p < .01; * p < .001.
+- year: December 2024
   type: journal
   title: 'Local brands can’t be so gay: the effect of gay imagery explicitness on locally vs. globally positioned brands in China'
   authors: Zhang, L., Zhou, X., Lou, C., & Qiu, H.
@@ -277,7 +393,13 @@
   topics:
   - brand
   - persuasion
-- year: 2024
+  pdf: /assets/papers/IJAgayads2024.pdf
+  figures:
+  - src: /images/papers/local-brands-can-t-be-so-gay-the-effect-of-gay-image-p9-fig1.webp
+    caption: Figure 1. Conceptual model.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Conceptual model.
+- year: May 2024
   type: journal
   title: Social media influencers helping the world? uncovering their advantages and tipping factors in cause-related marketing
   authors: Lou, C., Zhou, X., & Xu, Q.
@@ -290,7 +412,8 @@
   topics:
   - influencer
   - brand
-- year: 2024
+  pdf: /assets/papers/Socialmediainfluencershelpingtheworlduncoveringtheiradvantagesandtippingfactorsincause-relatedmarketing.pdf
+- year: May 2024
   type: journal
   title: What Is Brand Activism? Explicating Consumers’ Perceptions of Its Characteristics, Authenticity, and Effectiveness
   authors: Lou, C., Goh, Y., Chang, D., Tan H., Yap X., & Zhang X.
@@ -302,7 +425,13 @@
   summary_zh: 该研究基于深度访谈，提出了品牌行动主义的新概念，并将其与企业社会责任区分开来。研究发现可衡量的行动、品牌与议题的契合以及一致性会影响感知真实性，且消费者总体上对此类行为评价积极。
   topics:
   - brand
-- year: 2024
+  pdf: /assets/papers/Louet.2024BAJIA.pdf
+  figures:
+  - src: /images/papers/what-is-brand-activism-explicating-consumers-percept-p7-fig1.webp
+    caption: Figure 1. Conceptual differences between BA and CSR and BA’s authenticity.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Conceptual differences between BA and CSR and BA’s authenticity.
+- year: September 2024
   type: journal
   title: What else is new about social media influencers? Uncovering their relation and content strategies, and the downsides of being famous
   authors: Lou, C., & Zhou, X.
@@ -314,8 +443,8 @@
   topics:
   - influencer
   - health
-  pdf: "/assets/papers/what-else-is-new-about-social-media-influencers-uncovering-their-relat.pdf"
-- year: 2024
+  pdf: /assets/papers/what-else-is-new-about-social-media-influencers-uncovering-their-relat.pdf
+- year: May 2024
   type: journal
   title: 'When Social Media Gets Political: How Message–Platform Match Affects Consumer Responses to Brand Activism Advertising'
   authors: Zhou, X., Lou, C., & Huang, X.
@@ -328,7 +457,13 @@
   topics:
   - brand
   - social
-- year: 2023
+  pdf: /assets/papers/WhenSocialMediaGetsPoliticalHowMessagePlatformMatchAffectsConsumerResponsestoBrandActivismAdvertising.pdf
+  figures:
+  - src: /images/papers/when-social-media-gets-political-how-message-platfor-p3-fig1.webp
+    caption: Figure 1. Research model. P ¼ pilot study, S1 ¼ Study 1, S2 ¼ Study 2.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Research model. P ¼ pilot study, S1 ¼ Study 1, S2 ¼ Study 2.
+- year: April 2023
   type: journal
   title: Do cultural orientations moderate the effect of online review features on review helpfulness? A case study of online movie reviews
   authors: Kong, J., & Lou, C.
@@ -340,22 +475,29 @@
   summary_zh: 该研究考察评论特征如何影响中国和美国在线电影评论的感知有用性，以及文化取向如何调节这些影响。评论长度、时效性、标题情感和情绪表达可预测有用性，文化差异调节了其中若干关系。
   topics:
   - social
-  pdf: "/assets/papers/do-cultural-orientations-moderate-the-effect-of-online-review-features.pdf"
+  pdf: /assets/papers/do-cultural-orientations-moderate-the-effect-of-online-review-features.pdf
   figures:
-  - src: "/images/papers/do-cultural-orientations-moderate-the-effect-of-on-p4-1.webp"
+  - src: /images/papers/do-cultural-orientations-moderate-the-effect-of-on-p4-1.webp
     caption: Proposed conceptual model.
     caption_zh: 拟议的概念模型。
     alt: Diagram of four review features (length, timeliness, title sentiment, negative emotions) predicting review helpfulness, moderated by culture orientations.
-  - src: "/images/papers/do-cultural-orientations-moderate-the-effect-of-on-p8-4.webp"
+  - src: /images/papers/do-cultural-orientations-moderate-the-effect-of-on-p8-4.webp
     caption: Interaction effects of review length, review timeliness, title sentiment and culture type on review helpfulness.
     caption_zh: 评论长度、评论时效性、标题情感与文化类型对评论有用性的交互效应图。
     alt: Three line plots comparing U.S. and China slopes of helpfulness votes against review length, timeliness and title sentiment.
-- year: 2023
+- year: January 2024
   type: journal
   title: Explicating the effects of in- vs. out-group membership and collective action framing on social media activism messages
   authors: Lou, C., Yap, C. N. R., Zhou, X., Lim J. A., Koh, M. T, & Tan, A.
   venue: International Journal of Communication
-- year: 2023
+  pdf: /assets/papers/ExplicatingtheEffectsofInVersusOutGroupMembershipandCollective.pdf
+  pages: 18, 1178-1201
+  summary: Informed by self-categorization theory and collective action framing, an online experiment tests how group membership (in-group vs. out-group) and message framing (diagnostic vs. motivational) shape responses to social media anti-racism activism messages in Singapore, showing out-group messages are more persuasive with a motivational frame.
+  summary_zh: 基于自我归类理论与集体行动框架，通过在线实验检验群体身份（内群体与外群体）与信息框架（诊断框架与动机框架）对新加坡社交媒体反种族主义倡议说服效果的影响，发现外群体发布者采用动机框架更具说服力。
+  topics:
+  - social
+  - persuasion
+- year: January 2023
   type: journal
   title: 'Flattering Me in the Right Way: Exploring Language Use and Ethnic Cues in Localized Advertising Among Singaporean Consumers'
   authors: Lou, C., Zhou, X., Huang, X., Goh, X., Lee, Y., Loon, K., & Por, X.
@@ -368,7 +510,8 @@
   topics:
   - persuasion
   - brand
-- year: 2023
+  pdf: /assets/papers/FlatteringMeintheRightWayExploringLanguageUseandEthnicCuesinLocalizedAdvertisingAmongSingaporeanConsumers.pdf
+- year: September 2023
   type: journal
   title: 'Modeling the Effects of Streamer Characteristics and Platform Affordances in Livestreaming E-Commerce: A Mixed-Methods Approach'
   authors: Zhou, X., & Lou, C.
@@ -381,7 +524,17 @@
   topics:
   - social
   - brand
-- year: 2023
+  pdf: /assets/papers/ModelingtheEffectsofStreamerCharacteristicsandPlatformAffordancesinLivestreamingE-CommerceAMixed-MethodsApproach.pdf
+  figures:
+  - src: /images/papers/modeling-the-effects-of-streamer-characteristics-and-p15-fig1.webp
+    caption: Figure 1. Proposed conceptual model.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Proposed conceptual model.
+  - src: /images/papers/modeling-the-effects-of-streamer-characteristics-and-p22-fig2.webp
+    caption: 'Figure 2. Study 2: Structural model with path coefficients.'
+    caption_zh: 图 2：结构模型与路径系数结果。
+    alt: 'Figure 2. Study 2: Structural model with path coefficients.'
+- year: January 2023
   type: journal
   title: 'Realistic skin vs. flawless skin: explicating the appeal of retouch-free advertising among Chinese women'
   authors: Yang, T., Lou, C., & Tandoc, E. C.
@@ -394,7 +547,17 @@
   topics:
   - health
   - persuasion
-- year: 2023
+  pdf: /assets/papers/RealisticskinvsflawlessskinexplicatingtheappealofretouchfreeadvertisingamongChinesewomen.pdf
+  figures:
+  - src: /images/papers/realistic-skin-vs-flawless-skin-explicating-the-appe-p11-fig1.webp
+    caption: Figure 1. Proposed Hypotheses Model.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Proposed Hypotheses Model.
+  - src: /images/papers/realistic-skin-vs-flawless-skin-explicating-the-appe-p20-fig3.webp
+    caption: Figure 3. Interaction Effect between model skin and retouch-free disclaimer on ad honesty in Study 2 (based on ANCOVA results).
+    caption_zh: 图 3：交互效应与调节分析结果。
+    alt: Figure 3. Interaction Effect between model skin and retouch-free disclaimer on ad honesty in Study 2 (based on ANCOVA results).
+- year: June 2023
   type: journal
   title: 'Transcendent Brand Activism Advertising: Explicating the Roles of Color and Message Framing in Advertising Effectiveness'
   authors: Zhou, X., Lou, C., & Huang, X.
@@ -407,7 +570,13 @@
   topics:
   - brand
   - persuasion
-- year: 2022
+  pdf: /assets/papers/TranscendentBrandActivismAdvertising.pdf
+  figures:
+  - src: /images/papers/transcendent-brand-activism-advertising-explicating-p8-fig1.webp
+    caption: Figure 1. Conceptual model.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Conceptual model.
+- year: August 2022
   type: chapter
   title: Reviewing the Commercial and Social Impact of Social Media Influencers
   authors: Lou, C., Chee, T., & Zhou, X.
@@ -419,8 +588,8 @@
   summary_zh: 本章系统回顾了142篇关于社交媒体网红影响的文献，并分为商业效应、文化效应、亲社会潜力和有效性四类。研究发现学界普遍认为可以让网红参与非商业项目，同时指出鉴于错误信息风险，应对网红营销加以规范。
   topics:
   - influencer
-  pdf: "/assets/papers/reviewing-the-commercial-and-social-impact-of-social-media-influencers.pdf"
-- year: 2022
+  pdf: /assets/papers/reviewing-the-commercial-and-social-impact-of-social-media-influencers.pdf
+- year: February 2022
   type: journal
   title: 'A new era of influencer marketing: Lessons from Recent Inquires and Thoughts on Future Directions'
   authors: Hudders, L., & Lou, C.
@@ -435,7 +604,8 @@
   - influencer
   - persuasion
   pdf_url: https://www.tandfonline.com/doi/pdf/10.1080/02650487.2022.2031729?needAccess=true
-- year: 2022
+  pdf: /assets/papers/AneweraofinfluencermarketingLessonsfromRecentInquiresandThoughtsonFutureDirections.pdf
+- year: August 2022
   type: journal
   title: 'AI agency vs. human agency: understanding human–AI interactions on TikTok and their implications for user engagement'
   authors: Hyunjin Kang, & Chen Lou
@@ -448,13 +618,13 @@
   topics:
   - ai
   - social
-  pdf: "/assets/papers/ai-agency-vs-human-agency-understanding-human-ai-interactions-on-tikto.pdf"
+  pdf: /assets/papers/ai-agency-vs-human-agency-understanding-human-ai-interactions-on-tikto.pdf
   figures:
-  - src: "/images/papers/ai-agency-vs-human-agency-understanding-human-ai-i-p9-1.webp"
+  - src: /images/papers/ai-agency-vs-human-agency-understanding-human-ai-i-p9-1.webp
     caption: A conceptual flow explicating AI plus user agency and its influences on user engagement on TikTok.
     caption_zh: 阐释人工智能与用户能动性及其对TikTok用户参与影响的概念流程。
     alt: Flow diagram from AI-powered affordances through human-AI agency collaboration to engagement with the medium and social-interactive engagement.
-- year: 2022
+- year: December 2022
   type: journal
   title: Authentically Fake? How Consumers Respond to the Influence of Virtual Influencers
   authors: Lou, C., Kiew, S. T., Chen, T., Lee, T. Y., Ong, J. E., & Phua, Z.
@@ -468,7 +638,8 @@
   topics:
   - influencer
   - ai
-- year: 2022
+  pdf: /assets/papers/AuthenticallyFakeHowConsumersRespondtotheInfluenceofVirtualInfluencers.pdf
+- year: July 2022
   type: journal
   title: Does Influencer–Follower Relationship Matter? Exploring How Relationship Norms and Influencer–Product Congruence Affect Advertising Effectiveness across Product Categories
   authors: Ju, I., & Lou, C.
@@ -481,7 +652,21 @@
   topics:
   - influencer
   - persuasion
-- year: 2022
+  pdf: /assets/papers/DoesInfluencerFollowerRelationshipMatterExploringHowRelationshipNormsandInfluencerProductCongruenceAffectAdvertisingEffectiveness.pdf
+  figures:
+  - src: /images/papers/does-influencer-follower-relationship-matter-explori-p7-fig1.webp
+    caption: 'Figure 1. Examples of stimuli: High and low congruence conditions, Study 1.'
+    caption_zh: 图 1：实验刺激材料示例。
+    alt: 'Figure 1. Examples of stimuli: High and low congruence conditions, Study 1.'
+  - src: /images/papers/does-influencer-follower-relationship-matter-explori-p13-fig4.webp
+    caption: 'Figure 4. Examples of stimuli: High and low congruence conditions, Study 2.'
+    caption_zh: 图 4：实验刺激材料示例。
+    alt: 'Figure 4. Examples of stimuli: High and low congruence conditions, Study 2.'
+  - src: /images/papers/does-influencer-follower-relationship-matter-explori-p14-fig5.webp
+    caption: 'Figure 5. (A) Low product involvement: two-way interaction between congruence and relationship norms on source cred- ibility; (B) low product involvement: two-way interaction between congruence and relationship norms on brand atti- tude; *p < .05.'
+    caption_zh: 图 5：交互效应与调节分析结果。
+    alt: 'Figure 5. (A) Low product involvement: two-way interaction between congruence and relationship norms on source cred- ibility; (B) low product involvement: two-way interaction between congruence and relationship norms on brand atti- tude; *p < .05.'
+- year: August 2022
   type: journal
   title: 'Fostering consumer engagement during an omnipresent victim crisis: understanding the role of values in pandemic-themed advertising'
   authors: Lou, C., Zhou, X., Huang, X., Qiu, C., & Yuan, M.
@@ -494,7 +679,13 @@
   topics:
   - brand
   - social
-- year: 2022
+  pdf: /assets/papers/Fosteringconsumerengagementduring.pdf
+  figures:
+  - src: /images/papers/fostering-consumer-engagement-during-an-omnipresent-p15-fig1.webp
+    caption: Figure 1. Overview of coding and analysis. *Nine ads’ videos were deactivated, and one video’s metrics could not be retrieved, leaving us with 286 videos for further analysis.
+    caption_zh: 图 1：研究流程与编码示意图。
+    alt: Figure 1. Overview of coding and analysis. *Nine ads’ videos were deactivated, and one video’s metrics could not be retrieved, leaving us with 286 videos for further analysis.
+- year: October 2022
   type: journal
   title: 'Influencer Marketing on Social Media: How Different Social Media Platforms Afford Influencer–Follower Relation and Drive Advertising Effectiveness'
   authors: Lou, C., Taylor, C. R., & Zhou, X.
@@ -508,7 +699,17 @@
   topics:
   - influencer
   - social
-- year: 2022
+  pdf: /assets/papers/InfluencerMarketingonSocialMediaHowDifferentSocialMediaPlatformsAffordInfluencerFollowerRelationandDriveAdvertisingEffectiveness.pdf
+  figures:
+  - src: /images/papers/influencer-marketing-on-social-media-how-different-s-p10-fig1.webp
+    caption: Figure 1. Conceptual model of social media platforms and influencer marketing effectiveness.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Conceptual model of social media platforms and influencer marketing effectiveness.
+  - src: /images/papers/influencer-marketing-on-social-media-how-different-s-p11-fig2.webp
+    caption: Figure 2. Illustration of study procedure.
+    caption_zh: 图 2：研究流程与编码示意图。
+    alt: Figure 2. Illustration of study procedure.
+- year: November 2022
   type: journal
   title: The rosy world of influencer marketing? Its bright and dark sides, and future research recommendations
   authors: Hudders, L., & Lou, C.
@@ -522,8 +723,8 @@
   topics:
   - influencer
   - health
-  pdf: "/assets/papers/the-rosy-world-of-influencer-marketing-its-bright-and-dark-sides-and-f.pdf"
-- year: 2021
+  pdf: /assets/papers/the-rosy-world-of-influencer-marketing-its-bright-and-dark-sides-and-f.pdf
+- year: July 2021
   type: journal
   title: 'Bots vs. humans: how schema congruity, contingency-based interactivity, and sympathy influence consumer perceptions and patronage intentions'
   authors: Lou, C., Kang, H., & Tse, C.
@@ -537,7 +738,8 @@
   topics:
   - ai
   - persuasion
-- year: 2021
+  pdf: /assets/papers/Louetal2021.IJA_Botsvshumanshowschemacongruitycontingencybasedinteractivityandsympathyinfluenceconsumerperceptionsandpatronageintentions.pdf
+- year: July 2021
   type: journal
   title: 'Investigating the role of professional disruption in Chinese journalists’ embrace of public relations: a social identity perspective'
   authors: Qiu, H., & Lou, C.
@@ -549,7 +751,13 @@
   summary_zh: 这项调查研究考察了传统新闻媒体经济表现和社会地位的下滑是否与中国记者参与公共关系工作相关。研究发现了两条路径，即对从事公关的同事的认同或对公关从业者的不认同在其中起中介作用。
   topics:
   - social
-- year: 2021
+  pdf: /assets/papers/QiuLou2021.InvestigatingtheroleofprofessionaldisruptioninChinesejournalistsembraceofpublicrelationsasocialidentityperspective.pdf
+  figures:
+  - src: /images/papers/investigating-the-role-of-professional-disruption-in-p14-fig1.webp
+    caption: Figure 1. Path model predicting journalists’ engagement in PR. Note. †p < 0.10, *p < 0.05, *p < 0.01, *p < 0.001.
+    caption_zh: 图 1：结构模型与路径系数结果。
+    alt: Figure 1. Path model predicting journalists’ engagement in PR. Note. †p < 0.10, *p < 0.05, *p < 0.01, *p < 0.001.
+- year: May 2021
   type: journal
   title: 'Navigating Sexual Racism in the Sexual Field: Compensation for and Disavowal of Marginality by Racial Minority Grindr Users in Singapore'
   authors: Ang, M., Tan, J. C., & Lou, C.
@@ -562,7 +770,8 @@
   topics:
   - social
   pdf_url: https://academic.oup.com/jcmc/article-pdf/26/3/129/39609063/zmab003.pdf
-- year: 2021
+  pdf: /assets/papers/AngTanLou2021.pdf
+- year: March 2021
   type: journal
   title: 'Social Media Influencers and Followers: Theorization of a Trans-Parasocial Relation and Explication of Its Implications for Influencer Advertising'
   authors: Lou, C.
@@ -576,7 +785,17 @@
   topics:
   - influencer
   - persuasion
-- year: 2021
+  pdf: /assets/papers/Lou2021.SocialMediaInfluencersandFollowersTheorizationofaTransParasocialRelationandExplicationofItsImplicationsforInfluencerAdvertising.pdf
+  figures:
+  - src: /images/papers/social-media-influencers-and-followers-theorization-p9-fig1.webp
+    caption: Figure 1. The key characteristics of parasocial relation and trans-parasocial relation.
+    caption_zh: 图 1：核心概念对比示意图。
+    alt: Figure 1. The key characteristics of parasocial relation and trans-parasocial relation.
+  - src: /images/papers/social-media-influencers-and-followers-theorization-p13-fig2.webp
+    caption: Figure 2. The processes through which followers react to influencer-sponsored content in view of the trans-parasocial relation and default expectations.
+    caption_zh: 图 2：核心概念对比示意图。
+    alt: Figure 2. The processes through which followers react to influencer-sponsored content in view of the trans-parasocial relation and default expectations.
+- year: October 2021
   type: journal
   title: Understanding the impact of influencers’ responses to negative follower comments on the persuasiveness of sponsored Instagram posts
   authors: Liselot Hudders, Chen Lou, & Marloes de Brabandere
@@ -589,7 +808,17 @@
   topics:
   - influencer
   - persuasion
-- year: 2021
+  pdf: /assets/papers/2021Huddersetal.IJA_UnderstandingtheimpactofinfluencersresponsestonegativefollowercommentsonthepersuasivenessofsponsoredInstagramposts.pdf
+  figures:
+  - src: /images/papers/understanding-the-impact-of-influencers-responses-to-p10-fig1.webp
+    caption: Figure 1. Conceptual model.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Conceptual model.
+  - src: /images/papers/understanding-the-impact-of-influencers-responses-to-p16-fig3.webp
+    caption: Figure 3. Results moderated sequential mediation.
+    caption_zh: 图 3：结构模型与路径系数结果。
+    alt: Figure 3. Results moderated sequential mediation.
+- year: March 2021
   type: journal
   title: 'When Motivations Meet Affordances: News Consumption on Telegram'
   authors: Lou, C., Tandoc Jr., E. C., Hong, L., Pong X., Lye W., Sng N.
@@ -601,7 +830,8 @@
   summary_zh: 该访谈研究运用使用与满足理论和可供性概念，考察Telegram上的新闻消费。研究发现社交、信息和效率是主要动机，而可定制性、易获取性、美观性和活动同时性等可供性促进了这一行为。
   topics:
   - social
-- year: 2020
+  pdf: /assets/papers/Louet.2021Telegram.pdf
+- year: October 2020
   type: journal
   title: A Sponsorship Disclosure is Not Enough? How Advertising Literacy Intervention Affects Consumer Reactions to Sponsored Influencer Posts
   authors: Lou, C., Ma, W., & Feng, Y.
@@ -614,7 +844,21 @@
   topics:
   - persuasion
   - influencer
-- year: 2020
+  pdf: /assets/papers/Louet.2020JPM.pdf
+  figures:
+  - src: /images/papers/a-sponsorship-disclosure-is-not-enough-how-advertisi-p9-fig1.webp
+    caption: Figure 1. The Hypothesized Moderated Serial Mediation Model. Note. CPK ¼ conceptual persuasion knowledge; APK ¼ attitudinal persuasion knowledge, PI ¼ purchase intentions; serial mediation model simultaneously being tested in ad literacy intervention condition & control condition.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. The Hypothesized Moderated Serial Mediation Model. Note. CPK ¼ conceptual persuasion knowledge; APK ¼ attitudinal persuasion knowledge, PI ¼ purchase intentions; serial mediation model simultaneously being tested in ad literacy intervention condition & control condition.
+  - src: /images/papers/a-sponsorship-disclosure-is-not-enough-how-advertisi-p17-fig2.webp
+    caption: Figure 2. Estimates for Serial Mediation Model Under the Advertising Literacy Intervention Condition. Note. * p < .01; * p < .001.
+    caption_zh: 图 2：结构模型与路径系数结果。
+    alt: Figure 2. Estimates for Serial Mediation Model Under the Advertising Literacy Intervention Condition. Note. * p < .01; * p < .001.
+  - src: /images/papers/a-sponsorship-disclosure-is-not-enough-how-advertisi-p18-fig3.webp
+    caption: Figure 3. Estimates for Serial Mediation Model Under the Nonintervention Control Condition Note. Dashed path indicates nonsignificant relationship; * p <.01; * p <.001.
+    caption_zh: 图 3：结构模型与路径系数结果。
+    alt: Figure 3. Estimates for Serial Mediation Model Under the Nonintervention Control Condition Note. Dashed path indicates nonsignificant relationship; * p <.01; * p <.001.
+- year: June 2020
   type: journal
   title: Alcohol Brands Being Socially Responsible on Social Media? When and How Warning Conspicuity and Warning Integration Decrease the Efficacy of Alcohol Brand Posts among Under-Drinking-Age Youth
   authors: Lou, C., & Alhabash, S.
@@ -627,7 +871,13 @@
   topics:
   - persuasion
   - health
-- year: 2020
+  pdf: /assets/papers/AlcoholBrandsBeingSociallyResponsibleonSocialMediaWhenandHowWarningConspicuityandWarningIntegrationDecreasetheEfficacyofAlcohol.pdf
+  figures:
+  - src: /images/papers/alcohol-brands-being-socially-responsible-on-social-p7-fig1.webp
+    caption: Figure 1. Proposed conceptual model.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Proposed conceptual model.
+- year: August 2020
   type: journal
   title: Curating Luxe Experiences Online? Explicating the Mechanisms of Luxury Content Marketing in Cultivating Brand Loyalty
   authors: Xie, Q., & Lou, C.
@@ -640,7 +890,13 @@
   topics:
   - brand
   - social
-- year: 2020
+  pdf: /assets/papers/XieLou2020.pdf
+  figures:
+  - src: /images/papers/curating-luxe-experiences-online-explicating-the-mec-p8-fig1.webp
+    caption: Figure 1. Proposed conceptual model.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Proposed conceptual model.
+- year: May 2020
   type: journal
   title: 'How Social Media Influencers Foster Relationships with Followers: The Roles of Source Credibility and Fairness in Parasocial Relationship and Product Interest'
   authors: Yuan, S., & Lou, C.
@@ -653,7 +909,17 @@
   summary_zh: 这项在线调查研究考察了哪些因素影响社交媒体网红与粉丝之间的准社会关系，以及这种关系如何影响对所推广产品的兴趣。吸引力、相似性以及程序公平和人际公平与这种关系正相关，该关系在这些因素对产品兴趣的影响中起中介作用。
   topics:
   - influencer
-- year: 2020
+  pdf: /assets/papers/HowSocialMediaInfluencersFosterRelationshipswithFollowersTheRolesofSourceCredibilityandFairnessinParasocialRelationshipandProduct.pdf
+  figures:
+  - src: /images/papers/how-social-media-influencers-foster-relationships-wi-p10-fig1.webp
+    caption: Figure 1. Integrated conceptual model.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Integrated conceptual model.
+  - src: /images/papers/how-social-media-influencers-foster-relationships-wi-p12-fig2.webp
+    caption: Figure 2. Regression coefficients in the model. Solid line indicates significant path; dotted line indicates nonsignificant path; *p < .05; *p < .01; *p < .001.
+    caption_zh: 图 2：结构模型与路径系数结果。
+    alt: Figure 2. Regression coefficients in the model. Solid line indicates significant path; dotted line indicates nonsignificant path; *p < .05; *p < .01; *p < .001.
+- year: July 2020
   type: journal
   title: 'Opportunities and Challenges: Professional Development Programming in Media and Communication Education'
   authors: Jerry Crawford, Jan Lauren Boyles, Terri Hernandez, Chen Lou, Hong Cheng, & David Perlmutter
@@ -666,7 +932,8 @@
   topics:
   - social
   pdf_url: https://doi.org/10.1177/1077695820926835
-- year: 2020
+  pdf: /assets/papers/Opportunities_and_Challenges_Professional_Developm.pdf
+- year: July 2020
   type: journal
   title: Something social, something entertaining? How digital content marketing augments consumer experience and brand loyalty
   authors: Lou, C., & Xie, Q.
@@ -680,7 +947,21 @@
   topics:
   - brand
   - social
-- year: 2020
+  pdf: /assets/papers/SomethingsocialsomethingentertainingHowdigitalcontentmarketingaugmentsconsumerexperienceandbrandloyalty.pdf
+  figures:
+  - src: /images/papers/something-social-something-entertaining-how-digital-p11-fig1.webp
+    caption: Figure 1. Proposed conceptual model.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Proposed conceptual model.
+  - src: /images/papers/something-social-something-entertaining-how-digital-p18-fig3.webp
+    caption: Figure 3. Low Product Involvement Subsample Model with Unstandardized Estimates. Note. Dashed lines indicate non-significant relationships. * p <.01, * p < .001.
+    caption_zh: 图 3：结构模型与路径系数结果。
+    alt: Figure 3. Low Product Involvement Subsample Model with Unstandardized Estimates. Note. Dashed lines indicate non-significant relationships. * p <.01, * p < .001.
+  - src: /images/papers/something-social-something-entertaining-how-digital-p18-fig2.webp
+    caption: Figure 2. High product involvement subsample model with unstandardized estimates. Note. Dashed lines indicate non-significant relationships. * p <.01, * p < .001.
+    caption_zh: 图 2：结构模型与路径系数结果。
+    alt: Figure 2. High product involvement subsample model with unstandardized estimates. Note. Dashed lines indicate non-significant relationships. * p <.01, * p < .001.
+- year: August 2020
   type: journal
   title: 'Trick or Drink: Offline and Social Media Hierarchical Normative Influences on Halloween Celebration Drinking'
   authors: Alhabash, S., Kanver, D., Lou, C., Smith, S. W., & Tan, P. N.
@@ -693,7 +974,13 @@
   topics:
   - health
   - social
-- year: 2020
+  pdf: /assets/papers/TrickorDrinkOfflineandSocialMediaHierarchicalNormativeInfluencesonHalloweenCelebrationDrinking.pdf
+  figures:
+  - src: /images/papers/trick-or-drink-offline-and-social-media-hierarchical-p5-fig1.webp
+    caption: Figure 1. Main and interaction effects of posting and interacting with alcohol- related social media content during Halloween on drinks consumed by self, U.S. peer, and close social media friend.
+    caption_zh: 图 1：交互效应与调节分析结果。
+    alt: Figure 1. Main and interaction effects of posting and interacting with alcohol- related social media content during Halloween on drinks consumed by self, U.S. peer, and close social media friend.
+- year: September 2020
   type: journal
   title: Which model looks most like me? Explicating the impact of body image advertisements on female consumer well-being and consumption behaviour across brand categories
   authors: Chen Lou, & Caleb H. Tse
@@ -706,7 +993,8 @@
   topics:
   - health
   - persuasion
-- year: 2019
+  pdf: /assets/papers/LouTse2020.pdf
+- year: May 2019
   type: journal
   title: Does non-hard-sell content really work? Leveraging the value of branded content marketing in brand building
   authors: Lou, C., Xie, Q., Feng, Y., & Kim, W.
@@ -720,7 +1008,8 @@
   topics:
   - brand
   - social
-- year: 2019
+  pdf: /assets/papers/CL_JPBM-07-2018-1948.pdf
+- year: November 2019
   type: journal
   title: Fancying the New Rich and Famous? Explicating the Roles of Influencer Content, Credibility, and Parental Mediation in Adolescents’ Parasocial Relationship, Materialism, and Purchase Intentions
   authors: Lou, C., & Kim H.
@@ -733,17 +1022,17 @@
   topics:
   - influencer
   - health
-  pdf: "/assets/papers/fancying-the-new-rich-and-famous-explicating-the-roles-of-influencer-c.pdf"
+  pdf: /assets/papers/fancying-the-new-rich-and-famous-explicating-the-roles-of-influencer-c.pdf
   figures:
-  - src: "/images/papers/fancying-the-new-rich-and-famous-explicating-the-r-p6-2.webp"
+  - src: /images/papers/fancying-the-new-rich-and-famous-explicating-the-r-p6-2.webp
     caption: Proposed conceptual model.
     caption_zh: 拟议的概念模型。
     alt: Model linking content, source and parental influence to parasocial relationship, materialism and purchase intentions, with hypotheses H1 to H7.
-  - src: "/images/papers/fancying-the-new-rich-and-famous-explicating-the-r-p11-4.webp"
+  - src: /images/papers/fancying-the-new-rich-and-famous-explicating-the-r-p11-4.webp
     caption: The structural model with path coefficients. Dashed lines indicate non-significant relationships.
     caption_zh: 带路径系数的结构模型。虚线表示不显著的关系。
     alt: Structural model with standardized path coefficients, R-squared values and dashed lines for non-significant paths.
-- year: 2019
+- year: October 2018
   type: journal
   title: 'Influencer Marketing: How Message Value and Credibility Affect Consumer Trust of Branded Content on Social Media'
   authors: Lou, C., & Yuan, S.
@@ -757,7 +1046,17 @@
   topics:
   - influencer
   - brand
-- year: 2019
+  pdf: /assets/papers/InfluencerMarketingHowMessageValueandCredibilityAffectConsumerTrustofBrandedContentonSocialMedia.pdf
+  figures:
+  - src: /images/papers/influencer-marketing-how-message-value-and-credibili-p7-fig1.webp
+    caption: Figure 1. Proposed model.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Proposed model.
+  - src: /images/papers/influencer-marketing-how-message-value-and-credibili-p12-fig2.webp
+    caption: Figure 2. Partial least squares (PLS) path model. Only significant paths are shown; †p < .10; *p < .05; *p < .01; *p < .001.
+    caption_zh: 图 2：结构模型与路径系数结果。
+    alt: Figure 2. Partial least squares (PLS) path model. Only significant paths are shown; †p < .10; *p < .05; *p < .01; *p < .001.
+- year: September 2019
   type: journal
   title: 'Investigating Consumer Engagement with Influencer- vs. Brand-Promoted Ads: The Roles of Source and Disclosure'
   authors: Lou, C., Tan, S., & Chen, X.
@@ -771,13 +1070,25 @@
   topics:
   - influencer
   - persuasion
-- year: 2019
+  pdf: /assets/papers/Article4_JIA.pdf
+  figures:
+  - src: /images/papers/investigating-consumer-engagement-with-influencer-vs-p4-fig1.webp
+    caption: 'Figure 1. Proposed conceptual model: Sponsorship disclosure influences followers’ engagement with influencer-promoted ads only.'
+    caption_zh: 图 1：研究概念模型。
+    alt: 'Figure 1. Proposed conceptual model: Sponsorship disclosure influences followers’ engagement with influencer-promoted ads only.'
+- year: August 2019
   type: journal
   title: 'Plain packaging and tobacco trade marks: A constitutional and empirical study from Singapore'
   authors: Marsoof, A., Lou, C., & Kim, H.
   venue: European Intellectual Property Review
-  pages: 555-563
-- year: 2019
+  pages: 41(9), 555-563
+  pdf: /assets/papers/Plain_packaging_and_tobacco_trade_marks.pdf
+  summary: Combining constitutional legal analysis with an empirical study in Singapore, this article evaluates the 2019 tobacco plain packaging law prohibiting trademarks and logos on packs, assessing commercial free-speech rights alongside how pack plainness and brand familiarity affect smokers' evaluations and quitting intentions.
+  summary_zh: 本文结合宪法法律分析与新加坡实证研究，评估2019年禁止烟草包装展示商标与标识的素面包装法案，探讨商业言论自由以及包装素面化和品牌熟悉度对吸烟者评价与戒烟意愿的影响。
+  topics:
+  - brand
+  - persuasion
+- year: April 2019
   type: journal
   title: 'The Key to 360-Degree Video Advertising: An Examination of the Degree of Narrative Structure'
   authors: Feng, Y., Xie, Q. & Lou, C.
@@ -790,9 +1101,15 @@
   topics:
   - ai
   - persuasion
-- year: 2019
+  pdf: /assets/papers/TheKeyto360DegreeVideoAdvertisingAnExaminationoftheDegreeofNarrativeStructure.pdf
+  figures:
+  - src: /images/papers/the-key-to-360-degree-video-advertising-an-examinati-p8-fig1.webp
+    caption: FIG. 1. Conceptual model.
+    caption_zh: 图 1：研究概念模型。
+    alt: FIG. 1. Conceptual model.
+- year: October 2019
   type: journal
-  title: "“Average-Sized” Models Do Sell, But What About in East Asia? A Cross-Cultural Investigation of U.S. and Singaporean Women"
+  title: “Average-Sized” Models Do Sell, But What About in East Asia? A Cross-Cultural Investigation of U.S. and Singaporean Women
   authors: Lou, C., Tse, C. H., & Lwin, M. O.
   venue: Journal of Advertising
   pages: 512-531
@@ -803,7 +1120,17 @@
   topics:
   - health
   - persuasion
-- year: 2018
+  pdf: /assets/papers/Article1_JA.pdf
+  figures:
+  - src: /images/papers/average-sized-models-do-sell-but-what-about-in-east-p5-fig1.webp
+    caption: 'FIG. 1. Study 1: The hypothesized moderated mediation model predicting brand purchase intentions. The same model was tested in Study 2, with culture being replaced with societal view of thinness.'
+    caption_zh: 图 1：研究概念模型。
+    alt: 'FIG. 1. Study 1: The hypothesized moderated mediation model predicting brand purchase intentions. The same model was tested in Study 2, with culture being replaced with societal view of thinness.'
+  - src: /images/papers/average-sized-models-do-sell-but-what-about-in-east-p11-fig2.webp
+    caption: 'FIG. 2. Study 2: Range of significant differences in purchase intentions.'
+    caption_zh: 图 2：交互效应与调节分析结果。
+    alt: 'FIG. 2. Study 2: Range of significant differences in purchase intentions.'
+- year: January 2018
   type: journal
   title: 'Pathways to Virality: Psychophysiological Responses Preceding Likes,Shares, Comments, and Status Updates on Facebook'
   authors: Alhabash, S., Mutairi, N., Lou, C., & Kim, W.
@@ -816,7 +1143,17 @@
   topics:
   - social
   - persuasion
-- year: 2018
+  pdf: /assets/papers/alhabash2018.pdf
+  figures:
+  - src: /images/papers/pathways-to-virality-psychophysiological-responses-p-p12-fig1.webp
+    caption: Figure 1. Heart rate change (BPM/second, averaged for four time segments) as a function of activity type over three time segments following a constant baseline.
+    caption_zh: 图 1：实验结果统计图表。
+    alt: Figure 1. Heart rate change (BPM/second, averaged for four time segments) as a function of activity type over three time segments following a constant baseline.
+  - src: /images/papers/pathways-to-virality-psychophysiological-responses-p-p14-fig2.webp
+    caption: Figure 2. Mean heart rate and SCL preceding ‘liking’ a facebook post (A & B, respectively) and posting a status update (C & D, respectively) in directed use segments.
+    caption_zh: 图 2：实验结果统计图表。
+    alt: Figure 2. Mean heart rate and SCL preceding ‘liking’ a facebook post (A & B, respectively) and posting a status update (C & D, respectively) in directed use segments.
+- year: October 2018
   type: journal
   title: 'Platform-swinging in a poly-social-media context: How and why users navigate multiple social media platforms'
   authors: Tandoc, E. C., Lou, C., & Lee, V.
@@ -829,7 +1166,8 @@
   summary_zh: 基于对新加坡社交媒体用户的焦点小组讨论，该研究考察了平台切换，即常规性地使用多个社交媒体平台。用户这样做是为了关系管理和自我呈现的满足，而平台切换帮助他们克服结构、社交和规范方面的障碍，获得更多满足。
   topics:
   - social
-- year: 2017
+  pdf: /assets/papers/Article3JCMC.pdf
+- year: October 2017
   type: journal
   title: 'Understanding Non-Profit and For-Profit Social Marketing on Social Media: The Case of Anti-Texting While Driving'
   authors: Lou, C., & Alhabash, S.
@@ -842,7 +1180,21 @@
   topics:
   - persuasion
   - health
-- year: 2016
+  pdf: /assets/papers/LouJPM.pdf
+  figures:
+  - src: /images/papers/understanding-non-profit-and-for-profit-social-marke-p10-fig1.webp
+    caption: Figure 1. Hypothesized Moderated Mediation Model.
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Hypothesized Moderated Mediation Model.
+  - src: /images/papers/understanding-non-profit-and-for-profit-social-marke-p16-fig2.webp
+    caption: Figure 2. Moderated Mediation Model Test Results. Note. * p < .05.
+    caption_zh: 图 2：结构模型与路径系数结果。
+    alt: Figure 2. Moderated Mediation Model Test Results. Note. * p < .05.
+  - src: /images/papers/understanding-non-profit-and-for-profit-social-marke-p17-fig3.webp
+    caption: Figure 3. Interaction effect of message source and source-cause congruence on behavioral intentions.
+    caption_zh: 图 3：交互效应与调节分析结果。
+    alt: Figure 3. Interaction effect of message source and source-cause congruence on behavioral intentions.
+- year: August 2016
   type: journal
   title: Does being a jerk work? Examining the effect of aggressive risk communication in the context of science blogs
   authors: Yuan, S., Besley, J. C., & Lou, C.
@@ -855,7 +1207,17 @@
   topics:
   - persuasion
   - social
-- year: 2016
+  pdf: /assets/papers/Besley2016Doesbeingajerkwork.pdf
+  figures:
+  - src: /images/papers/does-being-a-jerk-work-examining-the-effect-of-aggre-p6-fig1.webp
+    caption: Figure 1. Hypothesized model for PROCESS analysis (Model 4).
+    caption_zh: 图 1：研究概念模型。
+    alt: Figure 1. Hypothesized model for PROCESS analysis (Model 4).
+  - src: /images/papers/does-being-a-jerk-work-examining-the-effect-of-aggre-p11-fig2.webp
+    caption: Figure 2. Hypothesized model for PROCESS analysis (Model 4).
+    caption_zh: 图 2：研究概念模型。
+    alt: Figure 2. Hypothesized model for PROCESS analysis (Model 4).
+- year: May 2016
   type: journal
   title: Press nationalism emerges in pollution disaster reporting
   authors: Lou, C., Wagner, C. B., & Cheng, H.
@@ -867,7 +1229,8 @@
   summary_zh: 这项内容分析考察了《纽约时报》和《华盛顿邮报》如何报道博帕尔毒气泄漏和英国石油墨西哥湾漏油事件。博帕尔事件的报道淡化了这家美国公司的责任，而英国石油漏油事件的报道则强调这家外资公司的过失。
   topics:
   - social
-- year: 2016
+  pdf: /assets/papers/NewspaperResearchJournal-2016-Lou-0739532916648958.pdf
+- year: March 2016
   type: journal
   title: Saw It on Facebook, Drank It at the Bar! Effects of Exposure to Facebook Alcohol Ads on Alcohol-Related Behaviors
   authors: Alhabash, S., McAlister, A. R., Kim, W., Lou, C., Cunningham, C., Quilliam, E. T., & Richards, J. I.
@@ -881,7 +1244,21 @@
   - health
   - persuasion
   pdf_url: http://aquaticcommons.org/25570/1/46309.pdf
-- year: 2015
+  pdf: /assets/papers/SawItonFacebookDrankItattheBarEffectsofExposuretoFacebookAlcoholAdsonAlcoholRelatedBehaviors.pdf
+  figures:
+  - src: /images/papers/saw-it-on-facebook-drank-it-at-the-bar-effects-of-ex-p9-fig2.webp
+    caption: Figure 2. Sample experimental stimuli.
+    caption_zh: 图 2：实验刺激材料示例。
+    alt: Figure 2. Sample experimental stimuli.
+  - src: /images/papers/saw-it-on-facebook-drank-it-at-the-bar-effects-of-ex-p11-fig4.webp
+    caption: Figure 4. Participants’ gift card choice, as a function of advertised beverage type condition.
+    caption_zh: 图 4：实验结果统计图表。
+    alt: Figure 4. Participants’ gift card choice, as a function of advertised beverage type condition.
+  - src: /images/papers/saw-it-on-facebook-drank-it-at-the-bar-effects-of-ex-p11-fig5.webp
+    caption: Figure 5. Effect of beverage type on gift card choice, moderated by AUDIT.
+    caption_zh: 图 5：实验结果统计图表。
+    alt: Figure 5. Effect of beverage type on gift card choice, moderated by AUDIT.
+- year: August 2014
   type: chapter
   title: Presence or Absence of Unit Price Display and Its Influence on Snack Food Choices
   authors: Cash, S.B., McAlister, A.R., Lou, C.
@@ -889,7 +1266,11 @@
   pages: 179-182
   doi: 10.1007/978-3-319-19428-8_49
   cited_by: 1
-- year: 2015
+  summary: This study investigates whether the presence or absence of unit price information on shelf labels influences consumers' snack food choices and decision-making processes.
+  summary_zh: 本研究探讨货架标签上单位价格信息的有无如何影响消费者的零食选择与决策过程。
+  topics:
+  - persuasion
+- year: December 2014
   type: journal
   title: 'Alcohol''s Getting a Bit More Social: When Alcohol Marketing Messages on Facebook Increase Young Adults’ Intentions to Imbibe'
   authors: Alhabash, S., McAlister, A. R., Quilliam, E. T., Richards, J. I., & Lou, C.
@@ -903,7 +1284,8 @@
   topics:
   - health
   - social
-- year: 2015
+  pdf: /assets/papers/MCS.pdf
+- year: July 2015
   type: journal
   title: 'From Clicks to Behaviors: The Mediating Effect of Intentions to Like, Share, and Comment on the Relationship Between Message Evaluations and Offline Behavioral Intentions'
   authors: Alhabash, S., McAlister, A. R., Lou, C., & Hagerstrom, A.
@@ -917,3 +1299,17 @@
   topics:
   - social
   - persuasion
+  pdf: /assets/papers/FromClickstoBehaviorsTheMediatingEffectofIntentionstoLikeShareandCommentontheRelationshipBetweenMessageEvaluationsandOffline.pdf
+  figures:
+  - src: /images/papers/from-clicks-to-behaviors-the-mediating-effect-of-int-p9-fig3.webp
+    caption: 'FIG. 3. Sample experimental stimuli for Experiment 2: Alcohol Texts From Last Night post with high likes, high shares, and pro-alcohol display ad. (Color ﬁgure available online.)'
+    caption_zh: 图 3：实验刺激材料示例。
+    alt: 'FIG. 3. Sample experimental stimuli for Experiment 2: Alcohol Texts From Last Night post with high likes, high shares, and pro-alcohol display ad. (Color ﬁgure available online.)'
+  - src: /images/papers/from-clicks-to-behaviors-the-mediating-effect-of-int-p10-fig4.webp
+    caption: 'FIG. 4. Sample experimental stimuli for Experiment 3: Highly arousing video with high views. (Color ﬁgure available online.)'
+    caption_zh: 图 4：实验刺激材料示例。
+    alt: 'FIG. 4. Sample experimental stimuli for Experiment 3: Highly arousing video with high views. (Color ﬁgure available online.)'
+  - src: /images/papers/from-clicks-to-behaviors-the-mediating-effect-of-int-p12-fig5.webp
+    caption: 'FIG. 5. Sample experimental stimuli for Experiment 4: Viral ad with positive valence and high arousal. (Color ﬁgure available online.)'
+    caption_zh: 图 5：实验刺激材料示例。
+    alt: 'FIG. 5. Sample experimental stimuli for Experiment 4: Viral ad with positive valence and high arousal. (Color ﬁgure available online.)'

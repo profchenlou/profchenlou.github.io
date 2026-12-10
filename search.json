@@ -35,12 +35,12 @@ permalink: /search.json
 {%- endfor -%}
 {%- for member in site.data.team -%}
 {%- assign group_zh = member.group -%}
-{%- if member.group == "Ph.D." -%}{%- assign group_zh = "博士生" -%}{%- elsif member.group contains "M.A." -%}{%- assign group_zh = "传播学硕士生" -%}{%- endif -%}
-,{"type":"Student","title":{{ member.name | jsonify }},"url":{{ "/team/" | relative_url | jsonify }},"text":{{ member.group | append: " " | append: member.thesis | append: " " | append: member.years | jsonify }},"text_zh":{{ group_zh | append: " " | append: member.years | jsonify }},"summary":{{ member.group | jsonify }},"summary_zh":{{ group_zh | jsonify }}}
+{%- if member.group contains "Ph.D" -%}{%- assign group_zh = "博士生：传播学研究" -%}{%- elsif member.group contains "Master" -%}{%- assign group_zh = "研究型硕士：传播学研究" -%}{%- endif -%}
+,{"type":"Student","title":{{ member.name | jsonify }},"url":{{ "/team/" | relative_url | jsonify }},"text":{{ member.group | append: " " | append: member.placement | append: " " | append: member.status | append: " " | append: member.years | jsonify }},"text_zh":{{ group_zh | append: " " | append: member.years | jsonify }},"summary":{{ member.group | jsonify }},"summary_zh":{{ group_zh | jsonify }}}
 {%- endfor -%}
 {%- for group in site.data.service -%}
 {%- assign fragment = group.title | slugify -%}
-{%- assign anchor = "/miscellaneous/#" | append: fragment -%}
+{%- assign anchor = "/leadership-and-service/#" | append: fragment -%}
 {%- for item in group.items -%}
 ,{"type":"Service","title":{{ item.text | jsonify }},"title_zh":{{ item.text_zh | jsonify }},"url":{{ anchor | relative_url | jsonify }},"text":{{ group.title | append: " " | append: item.years | jsonify }},"text_zh":{{ group.title_zh | append: " " | append: item.years_zh | jsonify }},"summary":{{ group.title | jsonify }},"summary_zh":{{ group.title_zh | jsonify }}}
 {%- endfor -%}

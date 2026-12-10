@@ -1,6 +1,6 @@
 <header class="masthead" id="page-top">
   <div class="masthead__inner">
-    <a class="masthead__brand" href="{{ '/' | relative_url }}" translate="no"{% if page.url == "/" %} aria-current="page"{% endif %}>{{ site.data.author.name }}</a>
+    <span class="masthead__brand" translate="no"><img class="masthead__logo" src="{{ '/images/ntu-wkw-logo.png' | relative_url }}" alt="NTU Singapore — Wee Kim Wee School of Communication and Information" width="954" height="179"><span>{{ site.data.author.name }}</span></span>
     <nav class="masthead__nav" aria-label="Main navigation" data-label-zh="主导航">
       <ul class="masthead__links">
         {%- for item in site.data.navigation.main %}
@@ -22,6 +22,7 @@
         {%- endfor %}
       </ul>
     </nav>
+    <button class="masthead__search" type="button" data-fab="search" data-index="{{ '/search.json' | relative_url }}" aria-label="Search" data-label-zh="搜索" aria-haspopup="dialog">{% include icon.html name="search" %}</button>
     <button id="mobileNavToggle" class="masthead__toggle" type="button" aria-label="Open menu" data-label-zh="打开菜单" aria-haspopup="dialog" aria-expanded="false" aria-controls="mobileNav">
       {% include icon.html name="menu" %}
     </button>
@@ -31,7 +32,7 @@
 
 <dialog id="mobileNav" class="mobile-nav" aria-label="Site menu" data-label-zh="网站菜单">
   <div class="mobile-nav__header">
-    <a class="masthead__brand" href="{{ '/' | relative_url }}" translate="no"{% if page.url == "/" %} aria-current="page"{% endif %}>{{ site.data.author.name }}</a>
+    <span class="masthead__brand" translate="no"><img class="masthead__logo" src="{{ '/images/ntu-wkw-logo.png' | relative_url }}" alt="NTU Singapore — Wee Kim Wee School of Communication and Information" width="954" height="179"><span>{{ site.data.author.name }}</span></span>
     <button type="button" class="mobile-nav__close" aria-label="Close menu" data-label-zh="关闭菜单" autofocus>{% include icon.html name="close" %}</button>
   </div>
   <nav aria-label="Main navigation" data-label-zh="主导航">

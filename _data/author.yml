@@ -2,20 +2,26 @@
 name: Chen Lou
 role: Associate Professor
 role_zh: 副教授
+roles_extra:
+  - {title: "Head, AEJMC Advertising Division", title_zh: "AEJMC 广告分会主任"}
+  - {title: "Senator, NTU Singapore", title_zh: "南洋理工大学校参议院议员"}
+  - {title: "Associate Editor, IJA & JIA", title_zh: "《国际广告学刊》与《互动广告学刊》副主编"}
 affiliation: Wee Kim Wee School of Communication and Information
 affiliation_zh: 黄金辉传播与信息学院
 university: Nanyang Technological University, Singapore
 university_zh: 新加坡南洋理工大学
 email: chenlou@ntu.edu.sg
-office: "31 Nanyang Link, #03-02a, Wee Kim Wee School of Communication and Information, Nanyang Technological University, Singapore 637718"
+office: "31 Nanyang Link, Singapore 637718"
 office_map: "https://www.google.com/maps/search/?api=1&query=Wee%20Kim%20Wee%20School%20of%20Communication%20and%20Information%2C%2031%20Nanyang%20Link%2C%20Singapore%20637718"
-office_zh: "新加坡南洋理工大学黄金辉传播与信息学院，31 Nanyang Link, #03-02a, Singapore 637718"
+office_zh: "31 Nanyang Link, Singapore 637718"
 portrait: /images/profile.jpg
 portrait_small: /images/profile-112.webp
 portrait_webp: /images/profile-336.webp
 portrait_alt: Portrait of Chen Lou
 links:
-  - {title: "NTU profile", title_zh: "南洋理工大学学术档案", url: "https://dr.ntu.edu.sg/entities/person/Chen-Lou", icon: school}
+  - {title: "NTU Profile", title_zh: "南洋理工大学学术档案", url: "https://dr.ntu.edu.sg/entities/person/Chen-Lou", icon: school}
   - {title: "Google Scholar", title_zh: "Google 学术", url: "https://scholar.google.com/citations?user=qPKIf3MAAAAJ", icon: scholar}
+  - {title: "ResearchGate", title_zh: "ResearchGate", url: "https://www.researchgate.net/profile/Chen-Lou/research", icon: researchgate}
   - {title: "ORCID", title_zh: "ORCID", url: "https://orcid.org/0000-0002-5506-5835", icon: orcid}
+  - {title: "LinkedIn", title_zh: "LinkedIn", url: "https://www.linkedin.com/in/chen-lou-a9a70b92", icon: linkedin}
 cv_pdf: ""   # e.g. /assets/files/chen-lou-cv.pdf
