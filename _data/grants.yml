@@ -11,7 +11,7 @@
   amount: 'S$817,570.00'
   category: external
 - year: 2026
-  years: 2026 Nov - 2029 Oct
+  years: November 2026 - October 2029
   years_zh: 2026 年 11 月 – 2029 年 10 月
   role: PI
   role_zh: 首席研究员
@@ -22,7 +22,7 @@
   amount: 'S$108,000'
   category: internal
 - year: 2025
-  years: 2025 Feb - 2025 July
+  years: February 2025 - July 2025
   years_zh: 2025 年 2 月 – 2025 年 7 月
   role: Co-PI
   role_zh: 共同首席研究员
@@ -34,7 +34,7 @@
   amount_zh: 'S$29,442.66（占 20%）'
   category: internal
 - year: 2024
-  years: 2024 Nov - 2027 Oct
+  years: November 2024 - October 2027
   years_zh: 2024 年 11 月 – 2027 年 10 月
   role: Co-PI
   role_zh: 共同首席研究员
@@ -45,7 +45,7 @@
   amount: 'S$99,997'
   category: internal
 - year: 2022
-  years: 2022 Aug - 2026 July
+  years: August 2022 - July 2026
   years_zh: 2022 年 8 月 – 2026 年 7 月
   role: PI
   role_zh: 首席研究员
@@ -80,7 +80,7 @@
   amount_zh: 'S$42,480（总额 S$424,800 的 10%）'
   category: external
 - year: 2022
-  years: 2022 March - 2026 Feb
+  years: March 2022 - February 2026
   years_zh: 2022 年 3 月 – 2026 年 2 月
   role: PI
   role_zh: 首席研究员
@@ -91,7 +91,7 @@
   amount: 'S$100,000'
   category: internal
 - year: 2022
-  years: 2022 March - 2026 Feb
+  years: March 2022 - February 2026
   years_zh: 2022 年 3 月 – 2026 年 2 月
   role: PI
   role_zh: 首席研究员

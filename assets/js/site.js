@@ -71,6 +71,15 @@
       if (!element.dataset.placeholderEn) element.dataset.placeholderEn = element.placeholder;
       element.placeholder = localized(element.dataset.placeholderEn, element.dataset.placeholderZh);
     });
+    // Image descriptions and frame titles: data-alt-zh / data-title-zh, English kept when absent.
+    $$('[data-alt-zh]').forEach(element => {
+      if (element.dataset.altEn == null) element.dataset.altEn = element.alt;
+      element.alt = localized(element.dataset.altEn, element.dataset.altZh);
+    });
+    $$('[data-title-zh]').forEach(element => {
+      if (element.dataset.titleEn == null) element.dataset.titleEn = element.title;
+      element.title = localized(element.dataset.titleEn, element.dataset.titleZh);
+    });
     if (langButton) {
       $('[data-lang-label]', langButton).textContent = localized('中', 'EN');
       langButton.setAttribute('aria-label', localized('Switch to Chinese', '切换至英文'));
@@ -127,7 +136,7 @@
       menuButton.setAttribute('aria-expanded', 'false');
       if (menuButton.getClientRects().length) menuButton.focus({ preventScroll: true });
     });
-    matchMedia('(max-width: 1000px)').addEventListener('change', event => {
+    matchMedia('(max-width: 1180px)').addEventListener('change', event => {
       if (!event.matches && menu.open) menu.close();
     });
   }
@@ -166,7 +175,7 @@
   const desktopNav = $('.masthead__nav');
   if (masthead && desktopNav) {
     const items = $$('.masthead__item', desktopNav);
-    const desktop = matchMedia('(min-width: 1001px)');
+    const desktop = matchMedia('(min-width: 1181px)');
     let activeBranch = null;
     let closeBranchTimer;
 

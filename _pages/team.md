@@ -11,7 +11,7 @@ description: Ph.D. and Master by Research students supervised by Chen Lou.
 {% assign list = site.data.team | where: "group", "Ph.D: Communication Studies" %}{% for m in list %}
   <li class="team-person team-person--list" data-edit-item="team">
     <span class="team-person__name"><strong>{{ m.name }}</strong></span>
-    {% if m.years %}<span class="team-person__years">{{ m.years }}</span>{% endif %}
+    {% if m.years %}<span class="team-person__years">{% include year-range.html v=m.years %}</span>{% endif %}
     {% if m.placement %}<span class="team-person__placement">{% include t.html en=m.placement zh=m.placement_zh %}</span>{% elsif m.status %}<span class="team-person__placement">{% include t.html en=m.status zh=m.status_zh %}</span>{% endif %}
   </li>
 {% endfor %}
@@ -24,7 +24,7 @@ description: Ph.D. and Master by Research students supervised by Chen Lou.
 {% assign list = site.data.team | where: "group", "Master by Research: Communication Studies" %}{% for m in list %}
   <li class="team-person team-person--list" data-edit-item="team">
     <span class="team-person__name"><strong>{{ m.name }}</strong></span>
-    {% if m.years %}<span class="team-person__years">{{ m.years }}</span>{% endif %}
+    {% if m.years %}<span class="team-person__years">{% include year-range.html v=m.years %}</span>{% endif %}
     {% if m.co_supervisor %}<span class="team-person__note">{% include t.html en="Co-supervised" zh="共同指导" %}</span>{% endif %}
     {% if m.placement %}<span class="team-person__placement">{% include t.html en=m.placement zh=m.placement_zh %}</span>{% endif %}
   </li>

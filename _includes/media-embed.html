@@ -3,7 +3,7 @@
   <div class="media-embed__frame">
     <iframe
       src="https://www.youtube-nocookie.com/embed/{{ video_id }}"
-      title="{{ include.media.title | escape }}"
+      title="{{ include.media.title | escape }}"{% if include.media.title_zh %} data-title-zh="{{ include.media.title_zh | escape }}"{% endif %}
       referrerpolicy="strict-origin-when-cross-origin"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
       allowfullscreen></iframe>

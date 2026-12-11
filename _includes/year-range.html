@@ -1,0 +1,26 @@
+{%- comment -%}Display a date range in compact academic form, inside a non-breaking span. YAML keeps the full value.
+  "2024 - 2026" -> "2024–26" (same century; else "1998–2002"); "2025 - present" -> "2025–present";
+  "Jan 2025 - present" -> "Jan 2025 – present" (spaced when either side has spaces; such long ranges may break after the dash);
+  a trailing qualifier is kept: "2023 - 2025 (IGP)" -> "2023–25 (IGP)". full=true keeps both years whole (Chinese). Values that are not one A–B range print unchanged.{%- endcomment -%}
+{%- assign yr_raw = include.v | append: "" | strip -%}
+{%- assign yr_note = "" -%}
+{%- assign yr_main = yr_raw -%}
+{%- if yr_raw contains " (" -%}
+{%- assign yr_bits = yr_raw | split: " (" -%}
+{%- assign yr_main = yr_bits[0] | strip -%}
+{%- assign yr_note = yr_raw | remove_first: yr_bits[0] -%}
+{%- endif -%}
+{%- assign yr_out = yr_main -%}{%- assign yr_long = false -%}
+{%- assign yr_parts = yr_main | replace: "–", "-" | replace: "—", "-" | split: "-" -%}
+{%- if yr_parts.size == 2 -%}
+{%- assign yr_a = yr_parts[0] | strip -%}{%- assign yr_b = yr_parts[1] | strip -%}
+{%- assign yr_an = yr_a | plus: 0 -%}{%- assign yr_bn = yr_b | plus: 0 -%}
+{%- if yr_a.size == 4 and yr_b.size == 4 and yr_an > 999 and yr_bn > 999 -%}
+{%- assign yr_ca = yr_a | slice: 0, 2 -%}{%- assign yr_cb = yr_b | slice: 0, 2 -%}
+{%- if yr_ca == yr_cb and include.full != true -%}{%- assign yr_tail = yr_b | slice: 2, 2 -%}{%- else -%}{%- assign yr_tail = yr_b -%}{%- endif -%}
+{%- assign yr_out = yr_a | append: "–" | append: yr_tail -%}
+{%- elsif yr_a contains " " or yr_b contains " " -%}{%- assign yr_long = true -%}{%- assign yr_out = '<span class="date-range__side">' | append: yr_a | append: '</span> – <span class="date-range__side">' | append: yr_b | append: '</span>' -%}
+{%- else -%}{%- assign yr_out = yr_a | append: "–" | append: yr_b -%}
+{%- endif -%}
+{%- endif -%}
+<span class="date-range{% if yr_long %} date-range--long{% endif %}">{{ yr_out }}</span>{{ yr_note }}

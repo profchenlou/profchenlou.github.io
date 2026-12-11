@@ -1,0 +1,37 @@
+# Figures shown as cards under "Research record" on the Research page, maintained by hand in Chen Lou Studio
+# (Site data > Research record). Kept apart from metrics.yml, which holds automatically retrieved OpenAlex
+# figures: nothing that refreshes metrics.yml touches this file, and the two are not mixed.
+# value / value_zh: what the card shows (value_zh only when the figure itself needs Chinese text).
+# source, source_url, checked: where and when the figure was last checked. Leave empty until recorded;
+# they are kept for the editors and are not shown on the website.
+cards:
+- id: citations
+  value: "14,975"
+  label: Citations
+  label_zh: 引用次数
+  source: ""
+  source_url: ""
+  checked: ""
+- id: h-index
+  value: "33"
+  label: h-index
+  label_zh: h 指数
+  source: ""
+  source_url: ""
+  checked: ""
+- id: top-2-percent
+  value: Top 2%
+  value_zh: 前 2%
+  label: Stanford/Elsevier Scientists
+  label_zh: 斯坦福/爱思唯尔全球顶尖科学家
+  source: ""
+  source_url: ""
+  checked: ""
+- id: scholargps
+  value: "Ranked #1"
+  value_zh: 全球排名第一
+  label: Highly Ranked Scholars in Advertisement, ScholarGPS
+  label_zh: ScholarGPS 广告学高排名学者
+  source: ""
+  source_url: ""
+  checked: ""

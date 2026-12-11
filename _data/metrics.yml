@@ -1,4 +1,6 @@
-# Citation numbers for the chart. Every number needs a source and a retrieval date.
+# OpenAlex citation figures (kept for the record and for _includes/chart-line.html; the public citation chart
+# was removed). Every number needs a source and a retrieval date. The Research record cards on the Research
+# page are maintained separately in research_record.yml: do not copy figures between the two files.
 source: OpenAlex
 url: https://api.openalex.org/authors/A5031499110
 retrieved: 2026-12-03

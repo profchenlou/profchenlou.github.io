@@ -4,7 +4,7 @@ role: Associate Professor
 role_zh: 副教授
 roles_extra:
   - {title: "Head, AEJMC Advertising Division", title_zh: "AEJMC 广告分会主任"}
-  - {title: "Senator, NTU Singapore", title_zh: "南洋理工大学校参议院议员"}
+  - {title: "Member, NTU Senate", title_zh: "南洋理工大学参议会成员"}
   - {title: "Associate Editor, IJA & JIA", title_zh: "《国际广告学刊》与《互动广告学刊》副主编"}
 affiliation: Wee Kim Wee School of Communication and Information
 affiliation_zh: 黄金辉传播与信息学院
@@ -18,6 +18,7 @@ portrait: /images/profile.jpg
 portrait_small: /images/profile-112.webp
 portrait_webp: /images/profile-336.webp
 portrait_alt: Portrait of Chen Lou
+portrait_alt_zh: 陈楼肖像
 links:
   - {title: "NTU Profile", title_zh: "南洋理工大学学术档案", url: "https://dr.ntu.edu.sg/entities/person/Chen-Lou", icon: school}
   - {title: "Google Scholar", title_zh: "Google 学术", url: "https://scholar.google.com/citations?user=qPKIf3MAAAAJ", icon: scholar}

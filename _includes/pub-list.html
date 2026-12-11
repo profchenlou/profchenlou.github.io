@@ -24,7 +24,7 @@ Each card: title, authors (year), venue, short summary, DOI · SSRN · PDF links
   <div class="pub__figures" data-carousel role="region" aria-roledescription="carousel" aria-label="Figures from this paper" data-label-zh="论文图表">
     {%- for f in p.figures %}
     <figure class="pub__figure"{% unless forloop.first %} hidden{% endunless %}>
-      <button class="pub__zoom" type="button" data-zoom="{{ f.src | relative_url }}" data-caption="{{ f.caption | escape }}"{% if f.caption_zh %} data-caption-zh="{{ f.caption_zh | escape }}"{% endif %} aria-label="Enlarge figure"><img src="{{ f.src | relative_url }}" alt="{{ f.alt | default: f.caption | escape }}" loading="lazy" decoding="async"></button>
+      <button class="pub__zoom" type="button" data-zoom="{{ f.src | relative_url }}" data-caption="{{ f.caption | escape }}"{% if f.caption_zh %} data-caption-zh="{{ f.caption_zh | escape }}"{% endif %} aria-label="Enlarge figure" data-label-zh="放大图片"><img src="{{ f.src | relative_url }}" alt="{{ f.alt | default: f.caption | escape }}"{% assign alt_zh = f.alt_zh | default: f.caption_zh %}{% if alt_zh and alt_zh != "" %} data-alt-zh="{{ alt_zh | escape }}"{% endif %} loading="lazy" decoding="async"></button>
       {%- if f.caption %}<figcaption>{% include t.html en=f.caption zh=f.caption_zh %}</figcaption>{% endif %}
     </figure>
     {%- endfor %}

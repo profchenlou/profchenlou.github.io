@@ -2,7 +2,7 @@
 <aside class="sidebar" aria-label="Profile" data-label-zh="个人资料">
   <div class="author__box">
     <div class="author__avatar">
-      <img src="{{ a.portrait | relative_url }}" alt="{{ a.portrait_alt | escape }}" width="600" height="750" fetchpriority="high">
+      <img src="{{ a.portrait | relative_url }}" alt="{{ a.portrait_alt | escape }}"{% if a.portrait_alt_zh %} data-alt-zh="{{ a.portrait_alt_zh | escape }}"{% endif %} width="600" height="750" fetchpriority="high">
     </div>
     <div class="author__content">
       <h2 class="author__name" translate="no">{{ a.name }}</h2>

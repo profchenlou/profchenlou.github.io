@@ -25,7 +25,7 @@
 {"@context":"https://schema.org","@type":"Person","name":{{ a.name | jsonify }},"jobTitle":{{ a.role | jsonify }},"email":{{ a.email | prepend: "mailto:" | jsonify }},"url":{{ site.url | jsonify }},"image":{{ a.portrait | absolute_url | jsonify }},"affiliation":{"@type":"CollegeOrUniversity","name":{{ a.university | jsonify }}},"sameAs":[{% for l in a.links %}{{ l.url | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]}
 </script>
 <link rel="icon" href="{{ a.portrait | relative_url }}">
-<link rel="preload" href="{{ '/assets/fonts/plus-jakarta-sans.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/roboto.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <script>
   (function () {
     var root = document.documentElement;
