@@ -1,0 +1,1110 @@
+{
+  "id": "chenlou",
+  "name": "Chen Lou",
+  "domain": "profchenlou.github.io",
+  "color": "#19254d",
+  "accent": {
+    "light": "#19254d",
+    "dark": "#b4c3e7"
+  },
+  "tagline": "Publications, news, teaching, grants and media for Prof. Chen Lou, NTU Singapore.",
+  "repo": "profchenlou/profchenlou.github.io",
+  "folder": ".",
+  "port": 4611,
+  "logo": "/images/profile.jpg",
+  "nav": {
+    "file": "_data/navigation.yml",
+    "path": [
+      "main"
+    ]
+  },
+  "parts": [
+    {
+      "file": "_includes/header.html",
+      "label": "Header"
+    },
+    {
+      "file": "_includes/sidebar.html",
+      "label": "Sidebar"
+    },
+    {
+      "file": "_includes/footer.html",
+      "label": "Footer"
+    },
+    {
+      "file": "_includes/fab.html",
+      "label": "Search box and site tools"
+    }
+  ],
+  "theme": {
+    "css": "assets/css/main.css",
+    "selectors": [
+      ":root",
+      ":root[data-theme=\"dark\"]"
+    ],
+    "file": "_data/theme.yml",
+    "layout": [
+      {
+        "var": "--max-width",
+        "label": "Main body width",
+        "min": 900,
+        "max": 1800,
+        "step": 10
+      },
+      {
+        "var": "--header-max-width",
+        "label": "Header width",
+        "min": 900,
+        "max": 2000,
+        "step": 10
+      },
+      {
+        "var": "--sidebar-width",
+        "label": "Sidebar width",
+        "min": 160,
+        "max": 360
+      },
+      {
+        "var": "--gutter",
+        "label": "Side margins",
+        "min": 12,
+        "max": 72
+      },
+      {
+        "var": "--header-height",
+        "label": "Header height",
+        "min": 52,
+        "max": 120
+      },
+      {
+        "var": "--image-radius",
+        "label": "Image corner rounding",
+        "min": 0,
+        "max": 28
+      },
+      {
+        "var": "--fab-size",
+        "label": "Floating button size",
+        "min": 40,
+        "max": 64
+      }
+    ]
+  },
+  "frontMatter": [
+    {
+      "key": "title",
+      "label": "Page title"
+    },
+    {
+      "key": "title_zh",
+      "label": "Page title (中文)"
+    },
+    {
+      "key": "description",
+      "label": "Search description",
+      "type": "textarea"
+    }
+  ],
+  "uploads": {
+    "image": "images",
+    "video": "videos",
+    "file": [
+      "assets/papers",
+      "assets/files"
+    ]
+  },
+  "cards": [],
+  "collections": [
+    {
+      "id": "news",
+      "label": "News items",
+      "file": "_data/news.yml",
+      "title": "title",
+      "block": "[data-edit-list=\"news\"]",
+      "item": {
+        "selector": "[data-edit-item=\"news\"]",
+        "title": ".news-item__title .t-en, .news-item__title .t-fallback"
+      },
+      "fields": [
+        {
+          "key": "date",
+          "label": "Date (2026 or 2026-11-12)",
+          "required": true
+        },
+        {
+          "key": "title",
+          "label": "Headline",
+          "required": true
+        },
+        {
+          "key": "title_zh",
+          "label": "Headline (中文)"
+        },
+        {
+          "key": "desc",
+          "label": "Details",
+          "type": "textarea"
+        },
+        {
+          "key": "desc_zh",
+          "label": "Details (中文)",
+          "type": "textarea"
+        },
+        {
+          "key": "url",
+          "label": "Link",
+          "type": "url"
+        },
+        {
+          "key": "image",
+          "label": "Photo or news cutting",
+          "type": "image",
+          "dir": "images/news"
+        },
+        {
+          "key": "image_alt",
+          "label": "Describe the image (required with an image)"
+        }
+      ],
+      "noun": "news item"
+    },
+    {
+      "id": "publications",
+      "label": "Publications",
+      "file": "_data/publications.yml",
+      "title": "title",
+      "altTitle": "citation",
+      "block": "[data-edit-list=\"publications\"]",
+      "item": {
+        "selector": "[data-edit-item=\"publications\"]",
+        "title": ".pub__title"
+      },
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "type": "select",
+          "choices": [
+            "journal",
+            "chapter",
+            "editorial"
+          ],
+          "required": true
+        },
+        {
+          "key": "year",
+          "label": "Year (empty = forthcoming)"
+        },
+        {
+          "key": "title",
+          "label": "Title"
+        },
+        {
+          "key": "authors",
+          "label": "Authors, e.g. Lou, C., & Zhou, X."
+        },
+        {
+          "key": "venue",
+          "label": "Journal or book"
+        },
+        {
+          "key": "pages",
+          "label": "Volume, issue, pages"
+        },
+        {
+          "key": "status",
+          "label": "Status (in press, under review...)"
+        },
+        {
+          "key": "summary",
+          "label": "Short summary (1–2 sentences)",
+          "type": "textarea"
+        },
+        {
+          "key": "summary_zh",
+          "label": "Short summary (中文)",
+          "type": "textarea"
+        },
+        {
+          "key": "doi",
+          "label": "DOI, e.g. 10.1080/02650487.2026.2694293"
+        },
+        {
+          "key": "ssrn",
+          "label": "SSRN link",
+          "type": "url"
+        },
+        {
+          "key": "pdf",
+          "label": "PDF on this site (opens in a new tab)",
+          "type": "file",
+          "dir": "assets/papers"
+        },
+        {
+          "key": "pdf_url",
+          "label": "PDF elsewhere (open-access link, used when there is no PDF on this site)",
+          "type": "url"
+        },
+        {
+          "key": "topics",
+          "label": "Research topics",
+          "type": "multi",
+          "options": {
+            "collection": "topics",
+            "value": "id",
+            "label": "title"
+          }
+        },
+        {
+          "key": "figures",
+          "label": "Figures (carousel)",
+          "type": "figures",
+          "dir": "images/papers"
+        },
+        {
+          "key": "citation",
+          "label": "Full reference (only if the fields above are not used)",
+          "type": "textarea"
+        }
+      ],
+      "noun": "publication"
+    },
+    {
+      "id": "research_record",
+      "label": "Research record (figures on the Research page)",
+      "file": "_data/research_record.yml",
+      "path": [
+        "cards"
+      ],
+      "title": "label",
+      "block": "[data-edit-list=\"research_record\"]",
+      "item": {
+        "selector": "[data-edit-item=\"research_record\"]",
+        "title": ".research-record__label .t-en, .research-record__label .t-fallback"
+      },
+      "fields": [
+        {
+          "key": "value",
+          "label": "Figure shown (e.g. 14,975 or Top 2%)",
+          "required": true
+        },
+        {
+          "key": "value_zh",
+          "label": "Figure shown (中文, only if it has words)"
+        },
+        {
+          "key": "label",
+          "label": "Label under the figure",
+          "required": true
+        },
+        {
+          "key": "label_zh",
+          "label": "Label under the figure (中文)"
+        },
+        {
+          "key": "source",
+          "label": "Source (e.g. the profile the figure was read from; not shown on the site)"
+        },
+        {
+          "key": "source_url",
+          "label": "Source link (not shown on the site)",
+          "type": "url"
+        },
+        {
+          "key": "checked",
+          "label": "Date checked, e.g. 2026-12-11 (not shown on the site)",
+          "type": "date"
+        },
+        {
+          "key": "id",
+          "label": "Identifier (letters and dashes; keep it unchanged)"
+        }
+      ],
+      "noun": "figure"
+    },
+    {
+      "id": "topics",
+      "label": "Research topics",
+      "noun": "topic",
+      "file": "_data/topics.yml",
+      "title": "title",
+      "fields": [
+        {
+          "key": "id",
+          "label": "Short id (letters only, used by publications)",
+          "required": true
+        },
+        {
+          "key": "title",
+          "label": "Topic",
+          "required": true
+        },
+        {
+          "key": "title_zh",
+          "label": "Topic (中文)"
+        }
+      ]
+    },
+    {
+      "id": "talks",
+      "label": "Talks",
+      "file": "_data/talks.yml",
+      "title": "text",
+      "block": "[data-edit-list=\"talks\"]",
+      "item": {
+        "selector": "[data-edit-item=\"talks\"]",
+        "title": ".t-en, .t-fallback"
+      },
+      "fields": [
+        {
+          "key": "year",
+          "label": "Year",
+          "required": true
+        },
+        {
+          "key": "kind",
+          "label": "Kind",
+          "type": "select",
+          "choices": [
+            "keynote",
+            "invited",
+            "panel",
+            "internal"
+          ],
+          "required": true
+        },
+        {
+          "key": "text",
+          "label": "Reference",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "text_zh",
+          "label": "Reference (中文)",
+          "type": "textarea"
+        }
+      ],
+      "noun": "talk"
+    },
+    {
+      "id": "media",
+      "label": "Media coverage",
+      "file": "_data/media.yml",
+      "title": "title",
+      "block": "[data-edit-list=\"media\"]",
+      "item": {
+        "selector": "[data-edit-item=\"media\"]",
+        "title": ".media-item__title .t-en, .media-item__title .t-fallback"
+      },
+      "fields": [
+        {
+          "key": "date",
+          "label": "Date (2026-11-12)",
+          "required": true
+        },
+        {
+          "key": "outlet",
+          "label": "Outlet",
+          "required": true
+        },
+        {
+          "key": "outlet_zh",
+          "label": "Outlet (中文)"
+        },
+        {
+          "key": "title",
+          "label": "Headline",
+          "required": true
+        },
+        {
+          "key": "title_zh",
+          "label": "Headline (中文)"
+        },
+        {
+          "key": "url",
+          "label": "Link",
+          "type": "url"
+        },
+        {
+          "key": "type",
+          "label": "Type",
+          "type": "select",
+          "choices": [
+            "article",
+            "interview",
+            "video",
+            "podcast"
+          ]
+        },
+        {
+          "key": "language",
+          "label": "Language",
+          "type": "select",
+          "choices": [
+            "en",
+            "zh"
+          ]
+        }
+      ],
+      "noun": "media item"
+    },
+    {
+      "id": "grants",
+      "label": "Grants",
+      "file": "_data/grants.yml",
+      "title": "title",
+      "block": "[data-edit-list=\"grants\"]",
+      "item": {
+        "selector": "[data-edit-item=\"grants\"]",
+        "title": ".t-en, .t-fallback"
+      },
+      "fields": [
+        {
+          "key": "year",
+          "label": "Start year",
+          "required": true
+        },
+        {
+          "key": "years",
+          "label": "Period, e.g. 2022 Aug - 2026 July"
+        },
+        {
+          "key": "years_zh",
+          "label": "Period (中文)"
+        },
+        {
+          "key": "title",
+          "label": "Title",
+          "required": true
+        },
+        {
+          "key": "title_zh",
+          "label": "Title (中文)"
+        },
+        {
+          "key": "role",
+          "label": "Role (PI, Co-PI)"
+        },
+        {
+          "key": "role_zh",
+          "label": "Role (中文)"
+        },
+        {
+          "key": "funder",
+          "label": "Funder"
+        },
+        {
+          "key": "funder_zh",
+          "label": "Funder (中文)"
+        },
+        {
+          "key": "amount",
+          "label": "Amount"
+        },
+        {
+          "key": "amount_zh",
+          "label": "Amount (中文)"
+        },
+        {
+          "key": "category",
+          "label": "Category",
+          "type": "select",
+          "choices": [
+            "external",
+            "internal"
+          ]
+        }
+      ],
+      "noun": "grant"
+    },
+    {
+      "id": "awards",
+      "label": "Awards",
+      "file": "_data/awards.yml",
+      "title": "text",
+      "block": "[data-edit-list=\"awards\"]",
+      "item": {
+        "selector": "[data-edit-item=\"awards\"]",
+        "title": ".t-en, .t-fallback"
+      },
+      "fields": [
+        {
+          "key": "year",
+          "label": "Year",
+          "required": true
+        },
+        {
+          "key": "text",
+          "label": "Award",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "key": "text_zh",
+          "label": "Award (中文)",
+          "type": "textarea"
+        },
+        {
+          "key": "kind",
+          "label": "Kind",
+          "type": "select",
+          "choices": [
+            "research",
+            "service",
+            "students"
+          ]
+        }
+      ],
+      "noun": "award"
+    },
+    {
+      "id": "courses",
+      "label": "Courses",
+      "file": "_data/courses.yml",
+      "title": "title",
+      "block": "[data-edit-list=\"courses\"]",
+      "item": {
+        "selector": "[data-edit-item=\"courses\"]",
+        "title": ".t-en, .t-fallback"
+      },
+      "fields": [
+        {
+          "key": "code",
+          "label": "Course code"
+        },
+        {
+          "key": "title",
+          "label": "Title",
+          "required": true
+        },
+        {
+          "key": "title_zh",
+          "label": "Title (中文)"
+        },
+        {
+          "key": "level",
+          "label": "Level (UG, PG)"
+        },
+        {
+          "key": "institution",
+          "label": "Institution (NTU, MSU)"
+        },
+        {
+          "key": "terms",
+          "label": "Terms taught"
+        }
+      ],
+      "noun": "course"
+    },
+    {
+      "id": "team",
+      "label": "Students",
+      "file": "_data/team.yml",
+      "title": "name",
+      "block": "[data-edit-list=\"team\"]",
+      "item": {
+        "selector": "[data-edit-item=\"team\"]",
+        "title": ".team-person__name strong"
+      },
+      "fields": [
+        {
+          "key": "group",
+          "label": "Group (Ph.D., M.A. (Master of Communication Studies))",
+          "required": true
+        },
+        {
+          "key": "name",
+          "label": "Name",
+          "required": true
+        },
+        {
+          "key": "years",
+          "label": "Years"
+        },
+        {
+          "key": "image",
+          "label": "Photo (only with the student's consent)",
+          "type": "image",
+          "dir": "images/team"
+        },
+        {
+          "key": "thesis",
+          "label": "Thesis title",
+          "type": "textarea"
+        },
+        {
+          "key": "placement",
+          "label": "Current position"
+        },
+        {
+          "key": "co_supervisor",
+          "label": "Co-supervised (yes or leave empty)"
+        }
+      ],
+      "noun": "student"
+    },
+    {
+      "id": "cv_education",
+      "label": "CV: education",
+      "file": "_data/cv.yml",
+      "path": [
+        "education"
+      ],
+      "title": "degree",
+      "block": "[data-edit-list=\"cv_education\"]",
+      "item": {
+        "selector": "[data-edit-item=\"cv_education\"]",
+        "title": "strong .t-en, strong .t-fallback"
+      },
+      "fields": [
+        {
+          "key": "degree",
+          "label": "Degree",
+          "required": true
+        },
+        {
+          "key": "degree_zh",
+          "label": "Degree (中文)"
+        },
+        {
+          "key": "institution",
+          "label": "Institution"
+        },
+        {
+          "key": "institution_zh",
+          "label": "Institution (中文)"
+        },
+        {
+          "key": "period",
+          "label": "Years"
+        },
+        {
+          "key": "period_zh",
+          "label": "Years (中文)"
+        }
+      ],
+      "noun": "education entry"
+    },
+    {
+      "id": "cv_appointments",
+      "label": "CV: appointments",
+      "file": "_data/cv.yml",
+      "path": [
+        "appointments"
+      ],
+      "title": "role",
+      "block": "[data-edit-list=\"cv_appointments\"]",
+      "item": {
+        "selector": "[data-edit-item=\"cv_appointments\"]",
+        "title": "strong .t-en, strong .t-fallback"
+      },
+      "fields": [
+        {
+          "key": "role",
+          "label": "Position",
+          "required": true
+        },
+        {
+          "key": "role_zh",
+          "label": "Position (中文)"
+        },
+        {
+          "key": "org",
+          "label": "Organisation"
+        },
+        {
+          "key": "org_zh",
+          "label": "Organisation (中文)"
+        },
+        {
+          "key": "period",
+          "label": "Years"
+        },
+        {
+          "key": "period_zh",
+          "label": "Years (中文)"
+        },
+        {
+          "key": "description",
+          "label": "Description",
+          "type": "textarea"
+        },
+        {
+          "key": "description_zh",
+          "label": "Description (中文)",
+          "type": "textarea"
+        }
+      ],
+      "noun": "appointment"
+    },
+    {
+      "id": "cv_editorial",
+      "label": "CV: editorial roles",
+      "file": "_data/cv.yml",
+      "path": [
+        "editorial_roles"
+      ],
+      "title": "role",
+      "block": "[data-edit-list=\"cv_editorial\"]",
+      "item": {
+        "selector": "[data-edit-item=\"cv_editorial\"]",
+        "title": "strong .t-en, strong .t-fallback"
+      },
+      "fields": [
+        {
+          "key": "role",
+          "label": "Role and journal",
+          "required": true
+        },
+        {
+          "key": "role_zh",
+          "label": "Role and journal (中文)"
+        },
+        {
+          "key": "url",
+          "label": "Journal link",
+          "type": "url"
+        },
+        {
+          "key": "period",
+          "label": "Years (e.g. 2022 - present)"
+        },
+        {
+          "key": "period_zh",
+          "label": "Years (e.g. 2022 - present) (中文)"
+        },
+        {
+          "key": "description",
+          "label": "Description",
+          "type": "textarea"
+        },
+        {
+          "key": "description_zh",
+          "label": "Description (中文)",
+          "type": "textarea"
+        }
+      ],
+      "noun": "editorial role"
+    },
+    {
+      "id": "cv_special_issues",
+      "label": "CV: special issues",
+      "file": "_data/cv.yml",
+      "path": [
+        "special_issues"
+      ],
+      "title": "title",
+      "block": "[data-edit-list=\"cv_special_issues\"]",
+      "item": {
+        "selector": "[data-edit-item=\"cv_special_issues\"]",
+        "title": "strong .t-en, strong .t-fallback"
+      },
+      "fields": [
+        {
+          "key": "title",
+          "label": "Special issue title",
+          "required": true
+        },
+        {
+          "key": "title_zh",
+          "label": "Special issue title (中文)"
+        },
+        {
+          "key": "venue",
+          "label": "Journal (official name, not translated)"
+        },
+        {
+          "key": "editors",
+          "label": "Guest editors"
+        },
+        {
+          "key": "url",
+          "label": "Link",
+          "type": "url"
+        },
+        {
+          "key": "period",
+          "label": "Years"
+        },
+        {
+          "key": "period_zh",
+          "label": "Years (中文)"
+        },
+        {
+          "key": "description",
+          "label": "Description",
+          "type": "textarea"
+        },
+        {
+          "key": "description_zh",
+          "label": "Description (中文)",
+          "type": "textarea"
+        }
+      ],
+      "noun": "special issue"
+    },
+    {
+      "id": "author_links",
+      "label": "Profile links",
+      "file": "_data/author.yml",
+      "path": [
+        "links"
+      ],
+      "title": "title",
+      "block": "[data-edit-list=\"author_links\"]",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Name, e.g. Google Scholar",
+          "required": true
+        },
+        {
+          "key": "title_zh",
+          "label": "Name (中文)"
+        },
+        {
+          "key": "url",
+          "label": "Link",
+          "type": "url",
+          "required": true
+        },
+        {
+          "key": "icon",
+          "label": "Icon",
+          "type": "select",
+          "choices": [
+            "school",
+            "scholar",
+            "orcid",
+            "link",
+            "mail"
+          ]
+        }
+      ],
+      "noun": "profile link"
+    },
+    {
+      "id": "author_roles",
+      "label": "Profile: roles under the name",
+      "file": "_data/author.yml",
+      "path": [
+        "roles_extra"
+      ],
+      "title": "title",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Role",
+          "required": true
+        },
+        {
+          "key": "title_zh",
+          "label": "Role (中文)"
+        }
+      ],
+      "noun": "role"
+    },
+    {
+      "id": "service_groups",
+      "label": "Service groups",
+      "noun": "service group",
+      "file": "_data/service.yml",
+      "title": "title",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Group heading",
+          "required": true
+        },
+        {
+          "key": "title_zh",
+          "label": "Group heading (中文)"
+        }
+      ],
+      "block": "[data-edit-list=\"service_groups\"]",
+      "item": {
+        "selector": "[data-edit-item=\"service_groups\"]",
+        "title": ".t-en, .t-fallback"
+      }
+    },
+    {
+      "id": "service-{i}",
+      "label": "Service: {title}",
+      "noun": "entry",
+      "file": "_data/service.yml",
+      "path": [
+        "*",
+        "items"
+      ],
+      "title": "text",
+      "block": "[data-edit-list=\"service-{i}\"]",
+      "item": {
+        "selector": "[data-edit-item=\"service-{i}\"]",
+        "title": ".service-list__role .t-en, .service-list__role .t-fallback"
+      },
+      "fields": [
+        {
+          "key": "text",
+          "label": "Role or journal",
+          "required": true
+        },
+        {
+          "key": "text_zh",
+          "label": "Role or journal (中文)"
+        },
+        {
+          "key": "years",
+          "label": "Years"
+        },
+        {
+          "key": "years_zh",
+          "label": "Years (中文)"
+        },
+        {
+          "key": "url",
+          "label": "Link",
+          "type": "url"
+        }
+      ]
+    }
+  ],
+  "config": [
+    {
+      "file": "_data/author.yml",
+      "path": [
+        "name"
+      ],
+      "label": "Name"
+    },
+    {
+      "file": "_data/author.yml",
+      "path": [
+        "role"
+      ],
+      "label": "Title"
+    },
+    {
+      "file": "_data/author.yml",
+      "path": [
+        "role_zh"
+      ],
+      "label": "Title (中文)"
+    },
+    {
+      "file": "_data/author.yml",
+      "path": [
+        "affiliation"
+      ],
+      "label": "School"
+    },
+    {
+      "file": "_data/author.yml",
+      "path": [
+        "affiliation_zh"
+      ],
+      "label": "School (中文)"
+    },
+    {
+      "file": "_data/author.yml",
+      "path": [
+        "email"
+      ],
+      "label": "Email"
+    },
+    {
+      "file": "_data/author.yml",
+      "path": [
+        "office"
+      ],
+      "label": "Office address"
+    },
+    {
+      "file": "_data/author.yml",
+      "path": [
+        "office_zh"
+      ],
+      "label": "Office address (中文)"
+    },
+    {
+      "file": "_data/author.yml",
+      "path": [
+        "office_map"
+      ],
+      "label": "Office on Google Maps (link)"
+    },
+    {
+      "file": "_data/author.yml",
+      "path": [
+        "portrait"
+      ],
+      "label": "Profile photo",
+      "type": "image"
+    },
+    {
+      "file": "_data/author.yml",
+      "path": [
+        "cv_pdf"
+      ],
+      "label": "CV file (PDF, leave empty to hide the link)"
+    },
+    {
+      "path": [
+        "description"
+      ],
+      "label": "Site description (search engines)"
+    }
+  ],
+  "newPage": {
+    "front": {
+      "layout": "default",
+      "title_zh": "",
+      "description": ""
+    },
+    "body": "<section class=\"page-section\">\n<h2><span class=\"t-en\" lang=\"en\">{{title}}</span><span class=\"t-zh\" lang=\"zh-Hans\" hidden>{{title_zh}}</span></h2>\n<p><span class=\"t-en\" lang=\"en\">Write the English text here.</span><span class=\"t-zh\" lang=\"zh-Hans\" hidden>在此填写中文内容。</span></p>\n</section>\n"
+  },
+  "blocks": [
+    {
+      "id": "section",
+      "label": "Section (heading + text)",
+      "icon": "layout-template",
+      "html": "<section class=\"page-section\"><h2><span class=\"t-en\" lang=\"en\">Section title</span><span class=\"t-zh\" lang=\"zh-Hans\" hidden>章节标题</span></h2><p><span class=\"t-en\" lang=\"en\">Write the English text here.</span><span class=\"t-zh\" lang=\"zh-Hans\" hidden>在此填写中文内容。</span></p></section>"
+    },
+    {
+      "id": "heading",
+      "label": "Heading",
+      "icon": "heading",
+      "html": "<h2><span class=\"t-en\" lang=\"en\">Heading</span><span class=\"t-zh\" lang=\"zh-Hans\" hidden>标题</span></h2>"
+    },
+    {
+      "id": "subheading",
+      "label": "Sub-heading",
+      "icon": "heading-2",
+      "html": "<h3><span class=\"t-en\" lang=\"en\">Sub-heading</span><span class=\"t-zh\" lang=\"zh-Hans\" hidden>小标题</span></h3>"
+    },
+    {
+      "id": "text",
+      "label": "Paragraph",
+      "icon": "pilcrow",
+      "html": "<p><span class=\"t-en\" lang=\"en\">Write the English text here.</span><span class=\"t-zh\" lang=\"zh-Hans\" hidden>在此填写中文内容。</span></p>"
+    },
+    {
+      "id": "bullets",
+      "label": "Bulleted list",
+      "icon": "list",
+      "html": "<ul class=\"dot-list\"><li><span class=\"t-en\" lang=\"en\">First item</span><span class=\"t-zh\" lang=\"zh-Hans\" hidden>第一项</span></li><li><span class=\"t-en\" lang=\"en\">Second item</span><span class=\"t-zh\" lang=\"zh-Hans\" hidden>第二项</span></li></ul>"
+    },
+    {
+      "id": "link",
+      "label": "Link with arrow",
+      "icon": "arrow-right",
+      "html": "<p class=\"home-research-link\"><a href=\"/research/\"><span class=\"t-en\" lang=\"en\">Link text</span><span class=\"t-zh\" lang=\"zh-Hans\" hidden>链接文字</span> →</a></p>"
+    },
+    {
+      "id": "note",
+      "label": "Note line (grey)",
+      "icon": "info",
+      "html": "<p class=\"research-source\"><span class=\"t-en\" lang=\"en\">A short note or source line.</span><span class=\"t-zh\" lang=\"zh-Hans\" hidden>简短说明或来源。</span></p>"
+    }
+  ]
+}

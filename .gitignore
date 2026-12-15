@@ -6,7 +6,5 @@ _site/
 .claude/
 *.studio-tmp
 node_modules/
-studio/
 _planning/
-
 .serena/

@@ -1,0 +1,7 @@
+node_modules/
+reference/
+config.json
+.DS_Store
+test-results/
+
+
