@@ -17,7 +17,7 @@
   - persuasion
 - year: June 2026
   type: chapter
-  title: Follower–influencer relationships
+  title: "Follower–influencer relationships: Moving beyond the parasocial relationship"
   authors: Chen Lou, Xuan Zhou, & Yi Wu
   venue: The Routledge Companion to Social Media Influencers
   pages: 139-150
@@ -25,7 +25,7 @@
   summary: This chapter traces how influencer–follower relationships have moved from parasocial relationships to trans-parasocial relationships. It reviews the benefits and limits of traditional parasocial relationships and introduces newer frameworks for interactive media.
   summary_zh: 本章梳理了网红与粉丝的关系如何从准社会关系发展为跨准社会关系。章节回顾了传统准社会关系的益处与局限，并介绍了适用于互动式媒体环境的新框架。
   topics:
-  - influencer
+    - influencer
 - year: September 2026
   type: chapter
   title: Theoretical Landscapes in Influencer Advertising
@@ -1258,18 +1258,6 @@
     caption: Figure 5. Effect of beverage type on gift card choice, moderated by AUDIT.
     caption_zh: 图 5：实验结果统计图表。
     alt: Figure 5. Effect of beverage type on gift card choice, moderated by AUDIT.
-- year: August 2014
-  type: chapter
-  title: Presence or Absence of Unit Price Display and Its Influence on Snack Food Choices
-  authors: Cash, S.B., McAlister, A.R., Lou, C.
-  venue: 'Developments in Marketing Science: Proceedings of the Academy of Marketing Science'
-  pages: 179-182
-  doi: 10.1007/978-3-319-19428-8_49
-  cited_by: 1
-  summary: This study investigates whether the presence or absence of unit price information on shelf labels influences consumers' snack food choices and decision-making processes.
-  summary_zh: 本研究探讨货架标签上单位价格信息的有无如何影响消费者的零食选择与决策过程。
-  topics:
-  - persuasion
 - year: December 2014
   type: journal
   title: 'Alcohol''s Getting a Bit More Social: When Alcohol Marketing Messages on Facebook Increase Young Adults’ Intentions to Imbibe'
