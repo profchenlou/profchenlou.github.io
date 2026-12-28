@@ -1,10 +1,13 @@
 # Publications. Edit here or in Site Studio. type: journal | chapter | editorial. year empty = forthcoming. citation = full text shown instead of the built reference.
 - type: chapter
-  citation: Lou, C., Lin, B. X., Li, Z., Chattoraj, D., & Lee, X. Y. (In progress). In J. E. Hoewe & B. I. Sherrick (Eds), A Research Agenda in Media Psychology, Edward Elgar Publishing.
-  summary: Forthcoming chapter in A Research Agenda in Media Psychology (edited by J. E. Hoewe & B. I. Sherrick), Edward Elgar Publishing.
+  citation: ""
+  summary: Forthcoming chapter edited by J. E. Hoewe & B. I. Sherrick.
   summary_zh: 即将出版的著作章节，收录于《媒体心理学研究议程》（J. E. Hoewe 与 B. I. Sherrick 编，Edward Elgar 出版社）。
   topics:
-  - social
+    - social
+  title: "Advertising: A Mirror, Reinforcer, and Maker in Society"
+  authors: "Lou, C., Lin, B. X., Li, Z., Chattoraj, D., & Lee, X. Y. (In progress). "
+  venue: A Research Agenda in Media Psychology, Edward Elgar Publishing.
 - type: chapter
   title: Social Media and Advertising Theory
   authors: Gangadharbatla, H., & Lou, C.
@@ -15,17 +18,6 @@
   topics:
   - social
   - persuasion
-- year: June 2026
-  type: chapter
-  title: "Follower–influencer relationships: Moving beyond the parasocial relationship"
-  authors: Chen Lou, Xuan Zhou, & Yi Wu
-  venue: The Routledge Companion to Social Media Influencers
-  pages: 139-150
-  doi: 10.4324/9781003507291-13
-  summary: This chapter traces how influencer–follower relationships have moved from parasocial relationships to trans-parasocial relationships. It reviews the benefits and limits of traditional parasocial relationships and introduces newer frameworks for interactive media.
-  summary_zh: 本章梳理了网红与粉丝的关系如何从准社会关系发展为跨准社会关系。章节回顾了传统准社会关系的益处与局限，并介绍了适用于互动式媒体环境的新框架。
-  topics:
-    - influencer
 - year: September 2026
   type: chapter
   title: Theoretical Landscapes in Influencer Advertising
@@ -37,6 +29,17 @@
   summary_zh: 本章梳理了网红广告研究中最常用的理论框架，并提出了对未来研究的理论启示。
   topics:
   - influencer
+- year: June 2026
+  type: chapter
+  title: "Follower–influencer relationships: Moving beyond the parasocial relationship"
+  authors: Chen Lou, Xuan Zhou, & Yi Wu
+  venue: The Routledge Companion to Social Media Influencers
+  pages: 139-150
+  doi: 10.4324/9781003507291-13
+  summary: This chapter traces how influencer–follower relationships have moved from parasocial relationships to trans-parasocial relationships. It reviews the benefits and limits of traditional parasocial relationships and introduces newer frameworks for interactive media.
+  summary_zh: 本章梳理了网红与粉丝的关系如何从准社会关系发展为跨准社会关系。章节回顾了传统准社会关系的益处与局限，并介绍了适用于互动式媒体环境的新框架。
+  topics:
+    - influencer
 - year: July 2026
   type: journal
   title: '#GrannyGoals: the appeal of granfluencers and their strategies for branding and sponsorship'
