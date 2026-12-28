@@ -1,31 +1,36 @@
 // Things that can be inserted: generic blocks, media/embeds, and "site items" cloned from the page itself.
 import { embedHtml } from './embeds.js';
 import { listHtml } from './lists.js';
+import { pairHtml as bi } from './bilingual.js';
 
-const ACCENT = 'var(--color-accent, var(--color-primary, var(--link-color, #344f78)))';
+// The website's own design tokens, so inserted blocks follow its theme and dark mode.
+const ACCENT = 'var(--color-accent, #19254d)', RULE = 'var(--color-rule, #dfe1ea)', SOFT = 'var(--color-surface-warm, #f5f6fa)', MUTED = 'var(--color-ink-muted, #3a3f52)', RADIUS = 'var(--image-radius, 10px)';
+const GRID = 'display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 2rem; margin: 1.5rem 0;';
+const TH = `text-align: left; padding: 0.6rem; border-bottom: 2px solid ${RULE};`, TD = `padding: 0.6rem; border-bottom: 1px solid ${RULE};`;
+export const PLACEHOLDER_IMG = '/images/placeholder.svg';
 
 export const BLOCKS = [
-  { id: 'section', label: 'Section', icon: 'layout-template', html: '<section style="margin: 2.5rem 0;"><h2>Section title</h2><p>Write something here.</p></section>' },
-  { id: 'heading', label: 'Heading', icon: 'heading', html: '<h2>Heading</h2>' },
-  { id: 'text', label: 'Paragraph', icon: 'pilcrow', html: '<p>Write something here.</p>' },
+  { id: 'section', label: 'Section', icon: 'layout-template', html: `<section class="page-section"><h2>${bi('Section title', '章节标题')}</h2><p>${bi('Write something here.', '在此填写内容。')}</p></section>` },
+  { id: 'heading', label: 'Heading', icon: 'heading', html: `<h2>${bi('Heading', '标题')}</h2>` },
+  { id: 'text', label: 'Paragraph', icon: 'pilcrow', html: `<p>${bi('Write something here.', '在此填写内容。')}</p>` },
   // In the site's own bullet style (read when inserted, after the site profile is known).
   { id: 'bullets', label: 'Bulleted list', icon: 'list', get html() { return listHtml('ul'); } },
-  { id: 'numbers', label: 'Numbered list', icon: 'list-ordered', get html() { return listHtml('ol', ['First step', 'Second step']); } },
-  { id: 'columns', label: 'Two columns', icon: 'columns-2', html: '<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; margin: 2rem 0;"><div><h3>Column one</h3><p>Text for the first column.</p></div><div><h3>Column two</h3><p>Text for the second column.</p></div></div>' },
-  { id: 'callout', label: 'Callout box', icon: 'message-square-quote', html: `<div style="border-left: 4px solid ${ACCENT}; background: rgba(0, 0, 0, 0.035); padding: 1.25rem 1.5rem; border-radius: 8px; margin: 1.5rem 0;"><p style="margin: 0;"><strong>Note:</strong> Write the highlight here.</p></div>` },
-  { id: 'quote', label: 'Quote', icon: 'quote', html: `<blockquote style="margin: 1.5rem 0; padding-left: 1.25rem; border-left: 3px solid ${ACCENT}; font-style: italic;"><p>Quotation text.</p><p style="font-style: normal; font-size: 0.9rem;">— Name, Role</p></blockquote>` },
-  { id: 'button', label: 'Button', icon: 'mouse-pointer-click', html: `<p><a href="/" style="display: inline-block; padding: 0.7rem 1.3rem; border-radius: 999px; background: ${ACCENT}; color: #fff; font-weight: 600; text-decoration: none;">Button text</a></p>` },
-  { id: 'divider', label: 'Divider', icon: 'minus', html: '<hr style="margin: 2.5rem 0; border: 0; border-top: 1px solid rgba(0, 0, 0, 0.12);">' },
-  { id: 'table', label: 'Table', icon: 'table', html: '<table style="width: 100%; border-collapse: collapse; margin: 1.5rem 0;"><thead><tr><th style="text-align: left; padding: 0.6rem; border-bottom: 2px solid rgba(0, 0, 0, 0.15);">Heading</th><th style="text-align: left; padding: 0.6rem; border-bottom: 2px solid rgba(0, 0, 0, 0.15);">Heading</th></tr></thead><tbody><tr><td style="padding: 0.6rem; border-bottom: 1px solid rgba(0, 0, 0, 0.08);">Cell</td><td style="padding: 0.6rem; border-bottom: 1px solid rgba(0, 0, 0, 0.08);">Cell</td></tr></tbody></table>' },
+  { id: 'numbers', label: 'Numbered list', icon: 'list-ordered', get html() { return listHtml('ol', [bi('First step', '第一步'), bi('Second step', '第二步')]); } },
+  { id: 'columns', label: 'Two columns', icon: 'columns-2', html: `<div style="${GRID}"><div><h3>${bi('Column one', '第一栏')}</h3><p>${bi('Text for the first column.', '第一栏的内容。')}</p></div><div><h3>${bi('Column two', '第二栏')}</h3><p>${bi('Text for the second column.', '第二栏的内容。')}</p></div></div>` },
+  { id: 'callout', label: 'Callout box', icon: 'message-square-quote', html: `<div style="border-left: 4px solid ${ACCENT}; background: ${SOFT}; padding: 1.25rem 1.5rem; border-radius: 8px; margin: 1.5rem 0;"><p style="margin: 0;">${bi('Write the highlight here.', '在此填写重点内容。')}</p></div>` },
+  { id: 'quote', label: 'Quote', icon: 'quote', html: `<blockquote style="margin: 1.5rem 0; padding-left: 1.25rem; border-left: 3px solid ${ACCENT}; font-style: italic;"><p>${bi('Quotation text.', '引文内容。')}</p><p style="font-style: normal; font-size: 0.9rem;">${bi('Name, Role', '姓名，职务')}</p></blockquote>` },
+  { id: 'button', label: 'Button', icon: 'mouse-pointer-click', html: `<p><a href="/" style="display: inline-block; padding: 0.7rem 1.3rem; border-radius: 8px; background: ${ACCENT}; color: var(--color-canvas, #fff); font-weight: 500; text-decoration: none;">${bi('Button text', '按钮文字')}</a></p>` },
+  { id: 'divider', label: 'Divider', icon: 'minus', html: `<hr style="margin: 2.5rem 0; border: 0; border-top: 1px solid ${RULE};">` },
+  { id: 'table', label: 'Table', icon: 'table', html: `<table style="width: 100%; border-collapse: collapse; margin: 1.5rem 0;"><thead><tr>${`<th style="${TH}">${bi('Heading', '标题')}</th>`.repeat(2)}</tr></thead><tbody>${`<tr>${`<td style="${TD}">${bi('Cell', '内容')}</td>`.repeat(2)}</tr>`.repeat(2)}</tbody></table>` },
   { id: 'spacer', label: 'Spacer', icon: 'move-vertical', html: '<div style="height: 2rem;"></div>' },
 ];
 
 export const media = {
-  image: (src, alt = '') => `<img src="${src}" alt="${alt}" style="max-width: 100%; height: auto; border-radius: 12px;">`,
-  figure: (src, alt = '', caption = 'Caption') => `<figure style="margin: 1.5rem 0;"><img src="${src}" alt="${alt}" style="width: 100%; height: auto; border-radius: 12px; display: block;"><figcaption style="font-size: 0.85rem; opacity: 0.75; padding-top: 6px;">${caption}</figcaption></figure>`,
-  gallery: (srcs) => `<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; margin: 1.5rem 0;">${srcs.map((s) => `<figure style="margin: 0;"><img src="${s}" alt="" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block;"></figure>`).join('')}</div>`,
-  video: (src) => `<video controls playsinline preload="metadata" src="${src}" style="width: 100%; border-radius: 12px; background: #000;"></video>`,
-  post: (src, href = 'https://') => `<article style="border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 14px; overflow: hidden; max-width: 520px; margin: 1.5rem 0;"><img src="${src}" alt="" style="width: 100%; display: block;"><div style="padding: 1rem 1.25rem;"><p style="margin: 0 0 0.5rem; font-weight: 600;">Post title</p><p style="margin: 0;">Short description of the post.</p><p style="margin: 0.75rem 0 0;"><a href="${href}" target="_blank" rel="noopener noreferrer">View post &rarr;</a></p></div></article>`,
+  image: (src, alt = '') => `<img src="${src}" alt="${alt}">`,
+  figure: (src, alt = '') => `<figure style="margin: 1.5rem 0;"><img src="${src}" alt="${alt}" style="width: 100%;"><figcaption style="font-size: 0.9rem; color: ${MUTED}; padding-top: 6px;">${bi('Caption', '图片说明')}</figcaption></figure>`,
+  gallery: (srcs) => `<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; margin: 1.5rem 0;">${srcs.map((s) => `<figure style="margin: 0;"><img src="${s}" alt="" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;"></figure>`).join('')}</div>`,
+  video: (src) => `<video controls playsinline preload="metadata" src="${src}" style="width: 100%; border-radius: ${RADIUS}; background: #000;"></video>`,
+  post: (src, href = 'https://') => `<article style="border: 1px solid ${RULE}; border-radius: ${RADIUS}; overflow: hidden; max-width: 520px; margin: 1.5rem 0;"><img src="${src}" alt="" style="width: 100%; border-radius: 0;"><div style="padding: 1rem 1.25rem;"><p style="margin: 0 0 0.5rem; font-weight: 600;">${bi('Post title', '标题')}</p><p style="margin: 0;">${bi('Short description of the post.', '简短说明。')}</p><p style="margin: 0.75rem 0 0;"><a href="${href}" target="_blank" rel="noopener noreferrer">${bi('View post', '查看原文')}</a></p></div></article>`,
   embed: embedHtml,
 };
 
@@ -38,12 +43,20 @@ export function insertHtml(editor, html, { into = null } = {}) {
   const root = editor.getWrapper();
   let parent = into || root;
   let at = parent.components().length;
-  if (!into && sel && sel !== root) {
+  const top = /^\s*<section\b/i.test(html);
+  const isSection = (c) => c?.get('tagName') === 'section' && !['studio-locked', 'studio-raw'].includes(c.get('type'));
+  if (!into && !top && (!sel || sel === root)) {
+    // Nothing selected: into the page's last section, where its text is laid out like the rest.
+    const last = root.components().filter((c) => c.getEl()?.nodeType === 1).at(-1);
+    if (isSection(last)) { parent = last; at = last.components().length; }
+  } else if (!into && !top && isSection(sel)) {
+    parent = sel;
+    at = sel.components().length;
+  } else if (!into && sel && sel !== root) {
     // Climb out of text so a block never lands inside a paragraph.
     let anchor = sel;
     // A whole section goes between sections, never inside one.
-    const top = /^\s*<section\b/i.test(html);
-    while (anchor.parent() && anchor.parent() !== root && (top || anchor.parent().is('text') || anchor.parent().get('type') === 'studio-list' || ['p', 'li', 'a', 'span', 'h1', 'h2', 'h3', 'h4'].includes(anchor.parent().get('tagName')))) anchor = anchor.parent();
+    while (anchor.parent() && anchor.parent() !== root && (top || anchor.parent().is('text') || anchor.parent().get('type') === 'studio-list' || ['p', 'li', 'a', 'span', 'h1', 'h2', 'h3', 'h4', 'ul', 'ol', 'table', 'thead', 'tbody', 'tr', 'figure'].includes(anchor.parent().get('tagName')))) anchor = anchor.parent();
     parent = anchor.parent() || root;
     at = parent.components().indexOf(anchor) + 1;
   }

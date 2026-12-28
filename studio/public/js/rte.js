@@ -1,6 +1,7 @@
 // Text formatting. While a text is being edited, actions apply to the selection inside it; otherwise
 // they apply to the selected component as a whole (inline style / tag change).
 import { toggleList, setListStyle, bulletStyle, inheritListClass } from './lists.js';
+import { hostOf, isLang, canSplit, splitBlock, joinPrevious, addBlocksAfter } from './bilingual.js';
 
 let savedRange = null;
 
@@ -123,8 +124,9 @@ function toggleComp(ed, prop, on, off, isOn) {
 }
 const TEXT_BLOCKS = new Set(['p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'div', 'blockquote', 'li', 'span', 'a', 'strong', 'em']);
 
+// The whole block, never just its English or 中文 half.
 function target(editor) {
-  return editor.getEditing() || editor.getSelected();
+  return hostOf(editor.getEditing() || editor.getSelected());
 }
 
 async function stopEditing(editor) {
@@ -206,6 +208,7 @@ export const actions = {
   heading: async (ed, tag) => {
     const t = target(ed);
     if (!t || !TEXT_BLOCKS.has(t.get('tagName')) || t.get('tagName') === tag) return;
+    if (t.get('tagName') === 'li') throw new Error('Remove the bullet first (Bullets → Remove bullets), then choose a style.');
     await stopEditing(ed);
     ed.select(retag(ed, t, tag));
   },
@@ -227,9 +230,14 @@ function shiftMargin(ed, dir) {
 }
 
 // Keyboard: Tab nests list items, Enter adds a line break outside lists; never interfere with IME (Korean).
-export function onKeydown({ ev, rte }) {
+export function onKeydown({ ev, rte }, editor) {
   if (ev.isComposing || ev.keyCode === 229) return;
   const doc = rte.doc;
+  const ctx = editingCtx(editor);
+  if (ctx && canSplit(ctx.comp) && (isLang(ctx.comp) || ctx.comp.get('type') === 'text')) {
+    if (ev.key === 'Enter' && !ev.shiftKey) { ev.preventDefault(); splitBlock(editor, ctx); return; }
+    if (ev.key === 'Backspace' && !ev.ctrlKey && !ev.metaKey && atStart(ctx)) { ev.preventDefault(); joinPrevious(editor, ctx); return; }
+  }
   const inList = doc.queryCommandState('insertOrderedList') || doc.queryCommandState('insertUnorderedList');
   if (ev.key === 'Tab' && inList) {
     ev.preventDefault();
@@ -239,6 +247,15 @@ export function onKeydown({ ev, rte }) {
     doc.execCommand('insertLineBreak');
     ev.preventDefault();
   }
+}
+
+function atStart({ el, win, doc }) {
+  const sel = win.getSelection();
+  if (!sel.isCollapsed || !el.contains(sel.anchorNode)) return false;
+  const r = doc.createRange();
+  r.selectNodeContents(el);
+  r.setEnd(sel.anchorNode, sel.anchorOffset);
+  return !r.toString();
 }
 
 const ALLOWED = { P: [], BR: [], STRONG: [], B: [], EM: [], I: [], U: [], S: [], SUB: [], SUP: [], A: ['href'], UL: [], OL: [], LI: [], H2: [], H3: [], H4: [], SPAN: ['style'], BLOCKQUOTE: [] };
@@ -271,11 +288,32 @@ export function cleanPaste(html, doc) {
   return div.innerHTML;
 }
 
-export function onPaste({ ev, rte }) {
+// Pasted paragraphs, headings and bullets as separate pieces of inline text.
+export function pasteBlocks(html, doc) {
+  const box = doc.createElement('div');
+  box.innerHTML = html;
+  const out = [''];
+  const walk = (node) => {
+    for (const n of node.childNodes) {
+      if (n.nodeType === 1 && /^(P|H\d|LI|UL|OL|BLOCKQUOTE)$/.test(n.tagName)) { out.push(''); walk(n); out.push(''); } else out[out.length - 1] += n.nodeType === 1 ? n.outerHTML : n.nodeType === 3 ? n.nodeValue.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]) : '';
+    }
+  };
+  walk(box);
+  return out.map((x) => x.replace(/^(\s|<br>)+|(\s|<br>)+$/g, '')).filter(Boolean);
+}
+
+export function onPaste({ ev, rte }, editor) {
   const data = ev.clipboardData;
   const html = data.getData('text/html');
   const text = data.getData('text/plain');
   ev.preventDefault();
   const out = html ? cleanPaste(html, rte.doc) : text.replace(/[&<>]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[ch]).replace(/\r?\n/g, '<br>');
+  const ctx = editingCtx(editor);
+  if (ctx && canSplit(ctx.comp) && ctx.comp.get('type') !== 'studio-list') {
+    const [first = '', ...rest] = pasteBlocks(html ? out : out.replace(/(<br>\s*){2,}/g, '</p><p>').replace(/^/, '<p>').concat('</p>'), rte.doc);
+    rte.doc.execCommand('insertHTML', false, first);
+    if (rest.length) addBlocksAfter(ctx.comp, rest);
+    return;
+  }
   rte.doc.execCommand('insertHTML', false, out);
 }

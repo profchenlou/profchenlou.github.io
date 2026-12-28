@@ -2,12 +2,14 @@
 import { h, icon, toast, dialog, confirmDialog, formDialog, menu } from './ui.js';
 import { api, get, onApiError } from './api.js';
 import { createEditor, DEVICES, friendlyName } from './editor.js';
+import { isLang, langKids, enOf, zhOf, hostState, addChinese, editText } from './bilingual.js';
+import { itemField, siteField, typeInto } from './panels/inline.js';
 import { Ribbon } from './ribbon.js';
 import { actions as fmt, formatState } from './rte.js';
 import { setBulletConfig, siteBulletClass } from './lists.js';
 import { ancestors, crumbLabel, headingGroup, moveGroup, duplicateGroup, removeGroup, pageStyles, applyPageStyle, styledHtml, sectionTemplates, pageSectionBlocks, SPACING, cssLength } from './structure.js';
-import { BLOCKS, media, insertHtml, findCard, availableCards, addCard, moveComponent, firstOf } from './blocks.js';
-import { pickAsset, addFilesDialog, optimizeDialog } from './panels/assets.js';
+import { BLOCKS, PLACEHOLDER_IMG, media, insertHtml, findCard, availableCards, addCard, moveComponent, firstOf } from './blocks.js';
+import { pickAsset, uploadFile, addFilesDialog, optimizeDialog } from './panels/assets.js';
 import { signIn, STORED } from './panels/auth.js';
 import { linkDialog, embedDialog, codeDialog } from './panels/dialogs.js';
 import { editNav } from './panels/nav.js';
@@ -167,8 +169,8 @@ function renderUser() {
 function publishOffDialog() {
   return dialog({ title: 'Publishing is switched off', body: h('div', { class: 'form' },
     h('p', {}, 'This copy of Chen Lou Studio saves changes on this computer only. Nothing is sent to GitHub, so the public website does not change.'),
-    h('p', {}, 'To publish from this computer: open ', h('code', {}, 'studio/config.json'), ' (copy ', h('code', {}, 'config.example.json'), ' if it does not exist), set ', h('code', {}, '"allowPublish": true'), ', save it and start Chen Lou Studio again. Then connect GitHub from the account button.'),
-    h('p', { class: 'muted' }, 'This switch is a deliberate safety step: Studio never turns publishing on by itself.')),
+    h('p', {}, 'To publish from this computer: open ', h('code', {}, 'studio/config.json'), ', change ', h('code', {}, '"allowPublish"'), ' to ', h('code', {}, 'true'), ', save it and start Chen Lou Studio again. Then connect GitHub from the account button.'),
+    h('p', { class: 'muted' }, 'This copy was set to save on this computer only ("allowPublish": false).')),
   buttons: [{ label: 'Close', primary: true, value: true }] });
 }
 
@@ -221,6 +223,8 @@ async function openPage(path, { fromDraft = false } = {}) {
     container: $('#gjs'), payload,
     hosts: { styles: $('#style-host'), selectors: $('#sel-host'), layers: $('#layer-host'), traits: $('#trait-host'), blocks: $('#block-host') },
     onChromeClick,
+    onChromeDblclick: (el) => typeAround(el),
+    toolbar: toolbarFor,
     onAssets: async (props, editor) => {
       const r = await pickAsset({ kind: 'image' });
       if (r?.[0]) props.select(editor.Assets.add({ src: r[0] }), true);
@@ -233,6 +237,8 @@ async function openPage(path, { fromDraft = false } = {}) {
       decorateCollections(doc);
       renderBlocks(editor);
       renderPageSettings();
+      if (app.keepScroll != null) doc.scrollingElement.scrollTop = app.keepScroll;
+      app.keepScroll = null;
       setBusy(false);
       renderPages();
     },
@@ -244,7 +250,10 @@ const partLabel = (path) => app.info && ((app.info.parts || []).find((p) => p.fi
 function wireEditor(editor, doc) {
   editor.setDevice(DEVICES.find((d) => d.id === app.device)?.name || 'Desktop');
   setTimeout(fitZoom, 50);
-  const up = () => { app.ribbon.update(state()); renderSelection(); };
+  // The panel is redrawn after a change, but never under someone typing in one of its boxes.
+  const typing = () => { const a = document.activeElement; return $('#selinfo').contains(a) && a.matches('input, textarea'); };
+  const up = () => { app.ribbon.update(state()); clearTimeout(app._selT); app._selT = setTimeout(() => { if (app.ed?.editor === editor && !typing()) renderSelection(); }, 0); };
+  $('#selinfo').onfocusout = up;
   editor.on('component:selected component:deselected component:toggled rte:enable rte:disable', up);
   // 'update' fires only for real (undoable) changes; typing is caught by the frame's input events.
   editor.on('update undo redo', () => { if (!app.loading) setDirty(true); up(); });
@@ -252,6 +261,14 @@ function wireEditor(editor, doc) {
   // GrapesJS forwards frame key events to the main document, where shortcuts() acts on them; here we only
   // stop the browser's own ⌘S (save page) / ⌘K inside the frame.
   doc.addEventListener('keydown', (e) => { if ((e.metaKey || e.ctrlKey) && ['s', 'k'].includes(e.key.toLowerCase())) e.preventDefault(); });
+  // Text printed by site code (name in the header, menu, labels): type into the data it comes from.
+  doc.addEventListener('dblclick', (e) => {
+    if (editor.getEditing() || e.target.closest('.studio-editable-item, .studio-typing') || !e.target.closest('[data-gjs-type="wrapper"] :is(studio-liquid, [data-studio-locked])')) return;
+    e.preventDefault(); e.stopPropagation();
+    typeAround(e.target);
+  }, true);
+  dropFiles(editor, doc);
+  editor.on('block:drag:stop', (c) => { if (c) choosePicture(firstOf(c), { fresh: true }); });
   // Keep the ribbon showing the formatting under the text cursor.
   let selT = null;
   doc.addEventListener('selectionchange', () => { if (!editor.getEditing()) return; clearTimeout(selT); selT = setTimeout(() => app.ribbon.update(state()), 60); });
@@ -263,7 +280,6 @@ function wireEditor(editor, doc) {
 // they come back whenever GrapesJS re-renders a block (after a move, undo, style change…).
 function decorateCollections(doc) {
   const cols = (app.info.collections || []).filter((c) => c.block || c.groups);
-  if (!cols.length) return;
   const mk = (cls, label, title, fn) => {
     const b = doc.createElement('button');
     b.type = 'button';
@@ -276,6 +292,14 @@ function decorateCollections(doc) {
     return b;
   };
   const run = () => {
+    const root = doc.querySelector('[data-gjs-type="wrapper"]');
+    if (root && !app.payload.part && !doc.querySelector('.studio-add-end')) {
+      const row = doc.createElement('div');
+      row.className = 'studio-add-row studio-add-end';
+      const btn = mk('studio-add', '+ Add to this page', 'Add a section, text, picture or video at the end of the page', () => { ed().select(null); addMenu(canvasAnchor(btn)); });
+      row.append(btn);
+      root.after(row);
+    }
     for (const col of cols) {
       const noun = col.noun || col.label.toLowerCase().replace(/s$/, '');
       for (const block of doc.querySelectorAll(`[data-gjs-type="wrapper"] ${col.block || Object.values(col.groups).join(', ')}`)) {
@@ -294,32 +318,33 @@ function decorateCollections(doc) {
       }
       if (!col.item) continue;
       const items = [...doc.querySelectorAll(`[data-gjs-type="wrapper"] ${col.item.selector}`)];
-      const seen = new Map();
-      const keys = new Map(items.map((el) => {
-        const title = (el.querySelector(col.item.title) || (el.matches(col.item.title) ? el : null))?.textContent?.trim() || '';
-        const nth = seen.get(title) || 0;
-        seen.set(title, nth + 1);
-        return [el, { title, nth }];
-      }));
+      // Which entry an element shows, read when needed: its title may have been retyped since.
+      const titleOf = (el) => (el.querySelector(col.item.title) || (el.matches(col.item.title) ? el : null))?.textContent?.trim() || '';
+      const ident = (el) => { const title = titleOf(el); const same = [...doc.querySelectorAll(`[data-gjs-type="wrapper"] ${col.item.selector}`)].filter((x) => titleOf(x) === title); return { title, nth: Math.max(0, same.indexOf(el)) }; };
       // The item next to this one in the same list on the page (moves swap with it).
-      const sib = (el, dir) => { let s = dir < 0 ? el.previousElementSibling : el.nextElementSibling; while (s && !keys.has(s)) s = dir < 0 ? s.previousElementSibling : s.nextElementSibling; return s; };
+      const sib = (el, dir) => { let s = dir < 0 ? el.previousElementSibling : el.nextElementSibling; while (s && !s.matches(col.item.selector)) s = dir < 0 ? s.previousElementSibling : s.nextElementSibling; return s; };
       for (const item of items) {
-        const { title, nth } = keys.get(item);
         if (item.querySelector(':scope > .studio-item-bar')) continue;
         item.classList.add('studio-editable-item');
-        item.title = `Double-click to edit this ${noun}`;
+        item.title = `Double-click a text to change it, or use Edit for everything in this ${noun}`;
         if (!item.dataset.studioWired) {
           item.dataset.studioWired = '1';
-          item.addEventListener('dblclick', (e) => { e.preventDefault(); e.stopPropagation(); editData(col.id, { focus: title }); }, true);
+          item.addEventListener('dblclick', async (e) => {
+            if (e.target.closest('.studio-typing') || (e.target.closest(col.item.selector) !== item)) return;
+            e.preventDefault(); e.stopPropagation();
+            const { title, nth } = ident(item);
+            const hit = await itemField(col.id, title, nth, e.target, item).catch(() => null);
+            if (hit) typeField(hit); else editData(col.id, { focus: title });
+          }, true);
         }
         const bar = doc.createElement('span');
         bar.className = 'studio-item-bar';
         bar.setAttribute('contenteditable', 'false');
-        const mover = (dir) => async () => { const s = sib(item, dir); if (!s) return toast(dir < 0 ? 'Already first in this list' : 'Already last in this list'); const o = keys.get(s); if (await moveItem(col.id, title, nth, o.title, o.nth)) reloadPage(); };
+        const mover = (dir) => async () => { const s = sib(item, dir); if (!s) return toast(dir < 0 ? 'Already first in this list' : 'Already last in this list'); const me = ident(item), o = ident(s); if (await moveItem(col.id, me.title, me.nth, o.title, o.nth)) reloadPage(); };
         bar.append(mk('studio-item-btn', '↑', `Move this ${noun} up`, mover(-1)), mk('studio-item-btn', '↓', `Move this ${noun} down`, mover(1)),
-          mk('studio-item-btn', 'Duplicate', `Copy this ${noun}`, async () => { if (await duplicateItem(col.id, title, nth)) reloadPage(); }),
-          mk('studio-item-btn', 'Edit', `Edit this ${noun}`, () => editData(col.id, { focus: title })),
-          mk('studio-item-btn danger', 'Delete', `Delete this ${noun}`, async () => { if (await deleteItem(col.id, title, nth)) reloadPage(); }));
+          mk('studio-item-btn', 'Duplicate', `Copy this ${noun}`, async () => { const me = ident(item); if (await duplicateItem(col.id, me.title, me.nth)) reloadPage(); }),
+          mk('studio-item-btn', 'Edit', `Edit this ${noun}`, () => editData(col.id, { focus: ident(item).title })),
+          mk('studio-item-btn danger', 'Delete', `Delete this ${noun}`, async () => { const me = ident(item); if (await deleteItem(col.id, me.title, me.nth)) reloadPage(); }));
         item.append(bar);
       }
     }
@@ -328,6 +353,56 @@ function decorateCollections(doc) {
   // Re-add after GrapesJS re-renders a block; our own insertions settle on the second pass.
   let t = null;
   new MutationObserver(() => { clearTimeout(t); t = setTimeout(run, 60); }).observe(doc.body, { childList: true, subtree: true });
+}
+
+// --- typing into site data, on the page ------------------------------------------------------------
+async function typeField(hit) {
+  // In 中文 view, typing over text that has no 中文 yet writes the 中文 field.
+  const toZh = VIEW.lang === 'zh' && !hit.el.closest('.t-zh') && hit.zhKey;
+  const text = await typeInto(hit.el, { required: hit.required && !toZh });
+  if (text == null) return;
+  try { await hit.save(toZh || hit.key, text); } catch (e) { toast(e.message, 'error'); return reloadPage(); }
+  toast('Saved on this computer. Publish when you are ready.', 'ok', 2200);
+  refreshStatus();
+  if (hit.around) return app.payload.part ? reloadPage() : refreshChrome();
+  if (toZh) return reloadPage();
+  // Keep the canvas's own copy of the block in step, so a redraw does not bring the old text back.
+  const block = ed()?.getWrapper().find('[data-studio-locked], studio-liquid').find((c) => c.getEl()?.contains(hit.el));
+  if (!block) return;
+  const copy = block.getEl().cloneNode(true);
+  copy.querySelectorAll('.studio-add, .studio-add-row, .studio-item-bar').forEach((n) => n.remove());
+  copy.querySelectorAll('.studio-editable-item').forEach((n) => { n.classList.remove('studio-editable-item'); n.removeAttribute('data-studio-wired'); n.removeAttribute('title'); });
+  block.set('content', copy.innerHTML, { silent: true });
+}
+
+const AROUND = ['_data/author.yml', '_data/navigation.yml', '_data/i18n.yml'];
+// Text around the page content: its title, the profile, the menu, small labels.
+async function typeAround(el) {
+  document.querySelectorAll('.menu').forEach((m) => m.remove());
+  const title = el.closest('.page__title');
+  if (title && !app.payload.part) {
+    const zh = VIEW.lang === 'zh';
+    const span = title.querySelector(zh ? '.t-zh, .t-fallback' : '.t-en, .t-fallback') || title;
+    const text = await typeInto(span, { required: true });
+    if (text == null) return;
+    app.pending[zh ? 'title_zh' : 'title'] = text;
+    setDirty(true);
+    renderPageSettings();
+    return refreshChrome();
+  }
+  const hit = await siteField(AROUND, el, el.closest('li, a, h2, button, address, footer, aside, header'));
+  if (hit) return typeField({ ...hit, around: true });
+  if (el.closest('.site-footer') && !app.payload.part) return openPart('footer');
+  const locked = ed()?.getSelected();
+  const col = locked && lockedCollection(locked);
+  if (col) return editData(col.id);
+  toast('This text is put together by the site (for example a date), so it cannot be typed here.');
+}
+
+// A place in the page, as an anchor for a menu in the outer window.
+function canvasAnchor(el) {
+  const f = ed().Canvas.getFrameEl();
+  return { focus() {}, getBoundingClientRect() { const b = f.getBoundingClientRect(), z = b.width / f.offsetWidth, r = el.getBoundingClientRect(); return { left: b.left + r.left * z, bottom: b.top + r.bottom * z }; } };
 }
 
 function setDirty(v) {
@@ -391,6 +466,7 @@ async function save({ force = false } = {}) {
 
 async function reloadPage() {
   if (!app.payload) return;
+  app.keepScroll = app.ed?.doc()?.scrollingElement?.scrollTop ?? null;
   if (app.dirty) { await saveDraft(); return openPage(app.payload.path, { fromDraft: true }); }
   return openPage(app.payload.path);
 }
@@ -472,19 +548,28 @@ function setBusy(on, label = '') {
 // --- chrome (header/footer/hero) -----------------------------------------------------------------
 function onChromeClick(el) {
   const parts = app.info.parts || [];
+  const at = canvasAnchor(el);
+  const typeHere = el.textContent.trim() && !el.closest('img') ? [{ label: 'Change this text (or double-click it)', icon: 'pencil', run: () => typeAround(el) }] : [];
   if (el.closest('footer, .site-footer, .page__footer')) return openPart('footer');
-  if (el.closest('.page__title')) { showRight('page'); return toast('Edit the page title (English and 中文) in Page settings on the right.'); }
+  if (el.closest('.page__title')) { showRight('page'); return toast('Double-click the title to type, or change it (English and 中文) in Page settings on the right.'); }
   if (el.closest('.fab-stack, dialog')) return openPart('fab');
   if (el.closest('.sidebar, aside')) {
-    return menu($('#page-switch'), [
-      { label: 'Edit sidebar text', icon: 'panel-left', run: () => openPart('sidebar') },
+    return menu(at, [
+      ...(el.closest('.author__avatar') ? [{ label: 'Change the photo', icon: 'image', run: changePortrait }] : typeHere),
+      { label: 'Edit sidebar layout', icon: 'panel-left', run: () => openPart('sidebar') },
       ...(app.info.hasConfigFields ? [{ label: 'Edit profile details (name, title, photo, office)', icon: 'user-round', run: editConfigFields }] : []),
       ...(app.info.collections || []).filter((c) => c.id === 'author_links').map((c) => ({ label: 'Edit profile links', icon: 'link', run: () => editData(c.id) })),
     ]);
   }
-  if (el.closest('.masthead__link, .masthead__dropdown, .mobile-nav, .masthead__nav')) return editNav().then((ok) => ok && refreshChrome());
+  if (el.closest('.masthead__link, .masthead__dropdown, .mobile-nav, .masthead__nav')) {
+    const href = el.closest('a')?.getAttribute('href')?.split('#')[0];
+    const page = app.pages.find((p) => p.url === href && p.path !== app.payload.path);
+    return menu(at, [...(page ? [{ label: `Open “${page.title}”`, icon: 'file-text', run: () => openPage(page.path) }] : []), ...(el.closest('a') ? typeHere : []),
+      { label: 'Edit menu items', icon: 'navigation', run: async () => { if (await editNav()) refreshChrome(); } }]);
+  }
   if (el.closest('nav, .masthead, header, .site-header, .navbar')) {
-    return menu($('#page-switch'), [
+    return menu(at, [
+      ...typeHere,
       { label: 'Edit menu items', icon: 'navigation', run: async () => { if (await editNav()) refreshChrome(); } },
       ...(app.info.hasConfigFields ? [{ label: 'Edit name and title (profile details)', icon: 'user-round', run: editConfigFields }] : []),
       ...parts.filter((p) => /header|masthead/i.test(p.file)).map((p) => ({ label: 'Edit header layout (logo, text)', icon: 'panel-top', run: () => openPage(p.file) })),
@@ -500,15 +585,26 @@ function openPart(kind) {
   return openPage(p.file);
 }
 
+async function changePortrait() {
+  const r = await pickAsset({ kind: 'image', title: 'Choose the profile photo' });
+  if (!r?.[0]) return;
+  await api('config-fields', { changes: [{ file: '_data/author.yml', path: ['portrait'], value: r[0] }] });
+  toast('Photo changed', 'ok');
+  refreshStatus();
+  refreshChrome();
+}
+
 async function editConfigFields() {
   const fields = await get('config-fields');
-  const r = await formDialog('Profile details', fields.map((f, i) => ({ key: String(i), label: f.label, value: f.value, type: f.type === 'url' ? 'url' : 'text' })), { wide: true, intro: 'Shown in the sidebar on every page.' });
+  const pick = (kind) => async () => (await pickAsset({ kind }))?.[0];
+  const r = await formDialog('Profile details', fields.map((f, i) => ({ key: String(i), label: f.label, value: f.value, type: f.type || 'text', ...(['image', 'file'].includes(f.type) ? { pick: pick(f.type) } : {}) })), { wide: true, intro: 'Shown in the sidebar on every page.' });
   if (!r) return;
   const changes = fields.map((f, i) => ({ path: f.path, file: f.file, value: r[i] })).filter((c, i) => String(c.value) !== String(fields[i].value));
   if (!changes.length) return;
   await api('config-fields', { changes });
   toast('Profile details saved', 'ok');
-  refreshChrome();
+  refreshStatus();
+  if (app.payload.part || changes.some((c) => c.path[0] === 'cv_pdf')) reloadPage(); else refreshChrome();
 }
 
 // --- side panels ---------------------------------------------------------------------------------
@@ -566,23 +662,97 @@ function renderBlocks(editor) {
   const bm = editor.Blocks;
   const ico = (n) => `<svg class="ico"><use href="#i-${n}"/></svg>`;
   const add = (b, category) => { icon(b.icon); bm.add(b.id, { label: b.label, media: ico(b.icon), content: b.html, category, activate: true, select: true }); };
-  // A site that brings its own blocks (bilingual, in its own classes) does not need the generic section templates.
-  if (!BLOCKS.some((b) => b.site)) sectionTemplates(editor).forEach((b) => add(b, 'Sections'));
   BLOCKS.filter((b) => b.site).forEach((b) => add(b, `${app.info.name} blocks`));
+  add({ id: 'picture', label: 'Picture', icon: 'image', html: media.figure(PLACEHOLDER_IMG) }, `${app.info.name} blocks`);
+  BLOCKS.filter((b) => !b.site).forEach((b) => add(b, 'More blocks'));
+  sectionTemplates(editor).forEach((b) => add(b, 'Ready-made sections'));
   pageSectionBlocks(editor).forEach((b) => add(b, 'Copies of this page’s sections'));
-  BLOCKS.filter((b) => !b.site).forEach((b) => add(b, 'Basic blocks'));
   bm.render();
   // Clicking a block (instead of dragging) adds it after the selection.
   $('#block-host').onclick = (e) => {
     const el = e.target.closest('.gjs-block');
     const b = el && bm.getAll().find((x) => x.getLabel?.() === el.getAttribute('title') || x.get('label') === el.textContent.trim());
-    if (b) { insertHtml(editor, b.get('content')); setDirty(true); }
+    if (b) insertBlock(b.get('content'));
   };
   // Site items are cloned from the page, so they are inserted by click instead of drag.
   $('#block-extra').replaceChildren(h('div', { class: 'pane-label' }, 'Add to this page'), ...availableCards(editor, app.info.cards || []).map((def) =>
     h('button', { type: 'button', class: 'btn block-btn', onclick: () => addCard(editor, def, findCard(editor.getSelected(), [def])?.comp) }, icon(def.icon || 'plus'), ` ${def.label}`)),
   h('div', { class: 'pane-label' }, 'Media'),
   ...[['image', 'Image', insertImage], ['images', 'Gallery', insertGallery], ['film', 'Video file', insertVideo], ['youtube', 'YouTube', () => insertEmbed('youtube')], ['linkedin', 'LinkedIn post', () => insertEmbed('linkedin')], ['frame', 'Embed', () => insertEmbed('iframe')]].map(([i, l, fn]) => h('button', { type: 'button', class: 'btn block-btn', onclick: fn }, icon(i), ` ${l}`)));
+}
+
+// Insert, then go straight on: text is ready to type, a picture is chosen first.
+function insertBlock(html) {
+  const added = insertHtml(ed(), html);
+  setDirty(true);
+  if (added && !choosePicture(added, { fresh: added.get('tagName') === 'figure' }) && langKids(added).length) editText(added);
+  return added;
+}
+
+// A block with an empty picture: ask which one. `fresh`: just added, so cancelling removes a lone picture.
+function choosePicture(comp, { fresh = false } = {}) {
+  const img = [comp, ...(comp.find?.('img') || [])].find((c) => c.getAttributes().src === PLACEHOLDER_IMG);
+  if (!img) return false;
+  pickAsset({ kind: 'image' }).then((r) => { if (r?.[0]) img.set('src', r[0]); else if (fresh && comp.get('tagName') === 'figure') comp.remove(); setDirty(true); });
+  return true;
+}
+
+function addMenu(anchor) {
+  const b = (id) => { const x = BLOCKS.find((y) => y.id === id); return { label: x.label, icon: x.icon, run: need(() => insertBlock(x.html)) }; };
+  const t = sectionTemplates(ed()).filter((x) => ['sec-media', 'sec-cards'].includes(x.id)).map((x) => ({ label: x.label, icon: x.icon, run: need(() => insertBlock(x.html)) }));
+  return menu(anchor, [...['section', 'heading', 'text', 'bullets'].map(b), '-', { label: 'Picture', icon: 'image', run: need(insertImage) }, { label: 'Gallery', icon: 'images', run: need(insertGallery) }, { label: 'YouTube video', icon: 'youtube', run: need(() => insertEmbed('youtube')) }, { label: 'Video file', icon: 'film', run: need(insertVideo) }, '-',
+    ...t, ...['columns', 'callout', 'quote', 'button', 'table', 'divider'].map(b)]);
+}
+
+// The small bar on the selected block.
+function toolbarFor(c) {
+  const type = c.get('type');
+  const b = (i, title, command, attributes = {}) => { icon(i); return { label: `<svg class="ico" aria-hidden="true"><use href="#i-${i}"/></svg>`, attributes: { title, 'aria-label': title, ...attributes }, command }; };
+  const text = langKids(c).length || ['text', 'studio-list'].includes(type);
+  const col = type === 'studio-locked' && lockedCollection(c);
+  return [
+    c.parent() && c.parent() !== ed()?.getWrapper() ? b('square-arrow-up', 'Select the block around this one', () => { const p = c.parent(); if (p) ed().select(p); }) : null,
+    text ? b('pencil', 'Type in this text', () => editText(c)) : null,
+    type === 'image' ? b('image', 'Replace this picture', () => replaceImage()) : null,
+    col ? b('database', `Edit ${col.label.toLowerCase()}`, () => editData(col.id)) : null,
+    b('arrow-up', 'Move up', () => move(-1)), b('arrow-down', 'Move down', () => move(1)),
+    b('move', 'Drag to another place', 'tlb-move', { class: 'gjs-no-touch-actions', draggable: true }),
+    b('plus', 'Add something below', () => addMenu(document.querySelector('.gjs-toolbar'))),
+    c.get('copyable') === false ? null : b('copy', 'Duplicate', () => duplicate(c)),
+    b('trash-2', 'Delete', () => removeSel()),
+  ].filter(Boolean);
+}
+
+// Pictures dropped from the desktop, or pasted, are uploaded and placed where they land.
+function dropFiles(editor, doc) {
+  const files = (dt) => [...(dt?.files || [])].filter((f) => f.type.startsWith('image/'));
+  const has = (e) => [...(e.dataTransfer?.types || [])].includes('Files');
+  const root = () => doc.querySelector('[data-gjs-type="wrapper"]');
+  const place = async (list) => {
+    const t = toast(`Adding ${list.length} picture${list.length > 1 ? 's' : ''}…`, 'info', 60000);
+    try {
+      const urls = [];
+      for (const f of list) urls.push((await uploadFile(f, { kind: 'image' })).url);
+      insertHtml(editor, urls.length > 1 ? media.gallery(urls) : media.figure(urls[0]));
+      setDirty(true);
+      refreshStatus();
+    } catch (e) { toast(e.message, 'error', 9000); } finally { t.remove(); }
+  };
+  doc.addEventListener('dragover', (e) => { if (!has(e)) return; e.preventDefault(); e.stopImmediatePropagation(); root()?.classList.add('studio-drop'); }, true);
+  doc.addEventListener('dragleave', (e) => { if (!e.relatedTarget) root()?.classList.remove('studio-drop'); }, true);
+  doc.addEventListener('drop', (e) => {
+    root()?.classList.remove('studio-drop');
+    if (!has(e)) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    const list = files(e.dataTransfer);
+    if (!list.length) return toast('Only pictures can be dropped here. For other files use Insert → Add files.', 'error');
+    let comp = null;
+    editor.getWrapper().onAll((c) => { if (c.get('selectable') && c.getEl()?.contains?.(e.target)) comp = c; });
+    editor.select(comp === editor.getWrapper() ? null : comp);
+    place(list);
+  }, true);
+  doc.addEventListener('paste', (e) => { const list = files(e.clipboardData); if (!list.length || e.clipboardData.types.includes('text/html')) return; e.preventDefault(); e.stopImmediatePropagation(); place(list); }, true);
 }
 
 function renderPageSettings() {
@@ -613,6 +783,7 @@ function renderSelection() {
       return h('button', { type: 'button', class: `crumb ${c === sel ? 'on' : ''}`, title: 'Select this block', onclick: () => ed.select(c) }, plain);
     }))];
   rows.push(h('div', { class: 'sel-name' }, icon(typeIcon(type, tag)), h('strong', {}, name), h('code', {}, `<${tag || 'div'}>`)));
+  if (langKids(sel).length) rows.push(languageFields(sel));
   if (type === 'image') {
     rows.push(h('img', { class: 'thumb', src: sel.get('src'), alt: '' }), btn('image', 'Replace image', replaceImage));
     const alt = h('input', { type: 'text', value: sel.getAttributes().alt || '', 'aria-label': 'Description for screen readers', oninput: () => sel.addAttributes({ alt: alt.value }) });
@@ -654,6 +825,27 @@ function renderSelection() {
 // innerText skips hidden text, so a bilingual heading is named in the language being shown.
 const textOf = (c) => { const el = c.getEl(); return (el?.innerText ?? el?.textContent ?? '').replace(/\s+/g, ' ').trim(); };
 
+// English and 中文 of the selected block next to each other, whichever one the page shows.
+function languageFields(host) {
+  const st = hostState(host);
+  const plain = (c) => !c || !/<(?!br)/i.test(c.getInnerHTML());
+  const textIn = (c) => { const t = document.createElement('template'); t.innerHTML = c ? c.getInnerHTML().replace(/<br\s*\/?>/gi, '\n') : ''; return t.content.textContent; };
+  const field = (lang, label, comp) => {
+    if (!plain(comp) || (!comp && !plain(enOf(host)))) return h('div', { class: 'field' }, h('label', {}, label), h('button', { type: 'button', class: 'btn small', onclick: () => { setLang(lang); editText(host); } }, icon('pencil'), comp ? ' Edit on the page' : ' Add 中文 on the page'));
+    const t = h('textarea', { rows: Math.min(8, 2 + Math.floor(textIn(comp).length / 45)), 'aria-label': `${label} text`, placeholder: lang === 'zh' ? 'The website shows the English until you add 中文' : '' }, textIn(comp));
+    t.addEventListener('change', () => {
+      const html = t.value.trim().replace(/[&<>]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[ch]).replace(/\n/g, '<br>');
+      if (!html && !comp) return;
+      const c = comp || addChinese(host);
+      c.unset('studioCopy');
+      c.components(html);
+      setDirty(true);
+    });
+    return h('div', { class: 'field' }, h('label', {}, label), t);
+  };
+  return h('div', { class: 'lang-fields' }, st ? h('span', { class: `tr ${st.kind}` }, st.label) : null, field('en', 'English', enOf(host)), field('zh', '中文', zhOf(host)));
+}
+
 // Text that lives in attributes: search-box hints and screen-reader labels, in English and Chinese
 // (the site swaps data-placeholder-zh / data-label-zh in when the visitor picks 中文).
 function attrFields(comp) {
@@ -682,8 +874,9 @@ function applyView(doc = app.ed?.editor?.Canvas.getDocument()) {
   $('#tg-dark').setAttribute('aria-pressed', String(VIEW.theme === 'dark'));
   document.body.dataset.viewLang = VIEW.lang;
 }
+function setLang(lang) { VIEW.lang = lang; localStorage.setItem('studio.viewLang', lang); applyView(); }
 function setupView() {
-  $('#tg-lang').onclick = () => { VIEW.lang = VIEW.lang === 'zh' ? 'en' : 'zh'; localStorage.setItem('studio.viewLang', VIEW.lang); applyView(); toast(VIEW.lang === 'zh' ? 'Showing 中文: your edits change the Chinese text.' : 'Showing English: your edits change the English text.'); };
+  $('#tg-lang').onclick = () => { setLang(VIEW.lang === 'zh' ? 'en' : 'zh'); toast(VIEW.lang === 'zh' ? 'Showing 中文: your edits change the Chinese text.' : 'Showing English: your edits change the English text.'); };
   $('#tg-dark').onclick = () => { VIEW.theme = VIEW.theme === 'dark' ? 'light' : 'dark'; localStorage.setItem('studio.viewTheme', VIEW.theme); applyView(); };
   applyView();
 }
@@ -707,7 +900,7 @@ function spacingFields(comp) {
 
 // A row of inline pieces (spans) inside a block: the KSL event "date • type • place" line.
 function detailRow(c) {
-  const isRow = (x) => x && x.components().length > 1 && x.components().filter((k) => !(k.get('type') === 'textnode' && !String(k.get('content')).trim())).every((k) => ['span', 'time', 'small', 'a'].includes(k.get('tagName')));
+  const isRow = (x) => x && x.components().length > 1 && !langKids(x).length && x.components().filter((k) => !(k.get('type') === 'textnode' && !String(k.get('content')).trim())).every((k) => ['span', 'time', 'small', 'a'].includes(k.get('tagName')));
   if (isRow(c)) return c;
   if (['span', 'time', 'small'].includes(c.get('tagName')) && isRow(c.parent())) return c.parent();
   return null;
@@ -723,7 +916,7 @@ function addDetail(row, after) {
   setDirty(true);
 }
 
-const typeIcon = (type, tag) => ({ image: 'image', 'studio-video': 'film', 'studio-embed': 'frame', link: 'link', 'studio-list': 'list', 'studio-locked': 'database', 'studio-liquid': 'code-xml', text: /^h\d/.test(tag) ? 'heading' : 'pilcrow' })[type] || 'square-dashed-bottom-code';
+const typeIcon = (type, tag) => ({ image: 'image', 'studio-video': 'film', 'studio-embed': 'frame', link: 'link', 'studio-list': 'list', 'studio-locked': 'database', 'studio-liquid': 'code-xml', text: /^h\d/.test(tag) ? 'heading' : 'pilcrow', 'studio-bi': /^h\d/.test(tag) ? 'heading' : tag === 'li' ? 'list' : 'pilcrow' })[type] || 'square-dashed-bottom-code';
 
 function lockedCollection(sel) {
   const el = sel.getEl?.();
@@ -751,6 +944,7 @@ async function removeSel() {
 }
 
 async function insertImage() {
+  if (ed().getEditing()) await ed().getEditing().getView().disableEditing();
   const r = await pickAsset({ kind: 'image' });
   if (r?.[0]) insertHtml(ed(), sel() && findCard(sel(), app.info.cards || []) ? media.image(r[0]) : media.figure(r[0]));
 }
@@ -942,7 +1136,7 @@ function state() {
   const tag = s?.get('tagName');
   return {
     ready: !!e && !app.loading, editing, selected: !!s, type, tag,
-    text: editing || (!!s && (TEXT_TAGS.has(tag) || ['text', 'studio-list', 'link'].includes(type))),
+    text: editing || (!!s && (TEXT_TAGS.has(tag) || ['text', 'studio-bi', 'studio-list', 'link'].includes(type))),
     list: type === 'studio-list' || tag === 'ul' || tag === 'ol',
     locked: ['studio-locked', 'studio-liquid', 'studio-raw'].includes(type),
     part: !!app.payload?.part, device: app.device, signedIn: !!app.auth?.signedIn,
@@ -990,7 +1184,7 @@ function ribbonTabs() {
     ] },
     { id: 'insert', label: 'Insert', groups: [
       { label: 'Blocks', items: [
-        { label: 'Section', icon: 'layout-template', size: 'lg', run: need(() => insertHtml(ed(), BLOCKS[0].html)), enabled: ready },
+        { label: 'Section', icon: 'layout-template', size: 'lg', run: need(() => insertBlock(BLOCKS[0].html)), enabled: ready },
         { kind: 'stack', items: ['heading', 'text', 'bullets'].map((id) => blockBtn(id)) },
         { kind: 'stack', items: ['columns', 'callout', 'button'].map((id) => blockBtn(id)) },
         { kind: 'stack', items: ['divider', 'table', 'quote'].map((id) => blockBtn(id)) },
@@ -1075,7 +1269,7 @@ function ribbonTabs() {
 
 function blockBtn(id) {
   const b = BLOCKS.find((x) => x.id === id);
-  return { label: b.label, icon: b.icon, run: need(() => insertHtml(ed(), b.html)), enabled: (s) => s.ready };
+  return { label: b.label, icon: b.icon, run: need(() => insertBlock(b.html)), enabled: (s) => s.ready };
 }
 
 function styleSel(style) {

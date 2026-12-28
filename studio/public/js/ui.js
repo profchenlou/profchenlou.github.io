@@ -102,9 +102,11 @@ export function formDialog(title, fields, { okLabel = 'Save', wide = false, intr
     if (f.type === 'textarea') input = h('textarea', { id, rows: f.rows || 4, placeholder: f.placeholder || '' }, f.value ?? '');
     else if (f.type === 'select') input = h('select', { id }, f.options.map((o) => h('option', { value: o.value ?? o, selected: (o.value ?? o) === f.value }, o.label ?? o)));
     else if (f.type === 'checkbox') input = h('input', { id, type: 'checkbox', checked: !!f.value });
-    else input = h('input', { id, type: f.type === 'url' ? 'url' : f.type === 'color' ? 'color' : f.type === 'number' ? 'number' : 'text', value: f.value ?? '', placeholder: f.placeholder || '', spellcheck: f.type === 'url' ? 'false' : 'true' });
+    else input = h('input', { id, type: f.type === 'image' || f.type === 'file' ? 'text' : f.type === 'url' ? 'url' : f.type === 'color' ? 'color' : f.type === 'number' ? 'number' : 'text', value: f.value ?? '', placeholder: f.placeholder || '', spellcheck: f.type === 'url' ? 'false' : 'true' });
     if (f.autofocus) input.setAttribute('autofocus', '');
     inputs[f.key] = input;
+    // f.pick(): opens a picker and resolves to the chosen address (photo, PDF).
+    if (f.pick) return h('div', { class: 'field' }, h('label', { for: id }, f.label), h('div', { class: 'url-field' }, input, h('button', { class: 'btn small', type: 'button', onclick: async () => { const v = await f.pick(); if (v) input.value = v; } }, icon(f.type === 'image' ? 'image' : 'file-up'), ' Choose')));
     return f.type === 'checkbox'
       ? h('label', { class: 'check' }, input, ' ', f.label)
       : h('div', { class: 'field' }, h('label', { for: id }, f.label), input, f.help ? h('small', {}, f.help) : null);
@@ -120,10 +122,11 @@ export function formDialog(title, fields, { okLabel = 'Save', wide = false, intr
 export function menu(anchor, items) {
   document.querySelectorAll('.menu').forEach((m) => m.remove());
   const r = anchor.getBoundingClientRect();
-  const m = h('div', { class: 'menu', role: 'menu', onmousedown: (e) => e.stopPropagation(), style: { left: `${Math.min(r.left, innerWidth - 260)}px`, top: `${r.bottom + 2}px` } },
+  const m = h('div', { class: 'menu', role: 'menu', onmousedown: (e) => e.stopPropagation(), style: { left: `${Math.max(8, Math.min(r.left, innerWidth - 260))}px`, top: `${r.bottom + 2}px` } },
     items.map((it) => it === '-' ? h('hr') : h('button', { role: 'menuitem', class: it.active ? 'active' : '', disabled: it.disabled, onclick: () => { m.remove(); it.run(); } },
       it.icon ? icon(it.icon) : it.swatch ? h('span', { class: 'swatch', style: { background: it.swatch } }) : h('span', { class: 'ico' }), h('span', {}, it.label), it.hint ? h('kbd', {}, it.hint) : null)));
   document.body.append(m);
+  m.style.top = `${Math.max(8, Math.min(r.bottom + 2, innerHeight - m.offsetHeight - 8))}px`;
   const off = (e) => { if (!m.contains(e.target) && e.target !== anchor) { m.remove(); document.removeEventListener('mousedown', off, true); } };
   setTimeout(() => document.addEventListener('mousedown', off, true));
   m.querySelector('button:not([disabled])')?.focus();

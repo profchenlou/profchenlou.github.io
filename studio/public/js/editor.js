@@ -2,7 +2,8 @@
 import grapesjs from '/__studio/vendor/grapesjs/grapes.mjs';
 import studioTypes from './types/index.js';
 import { snapshot, exportTree } from './serialize.js';
-import { onKeydown, onPaste, trackSelection } from './rte.js';
+import { onKeydown, onPaste, trackSelection, editingCtx } from './rte.js';
+import { isLang, hostOf, dropUntouchedCopy, dropEmptyNew } from './bilingual.js';
 
 export const DEVICES = [
   { id: 'desktop', name: 'Desktop', width: '1440px' },
@@ -13,7 +14,7 @@ export const DEVICES = [
 
 const NAMES = { h1: 'Heading', h2: 'Heading', h3: 'Heading', h4: 'Heading', h5: 'Heading', h6: 'Heading', p: 'Paragraph', li: 'List item', ul: 'Bulleted list', ol: 'Numbered list', a: 'Link', img: 'Image', figure: 'Figure', figcaption: 'Caption', section: 'Section', article: 'Card', blockquote: 'Quote', table: 'Table', span: 'Text', strong: 'Bold text', em: 'Italic text', button: 'Button', hr: 'Divider', video: 'Video', iframe: 'Embed' };
 const pieces = (c) => c?.components().filter((k) => !(k.get('type') === 'textnode' && !String(k.get('content')).trim()));
-const isDetailRow = (c) => { const k = pieces(c); return !!k && k.length > 1 && k.every((x) => ['span', 'time', 'small', 'a'].includes(x.get('tagName'))); };
+const isDetailRow = (c) => { const k = pieces(c); return !!k && k.length > 1 && !k.some(isLang) && k.every((x) => ['span', 'time', 'small', 'a'].includes(x.get('tagName'))); };
 export const isDetailLine = isDetailRow;
 const autoName = (c) => (['span', 'time', 'small'].includes(c.get('tagName')) && isDetailRow(c.parent()) ? 'Detail' : null)
   || (['div', 'p'].includes(c.get('tagName')) && isDetailRow(c) ? 'Detail line' : null)
@@ -25,7 +26,15 @@ const CANVAS_CSS = `
   iframe { pointer-events: none; }
   studio-liquid { display: inline; border-radius: 3px; box-shadow: 0 0 0 1px rgba(52,70,109,.35); }
   studio-liquid[data-block] { display: block; }
-  studio-liquid:empty::before { content: "{% code %}"; font: 11px ui-monospace, monospace; color: #34466d; padding: 0 4px; }
+  studio-liquid:empty { display: none; } /* code that prints nothing right now, e.g. a CV link without a CV file */
+  .t-en:empty, .t-zh:empty, .t-fallback:empty { display: inline-block; min-width: 8em; min-height: 1em; }
+  .t-en:empty::before, .t-zh:empty::before, .t-fallback:empty::before { content: "Type here…"; opacity: .45; }
+  html[data-lang="zh"] .t-en:empty { display: none; }
+  .studio-typing { outline: 2px solid #34466d !important; outline-offset: 3px; border-radius: 2px; cursor: text; }
+  .studio-drop { outline: 3px dashed #34466d !important; outline-offset: -8px; }
+  .studio-add-end { margin: 28px 0 0; }
+  /* The header part holds two menus; say which one is the phone's. */
+  [data-gjs-type="wrapper"] .mobile-nav::before { content: "Menu on phones"; font: 600 11px/1 Roboto, system-ui, sans-serif; color: #34466d; }
   studio-raw { display: block; font: 12px system-ui, sans-serif; color: #475569; background: #f1f5f9; border: 1px dashed #94a3b8; padding: 6px 10px; border-radius: 6px; margin: 6px 0; }
   [data-studio-locked]:hover { outline: 2px dashed rgba(52,70,109,.6) !important; outline-offset: 3px; }
   studio-md { display: contents; }
@@ -52,7 +61,7 @@ const CANVAS_CSS = `
   .studio-add:focus-visible, .studio-item-btn:focus-visible { outline: 2px solid #b4c3e7; outline-offset: 2px; }
 `;
 
-export function createEditor({ container, payload, hosts = {}, onChromeClick, onAssets, onReady }) {
+export function createEditor({ container, payload, hosts = {}, onChromeClick, onChromeDblclick, onAssets, onReady, toolbar }) {
   const chromeDoc = new DOMParser().parseFromString(`<!doctype html><body>${payload.chrome.body}</body>`, 'text/html');
   const marker = chromeDoc.querySelector('studio-content');
   // The editable root takes the place (and tag/attributes) of the element that held {{ content }},
@@ -82,6 +91,7 @@ export function createEditor({ container, payload, hosts = {}, onChromeClick, on
     showOffsets: true,
     panels: { defaults: [] },
     undoManager: { trackSelection: false, maximumStackLength: 300 },
+    cssIcons: '', // GrapesJS would load an icon font from a CDN; Studio has its own icons
     selectorManager: { componentFirst: true, appendTo: hosts.selectors },
     styleManager: { appendTo: hosts.styles, sectors: STYLE_SECTORS },
     layerManager: { appendTo: hosts.layers },
@@ -91,11 +101,17 @@ export function createEditor({ container, payload, hosts = {}, onChromeClick, on
     deviceManager: { devices: DEVICES },
     parser: { optionsHtml: { allowScripts: false, allowUnsafeAttr: false } },
     canvas: { styles: payload.chrome.styles.map(abs), scripts: [], frameStyle: ' ', customBadgeLabel: friendlyName, notTextable: ['button', 'input[type=checkbox]', 'input[type=radio]'] },
-    richTextEditor: { onKeydown, onPaste },
+    richTextEditor: { onKeydown: (o) => onKeydown(o, editor), onPaste: (o) => onPaste(o, editor) },
     pageManager: { pages: [{ id: 'page', component: { type: 'wrapper', tagName: wrapper.tagName, attributes: wrapper.attributes, components: '<body>' + payload.canvas, stylable: false } }] },
     plugins: [studioTypes],
   });
   trackSelection(editor);
+  if (toolbar) editor.on('component:select:before', (c) => {
+    while (c && !c.get('selectable')) c = c.parent(); // a click lands on the text inside; its block gets selected
+    if (c && c !== editor.getWrapper()) c.set('toolbar', toolbar(c));
+  });
+  // After typing: forget a 中文 copy nobody translated and a new block left empty.
+  editor.on('rte:disable', (view) => { const c = view?.model; if (c) setTimeout(() => { if (editor.getEditing() === c) return; const host = hostOf(c); dropUntouchedCopy(c); dropEmptyNew(host); }, 0); });
 
   // Resizing. Media keep their proportions (height follows width) unless they have none of their own;
   // a figure/box holding just the media (and its caption) is resized with it, so no empty space or
@@ -146,6 +162,11 @@ export function createEditor({ container, payload, hosts = {}, onChromeClick, on
     doc.body.spellcheck = true;
     for (const css of payload.chrome.css) { const s = doc.createElement('style'); s.textContent = css; doc.head.append(s); }
     mountChrome(doc, editor.getWrapper().getEl());
+    // The site's main area and links take focus on a click; GrapesJS would then treat it as typing in a
+    // field and ignore Delete, undo, copy and paste.
+    doc.addEventListener('focusin', (e) => { if (e.target.matches?.('a, [tabindex]') && !e.target.isContentEditable && !e.target.closest('.studio-add, .studio-item-bar')) e.target.blur(); });
+    // Menus live in the outer window, which does not see clicks in here.
+    doc.addEventListener('mousedown', () => document.querySelectorAll('.menu').forEach((m) => m.remove()), true);
     // Embedded pages ignore the mouse inside the editor (so they can't steal clicks); a click on one
     // selects it instead of the box behind it.
     doc.addEventListener('click', (e) => {
@@ -160,7 +181,10 @@ export function createEditor({ container, payload, hosts = {}, onChromeClick, on
     snap = snapshot(editor.getWrapper());
     // Readable names in Layers (names are model-only, never written to the page).
     editor.getWrapper().forEachChild((c) => { const n = !c.get('name') && autoName(c); if (n) c.set('name', n, { silent: true }); });
-    onReady?.(editor, doc);
+    // Show the page once its styles are in, not a flash of unstyled text.
+    const links = [...doc.querySelectorAll('link[rel="stylesheet"]')].filter((l) => !l.sheet);
+    const styled = Promise.all(links.map((l) => new Promise((r) => { l.addEventListener('load', r); l.addEventListener('error', r); })));
+    Promise.race([styled, new Promise((r) => { setTimeout(r, 4000); })]).then(() => { if (frameDoc === doc && doc.defaultView) onReady?.(editor, doc); });
   });
 
   function mountChrome(doc, wrapperEl, listen = true) {
@@ -173,13 +197,14 @@ export function createEditor({ container, payload, hosts = {}, onChromeClick, on
     if (m) (replaceParent ? m.parentElement : m).replaceWith(wrapperEl);
     if (!listen) return;
     // Chrome is the site's own header/footer: not editable here, but clicking it opens its editor.
-    const outside = (e) => e.target.closest?.('[data-studio-chrome]') && !e.target.closest('[data-gjs-type="wrapper"]');
+    const outside = (e) => e.target.closest?.('[data-studio-chrome]') && !e.target.closest('[data-gjs-type="wrapper"], .studio-add, .studio-typing');
     doc.addEventListener('click', (e) => {
       if (!outside(e)) return;
       e.preventDefault();
       e.stopPropagation();
       onChromeClick?.(e.target, editor);
     }, true);
+    doc.addEventListener('dblclick', (e) => { if (outside(e)) onChromeDblclick?.(e.target, editor); }, true);
     let hovered = null;
     doc.addEventListener('mouseover', (e) => {
       const region = outside(e) ? e.target.closest('header, nav, footer, aside, .masthead, .sidebar, [class*="hero"], .site-footer') : null;

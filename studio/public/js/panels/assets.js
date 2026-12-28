@@ -36,7 +36,7 @@ export function pickAsset({ kind = 'image', title, dir = '', multiple = false } 
 
   const renderGrid = () => {
     const q = search.value.toLowerCase();
-    const list = all.filter((a) => a.url.toLowerCase().includes(q)).slice(0, 300);
+    const list = all.filter((a) => a.url !== '/images/placeholder.svg' && a.url.toLowerCase().includes(q)).slice(0, 300);
     grid.replaceChildren(...(list.length ? list.map((a) => h('button', { class: 'asset', type: 'button', title: a.url, onclick: () => { chosen = [a.url]; resolveDialog([a.url]); } },
       kind === 'image' ? h('img', { src: a.url, alt: '', loading: 'lazy', onload: (e) => { const d = e.target.parentElement.querySelector('.dim'); if (d) d.textContent = `${e.target.naturalWidth} × ${e.target.naturalHeight}${a.size ? ` · ${Math.round(a.size / 1024)} KB` : ''}`; } }) : h('div', { class: 'asset-file' }, icon(kind === 'video' ? 'film' : 'file-text')),
       h('span', {}, a.name), h('span', { class: 'dim' }, a.size ? `${Math.round(a.size / 1024)} KB` : ''))) : [h('p', { class: 'muted' }, 'No files found.')]));

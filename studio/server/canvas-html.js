@@ -34,7 +34,11 @@ export function buildCanvas(body, ctx) {
   const resolveUrl = (m) => (m[3] === 'absolute_url' ? (ctx.site?.url || '') : '') + baseurl + m[2];
 
   // Assigns/captures earlier in the page, replayed before rendering a locked preview so it sees them.
-  const assignsBefore = (pos) => toks.filter((t) => t.end <= pos && t.kind === 'tag' && (t.name === 'assign' || t.name === 'capture')).map((t) => t.text).join('');
+  // Only page-level ones: those inside a loop or condition belong to it, and a capture needs its end tag.
+  const nested = (x) => seg.blocks.some((b) => b.start < x.start && b.end > x.end);
+  const assigns = [...toks.filter((t) => t.kind === 'tag' && t.name === 'assign'), ...seg.blocks.filter((b) => b.open.name === 'capture')]
+    .filter((x) => !nested(x)).sort((a, b) => a.start - b.start);
+  const assignsBefore = (pos) => assigns.filter((x) => x.end <= pos).map((x) => body.slice(x.start, x.end)).join('');
   const render = (pos, tpl) => {
     try { return ctx.renderLiquid(assignsBefore(pos) + tpl); } catch (e) { return `<span class="studio-liquid-error">${escapeAttr(e.message)}</span>`; }
   };

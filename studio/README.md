@@ -20,16 +20,17 @@ The first start (and the first start after an update) installs a few parts, whic
 
 ### Edit
 
-- **Text:** double-click any heading or paragraph and type.
-- **English and 中文:** the **EN / 中文** button at the top switches the language the page shows. Typing changes the language that is shown, and the other language is never touched. The moon button previews dark mode. It does not change the website's colours.
-- **Lists from the site data** (news, publications, talks, media, grants, awards, courses, students, CV rows, service entries, profile links): point at an item to get **↑ ↓**, **Duplicate**, **Edit** and **Delete**. **+ Add** sits above each list. Every list is also under **Site → Site data**.
+- **Text:** double-click any heading or paragraph and type. **Enter** starts a new paragraph or bullet, **Shift+Enter** a new line, and **Backspace** at the start joins the text to the one above.
+- **Blocks:** click a block to select it. The small bar above it moves it up or down, drags it, adds something below it, duplicates it or deletes it. **+ Add to this page** is at the end of every page, and the **Insert** tab lists everything you can add. New blocks use the website's own colours and come with English and 中文.
+- **English and 中文:** the **EN / 中文** button at the top switches the language the page shows. Typing changes the language that is shown, and the other language is never touched. The **Selected** panel on the right shows the English and the 中文 of the selected block together. The moon button previews dark mode. It does not change the website's colours.
+- **Lists from the site data** (news, publications, talks, media, grants, awards, courses, students, CV rows, service entries, profile links): double-click a text to change it on the page. It is saved as soon as you press Enter or click elsewhere; Escape cancels. Text that the website puts together itself, such as a date, opens its form. Point at an item to get **↑ ↓**, **Duplicate**, **Edit** and **Delete**. **+ Add** sits above each list. Every list is also under **Site → Site data**.
 - **English / 中文 fields:** each pair is shown side by side with a label: *Translated*, *中文 missing*, *English kept* or *Needs review*. Where 中文 is missing, the website shows the English text, with no marker. Use **Keep in English** for names and official titles that stay in English.
 - **Finding missing translations:** **Site → Translations** lists every list with how much has 中文, and opens the items that are missing it.
 - **Research record** (the figures on the Research page: citations, h-index, Top 2%, ScholarGPS): **Site → Research record**. Each figure has its English and 中文 label and, for your own records, where and when it was checked. Those notes are not shown on the website.
 - **Publications:** summary (English and 中文), DOI, SSRN, PDF (upload to `assets/papers`; it opens in the browser's PDF viewer), research topics, and figures for the carousel (image, caption, 中文 caption, in display order).
 - **Dates:** type full years, e.g. `2024 - 2026`, `2025 - present`, `2023 - 2025 (IGP)`, `1 March 2026 - 29 February 2028`. The English website shows them compactly (2024–26, 2025–present). Chinese keeps the full years. Use British dates in text: `12 November 2026`.
-- **Images:** select an image to replace it or change its description. Photos are resized and their location data is removed.
-- **Name, roles, photo, office:** click the sidebar and choose **Edit profile details**. The roles under the name are in **Site data → Profile: roles under the name**.
+- **Images:** drop a photo from your computer onto the page, or use **Insert → Image**. Select an image to replace it or change its description. Photos are resized and their location data is removed.
+- **Name, roles, photo, office, menu, page title:** double-click the text to change it. Click the photo to change it, or click the sidebar and choose **Edit profile details** for everything together. The roles under the name are in **Site data → Profile: roles under the name**.
 - **Colours and sizes:** **Design → Colours & fonts** and **Design → Page layout** preview on the page first and are saved only when you press **Apply**. Choose **Approved design (default)** and press **Apply** to undo all changes.
 
 ### Save, preview and publish
@@ -81,12 +82,11 @@ profchenlou.github.io/        ← the website, a clone of profchenlou/profchenlo
   studio/                     ← Chen Lou Studio
 ```
 
-`studio/` is listed in the website's `.gitignore` and in `_config.yml` → `exclude`. It is not published by GitHub Pages and **it is not in the GitHub repository**. On a new computer:
+`studio/` is part of the website's GitHub repository, but it is listed in `_config.yml` → `exclude`, so GitHub Pages does not publish it. Personal files (`studio/config.json`, `studio/node_modules`) are ignored by Git and never leave your computer. On a new computer:
 
 1. Clone the website: `git clone https://github.com/profchenlou/profchenlou.github.io.git`. You can also use GitHub Desktop, choosing any folder you like.
-2. Copy the `studio` folder into it, without `node_modules` (the launcher installs the right parts for that computer).
-3. Copy `studio/config.example.json` to `studio/config.json` and set `"allowPublish": true` if this computer should publish (see below).
-4. Start Studio with the launcher.
+2. Start Studio with the launcher in the `studio` folder. It installs the right parts for that computer.
+3. Connect GitHub (see below), so that you can publish.
 
 No path is fixed: Studio works wherever the website folder is.
 
@@ -120,7 +120,7 @@ Browser sign-in instead of a token is possible if you register a GitHub OAuth Ap
 
 ### Publishing switch
 
-Publishing is **off** until `studio/config.json` contains `"allowPublish": true`. Studio then needs a restart. While it is off, Studio saves on that computer only, and **Publish** explains how to turn it on. Studio never switches it on by itself. `config.json` is personal and is not shared.
+Publishing is **on**. Nothing is sent by itself: **Publish** always shows a review first. For a practice copy that must never publish, copy `studio/config.example.json` to `studio/config.json`, set `"allowPublish": false` and restart Studio. It then saves on that computer only. `config.json` is personal and is not shared.
 
 ### Checking for the other person's changes
 
@@ -128,7 +128,7 @@ Studio asks GitHub for news at start, when you choose **Check for updates** (sta
 
 ### Updating Studio itself
 
-Studio is not in the repository, so it is updated by replacing the `studio/` folder. Keep your `studio/config.json` when you do. Your academic edits live in the website folder, not in `studio/`, so replacing Studio does not touch them, published or not. The launchers reinstall parts automatically when `package-lock.json` changes, or when `node_modules` came from another type of computer.
+Studio is in the repository, so **Check for updates** brings new versions of it together with the website. Restart Studio afterwards. The launchers reinstall parts automatically when `package-lock.json` changes, or when `node_modules` came from another type of computer.
 
 ---
 

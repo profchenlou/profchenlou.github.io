@@ -28,8 +28,8 @@ export function loadConfig() {
   });
   return {
     hubPort: cfg.hubPort || 4610,
-    // Publish is off until config.json says "allowPublish": true (then sign in with GitHub in the editor).
-    allowPublish: cfg.allowPublish === true,
+    // Publishing is on (after connecting GitHub in the editor) unless config.json says "allowPublish": false.
+    allowPublish: cfg.allowPublish !== false,
     githubClientId: cfg.githubClientId || process.env.CHENLOU_STUDIO_GITHUB_CLIENT_ID || '',
     openBrowser: cfg.openBrowser !== false && !process.env.SITE_STUDIO_NO_OPEN,
     sitesDir,

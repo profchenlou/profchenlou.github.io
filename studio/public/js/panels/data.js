@@ -285,7 +285,7 @@ async function editMap(col) {
 
 // Find the n-th item whose title (or altTitle) is `title`, as the page shows it.
 const colKey = (c, v) => String(v?.[c.title] ?? (c.altTitle ? v?.[c.altTitle] : '') ?? '').trim();
-async function locate(id, title, nth) {
+export async function locate(id, title, nth) {
   const col = (await get('collections')).find((c) => c.id === id);
   const items = col?.value || [];
   const hits = items.map((v, i) => [v, i]).filter(([v]) => colKey(col, v) === String(title).trim());

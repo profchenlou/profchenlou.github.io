@@ -307,6 +307,8 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); width
 /* Toasts */
 #toasts { position: fixed; right: 16px; bottom: 40px; display: flex; flex-direction: column; gap: 8px; z-index: 300; max-width: min(440px, calc(100vw - 32px)); }
 .toast { display: flex; align-items: flex-start; gap: 9px; background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent-2); border-radius: 8px; box-shadow: var(--shadow-2); padding: 10px 12px; animation: pop 0.15s ease-out; white-space: pre-line; }
+/* Never on top of a dialog's own buttons. */
+body:has(dialog[open], .dialog) #toasts { right: auto; left: 16px; }
 .toast.ok { border-left-color: var(--ok); }
 .toast.error { border-left-color: var(--danger); }
 .toast .ico { margin-top: 1px; color: var(--accent-2); }
@@ -559,3 +561,9 @@ body.local-only #btn-publish { opacity: 0.6; }
   .rbody { min-height: 78px; }
   .rlabel { padding-bottom: 2px; }
 }
+
+/* ---------- English and 中文 of the selected block ---------- */
+.lang-fields { display: grid; gap: 10px; margin: 10px 0; justify-items: start; }
+.lang-fields .field { width: 100%; margin: 0; }
+.lang-fields textarea { width: 100%; resize: vertical; }
+.gjs-toolbar-item .ico { width: 16px; height: 16px; display: block; }

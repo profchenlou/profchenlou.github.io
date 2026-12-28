@@ -1,6 +1,8 @@
 // Page structure helpers: where the selection sits (breadcrumbs), heading-led sub-sections that have
 // no wrapper element of their own, the text styles this page already uses, and section templates.
 import { parseInlineStyle } from './types/index.js';
+import { pairHtml as bi, isLang } from './bilingual.js';
+import { PLACEHOLDER_IMG } from './blocks.js';
 
 const HEADING = /^h[1-6]$/;
 const level = (c) => (HEADING.test(c?.get('tagName') || '') ? +c.get('tagName')[1] : 0);
@@ -91,7 +93,7 @@ export function pageStyles(editor, max = 14) {
     const type = c.get('type');
     if (['studio-locked', 'studio-liquid', 'studio-raw'].includes(type)) return;
     const tag = c.get('tagName');
-    if (STYLE_TAGS.has(tag) && ['text', 'default', ''].includes(type || '') && textOf(c)) {
+    if (STYLE_TAGS.has(tag) && !isLang(c) && ['text', 'studio-bi', 'default', ''].includes(type || '') && textOf(c)) {
       const cls = c.getClasses().filter((x) => !x.startsWith('gjs-')).join(' ');
       const style = c.getStyle();
       const styleText = Object.entries(style).map(([k, v]) => `${k}: ${v}`).join('; ');
@@ -99,7 +101,7 @@ export function pageStyles(editor, max = 14) {
       if (!(plain && ['p', 'span', 'div', 'strong', 'em'].includes(tag))) {
         const key = `${tag}|${cls}|${styleText}`;
         const kids = c.components().filter((k) => !(k.get('type') === 'textnode' && !String(k.get('content')).trim()));
-        const row = kids.length > 1 && kids.every((k) => ['span', 'time', 'small', 'a'].includes(k.get('tagName')));
+        const row = kids.length > 1 && !kids.some(isLang) && kids.every((k) => ['span', 'time', 'small', 'a'].includes(k.get('tagName')));
         const hit = seen.get(key) || { tag, cls, style, count: 0, sample: textOf(c), kind: row ? 'Detail line' : null };
         hit.count++;
         seen.set(key, hit);
@@ -138,13 +140,13 @@ export function sectionTemplates(editor) {
   const h2 = (t) => (pick('h2') ? styledHtml(pick('h2'), t) : `<h2>${t}</h2>`);
   const h3 = (t) => (pick('h3') ? styledHtml(pick('h3'), t) : `<h3>${t}</h3>`);
   const p = (t) => `<p>${t}</p>`;
-  const sec = (inner) => `<section style="margin: 2.25rem 0;">${inner}</section>`;
+  const sec = (inner) => `<section class="page-section">${inner}</section>`;
   return [
-    { id: 'sec-text', label: 'Heading + text', icon: 'text', html: sec(h2('Section title') + p('Write something here.')) },
-    { id: 'sec-sub', label: 'Sub-heading + text', icon: 'heading-2', html: h3('Sub-heading') + p('Write something here.') },
-    { id: 'sec-video', label: 'Video section', icon: 'youtube', html: sec(h2('Videos') + '<iframe src="https://www.youtube.com/embed/" title="Video" style="width: 100%; max-width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px;" allowfullscreen></iframe>') },
-    { id: 'sec-media', label: 'Text beside image', icon: 'columns-2', html: sec(`<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; align-items: center;"><div>${h3('Title')}${p('Describe the picture or event here.')}</div><img src="/images/placeholder.jpg" alt="" style="width: 100%; height: auto; border-radius: 12px;"></div>`) },
-    { id: 'sec-cards', label: 'Three cards', icon: 'layout-grid', html: sec(h2('Highlights') + `<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem;">${[1, 2, 3].map((n) => `<div style="border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 12px; padding: 1.25rem;">${h3(`Card ${n}`)}${p('Short text.')}</div>`).join('')}</div>`) },
+    { id: 'sec-text', label: 'Heading + text', icon: 'text', html: sec(h2(bi('Section title', '章节标题')) + p(bi('Write something here.', '在此填写内容。'))) },
+    { id: 'sec-sub', label: 'Sub-heading + text', icon: 'heading-2', html: h3(bi('Sub-heading', '小标题')) + p(bi('Write something here.', '在此填写内容。')) },
+    { id: 'sec-video', label: 'Video section', icon: 'youtube', html: sec(h2(bi('Videos', '视频')) + '<iframe src="https://www.youtube.com/embed/" title="Video" style="width: 100%; max-width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px;" allowfullscreen></iframe>') },
+    { id: 'sec-media', label: 'Text beside image', icon: 'columns-2', html: sec(`<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; align-items: center;"><div>${h3(bi('Title', '标题'))}${p(bi('Describe the picture or event here.', '在此介绍图片或活动。'))}</div><img src="${PLACEHOLDER_IMG}" alt="" style="width: 100%;"></div>`) },
+    { id: 'sec-cards', label: 'Three cards', icon: 'layout-grid', html: sec(h2(bi('Highlights', '亮点')) + `<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem;">${[1, 2, 3].map((n) => `<div style="border: 1px solid var(--color-rule, #dfe1ea); border-radius: var(--image-radius, 10px); padding: 1.25rem;"><h3 style="margin-top: 0;">${bi(`Card ${n}`, `卡片 ${n}`)}</h3>${p(bi('Short text.', '简短文字。'))}</div>`).join('')}</div>`) },
   ];
 }
 
@@ -152,7 +154,7 @@ export function sectionTemplates(editor) {
 export function pageSectionBlocks(editor) {
   return editor.getWrapper().find('section').filter((c) => !c.find('[data-studio-locked], studio-liquid').length).slice(0, 12).map((c, i) => ({
     id: `copy-${i}`, label: `Copy of “${clip(textOf(c.find('h1, h2, h3')[0] || c) || 'section', 24)}”`, icon: 'copy',
-    html: c.toHTML().replace(/\sdata-sid="\d+"/g, '').replace(/\sid="[^"]*"/, ''),
+    html: c.toHTML().replace(/\sdata-sid="\d+"/g, '').replace(/\sid="[^"]*"/g, ''),
   }));
 }
 

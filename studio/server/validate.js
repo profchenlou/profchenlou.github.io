@@ -83,6 +83,7 @@ export function checkFiles(site, files) {
         try { parseYaml(splitFrontMatter(text).fm || ''); } catch (e) { out.push({ level: 'error', file: rel, message: `The page settings at the top cannot be read: ${e.message.split('\n')[0]}` }); }
       }
       for (const m of gateErrors(text)) out.push({ level: 'error', file: rel, message: m });
+      if (text.includes('/images/placeholder.svg')) out.push({ level: 'warning', file: rel, message: 'A picture has not been chosen yet: the grey placeholder is still on this page' });
     }
   }
   return out;

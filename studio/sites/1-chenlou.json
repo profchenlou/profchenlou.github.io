@@ -71,6 +71,13 @@
         "max": 72
       },
       {
+        "var": "--measure",
+        "label": "Text width (paragraphs)",
+        "min": 30,
+        "max": 90,
+        "unit": "em"
+      },
+      {
         "var": "--header-height",
         "label": "Header height",
         "min": 52,
@@ -343,7 +350,12 @@
           "key": "title_zh",
           "label": "Topic (中文)"
         }
-      ]
+      ],
+      "block": ".pub-topic-filter",
+      "item": {
+        "selector": ".pub-topic-filter button[data-topic]:not([data-topic=\"all\"])",
+        "title": ".t-en, .t-fallback"
+      }
     },
     {
       "id": "talks",
@@ -882,7 +894,11 @@
           ]
         }
       ],
-      "noun": "profile link"
+      "noun": "profile link",
+      "item": {
+        "selector": ".author__urls li:not(:first-child):not(.author__office):has(a[target])",
+        "title": ".t-en, .t-fallback"
+      }
     },
     {
       "id": "author_roles",
@@ -903,7 +919,12 @@
           "label": "Role (中文)"
         }
       ],
-      "noun": "role"
+      "noun": "role",
+      "block": ".author__titles",
+      "item": {
+        "selector": ".author__titles li:not(:first-child)",
+        "title": ".t-en, .t-fallback"
+      }
     },
     {
       "id": "service_groups",
@@ -1046,7 +1067,8 @@
       "path": [
         "cv_pdf"
       ],
-      "label": "CV file (PDF, leave empty to hide the link)"
+      "label": "CV file (PDF; empty hides the download link)",
+      "type": "file"
     },
     {
       "path": [
@@ -1106,5 +1128,8 @@
       "icon": "info",
       "html": "<p class=\"research-source\"><span class=\"t-en\" lang=\"en\">A short note or source line.</span><span class=\"t-zh\" lang=\"zh-Hans\" hidden>简短说明或来源。</span></p>"
     }
-  ]
+  ],
+  "bullets": {
+    "class": "dot-list"
+  }
 }

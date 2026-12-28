@@ -1,6 +1,7 @@
 // Component types that let GrapesJS recognise what is already on the pages: Liquid-driven blocks,
 // inline Liquid, scripts, embeds (YouTube, LinkedIn, any iframe), local videos and editable lists.
 import { embedKind } from '../embeds.js';
+import { isHostEl, isLangEl, hostOf, enOf, zhOf, addChinese, editText, langKids } from '../bilingual.js';
 
 const inert = { droppable: false, editable: false, stylable: false, copyable: false, traits: [] };
 // Drag any edge or corner to resize (sizes are kept responsive in editor.js).
@@ -92,6 +93,35 @@ export default function studioTypes(editor) {
     },
   });
 
+  // A block with its English and 中文 text inside: selected, moved and styled as one block; a
+  // double-click anywhere on it types in the language being shown (see bilingual.js).
+  dc.addType('studio-bi', {
+    isComponent: (el) => isHostEl(el) && !el.hasAttribute('data-studio-locked') && { type: 'studio-bi' },
+    model: { defaults: { droppable: false } },
+    view: {
+      events: { dblclick: 'startTyping' },
+      onActive() { if (langKids(this.model).length) editText(this.model); }, // a block just dropped on the page
+      startTyping(ev) { if (editor.getEditing() || !langKids(this.model).length) return; ev.stopPropagation(); editText(this.model); },
+    },
+  });
+  const textView = dc.getType('text').view.prototype;
+  dc.addType('studio-lang', {
+    extend: 'text',
+    isComponent: (el) => isLangEl(el) && !el.hasAttribute('data-studio-locked') && { type: 'studio-lang' },
+    model: { defaults: { selectable: false, hoverable: false, highlightable: false, draggable: false, copyable: false, layerable: false } },
+    view: {
+      onActive(ev) {
+        const host = hostOf(this.model);
+        // Typing in 中文 view where there is only English: that starts the translation.
+        if (this.el.ownerDocument.documentElement.dataset.lang === 'zh' && !zhOf(host) && enOf(host) === this.model && this.model.getAttributes().lang !== 'zh-Hans') {
+          ev?.stopPropagation?.();
+          return addChinese(host).getView().onActive();
+        }
+        return textView.onActive.call(this, ev);
+      },
+    },
+  });
+
   // A list whose items hold only inline text (and nested lists) is edited as one rich-text region:
   // Enter makes a bullet, Tab/Shift+Tab nest. Fake-bullet lists stay containers (Add item clones one).
   dc.addType('studio-list', {
@@ -107,6 +137,8 @@ export function isRichList(el) {
   if (el.nodeType !== 1 || (el.tagName !== 'UL' && el.tagName !== 'OL')) return false;
   if (/list-style\s*:\s*none/i.test(el.getAttribute('style') || '')) return false;
   if (el.hasAttribute('data-studio-locked')) return false;
+  // Bilingual items are blocks of their own (Enter makes the next one).
+  if (el.querySelector('.t-en, .t-zh, .t-fallback')) return false;
   const okItem = (li) => {
     if (li.tagName !== 'LI') return false;
     const first = li.firstElementChild;

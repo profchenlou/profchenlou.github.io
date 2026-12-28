@@ -10,7 +10,8 @@ import { SITE_ROOTS, sitePages, siteIncludes } from '../helpers/sites.js';
 import { canvasTree } from '../helpers/fake-editor.js';
 
 const md = createMarkdown();
-const ctx = { md, renderLiquid: (t) => t.replace(/\{%[\s\S]*?%\}|\{\{[\s\S]*?\}\}/g, ''), site: { baseurl: '' } };
+// Like real Liquid, captured text prints nothing where it is captured.
+const ctx = { md, renderLiquid: (t) => t.replace(/\{%-?\s*capture\b[\s\S]*?\bendcapture\s*-?%\}/g, '').replace(/\{%[\s\S]*?%\}|\{\{[\s\S]*?\}\}/g, ''), site: { baseurl: '' } };
 
 for (const root of SITE_ROOTS) {
   // head.html is a <head> fragment (Liquid inside <title>); it is not offered for editing, so it is not round-tripped.

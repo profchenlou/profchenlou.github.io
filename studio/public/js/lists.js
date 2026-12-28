@@ -3,6 +3,8 @@
 //  - glyph bullets:  <li><span>&bull;</span><span>text</span></li> (KSL About / Research)
 //  - native markers: plain Markdown/HTML lists (Kwan Min Lee)
 // Every change is made on the component's HTML and swapped in, so undo and saving work as usual.
+import { hostOf, langKids } from './bilingual.js';
+
 let cfg = { class: null, classes: [] };
 export function setBulletConfig(b) { cfg = { class: b?.class || null, classes: b?.classes || (b?.class ? [b.class] : []) }; }
 export const siteBulletClass = () => cfg.class;
@@ -269,9 +271,9 @@ async function resolve(ed, editingCtx) {
     const hit = lis.map((li, i) => (r && r.intersectsNode(li) ? i : -1)).filter((i) => i >= 0);
     const info = list ? { kind: listKind(list), tag: list.tagName.toLowerCase(), range: hit.length && hit.length < lis.length ? [hit[0], hit.at(-1)] : null } : null;
     const path = list && (list === c.el || c.el.contains(list)) ? pathTo(c.el, list) : null;
-    const comp = c.comp;
+    const comp = hostOf(c.comp); // both languages of the text become one item
     await stopEditing(ed);
-    if (path) return { lists: [{ comp, path, ...info }] };
+    if (path) return { lists: [{ comp: c.comp, path, ...info }] };
     if (target?.comp) return { lists: [{ comp: target.comp, path: [], ...info }] };
     return { blocks: [comp] };
   }
@@ -324,7 +326,7 @@ function itemsOf(blocks) {
     const at = Object.fromEntries(Object.entries(b.getAttributes()).filter(([k]) => k === 'style' || k === 'class'));
     const style = Object.entries(b.getStyle()).map(([k, v]) => `${k}: ${v}`).join('; ');
     if (style) at.style = style + ';';
-    const lines = b.getInnerHTML().split(/<br\s*\/?>/i).map((x) => x.trim()).filter(Boolean);
+    const lines = (langKids(b).length ? [b.getInnerHTML()] : b.getInnerHTML().split(/<br\s*\/?>/i)).map((x) => x.trim()).filter(Boolean);
     const wrap = (x) => (Object.keys(at).length ? `<span${attrText(at)}>${x}</span>` : x);
     return (lines.length ? lines : ['']).map((x) => ({ html: wrap(x) }));
   });

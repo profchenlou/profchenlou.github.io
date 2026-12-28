@@ -1,5 +1,7 @@
 // Model -> save tree. Elements whose HTML is unchanged since load are sent as {s, same}, so the server
 // copies their original bytes; changed ones carry their attrs, the attrs changed since load, and children.
+import { isLang, enOf, zhOf, isBlank } from './bilingual.js';
+
 const LOCKED = new Set(['studio-locked', 'studio-raw']);
 
 function hash(s) {
@@ -81,7 +83,14 @@ function htmlNodes(html, snap) {
 // `live` = { comp, html }: the text being typed in right now, read from the DOM so autosave never
 // has to interrupt editing.
 export function exportTree(root, snap, live = null) {
-  const node = (c) => {
+  // One language emptied: the other is shown in both, as the site does for text without 中文. Never a gap.
+  const only = (host) => {
+    const en = enOf(host), zh = zhOf(host);
+    if (!en || !zh) return null;
+    const blank = (k) => isBlank(live?.comp === k ? live.html : k.getInnerHTML());
+    return blank(en) === blank(zh) ? null : blank(zh) ? { keep: en, drop: zh, at: { class: 't-fallback', lang: 'en' } } : { keep: zh, drop: en, at: { class: 't-fallback', lang: 'zh-Hans', hidden: null } };
+  };
+  const node = (c, over = null) => {
     const type = c.get('type');
     if (type === 'textnode') return c.get('content') ?? '';
     if (type === 'comment') return { c: c.get('content') ?? '' };
@@ -92,12 +101,13 @@ export function exportTree(root, snap, live = null) {
     if (raw != null) return sid != null ? { s: +sid, raw } : { raw };
     if (sid != null && (LOCKED.has(type) || (type === 'studio-liquid'))) return { s: +sid, same: 1 };
     const isLive = live && live.comp === c;
-    if (!isLive && sid != null && snap.fp.get(sid) === hash(c.toHTML())) return { s: +sid, same: 1 };
-    const at = cleanAttrs(c);
-    const kids = c.components();
+    if (!isLive && !over && sid != null && snap.fp.get(sid) === hash(c.toHTML())) return { s: +sid, same: 1 };
+    const at = Object.fromEntries(Object.entries({ ...cleanAttrs(c), ...over }).filter(([, v]) => v != null));
+    const one = !isLive && c.components().some(isLang) ? only(c) : null;
+    const kids = one ? c.components().filter((k) => k !== one.drop) : c.components().models;
     const tag = c.get('tagName') || 'div';
-    const ch = dropTrailingBr(tag, isLive ? htmlNodes(live.html, snap) : kids.length ? kids.map(node) : c.get('content') ? htmlNodes(c.get('content'), snap) : []);
+    const ch = dropTrailingBr(tag, isLive ? htmlNodes(live.html, snap) : kids.length ? kids.map((k) => node(k, one?.keep === k ? one.at : null)) : c.get('content') ? htmlNodes(c.get('content'), snap) : []);
     return sid != null ? { s: +sid, tag, at, ad: attrDiff(snap.at.get(sid), at), ch } : { tag, at, ch };
   };
-  return root.components().map(node);
+  return root.components().map((c) => node(c));
 }
