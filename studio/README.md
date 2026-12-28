@@ -120,7 +120,7 @@ Browser sign-in instead of a token is possible if you register a GitHub OAuth Ap
 
 ### Publishing switch
 
-Publishing is **on**. Nothing is sent by itself: **Publish** always shows a review first. For a practice copy that must never publish, copy `studio/config.example.json` to `studio/config.json`, set `"allowPublish": false` and restart Studio. It then saves on that computer only. `config.json` is personal and is not shared.
+Publishing is **on**. Nothing is sent by itself: **Publish** always shows a review first. For a practice copy that must never publish, copy `studio/config.example.json` to `studio/config.json`, set `"localOnly": true` and restart Studio. It then saves on that computer only. `config.json` is personal and is not shared.
 
 ### Checking for the other person's changes
 

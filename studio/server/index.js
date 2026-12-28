@@ -154,7 +154,9 @@ if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith
     for (const s of app.sites) console.log(`  ${s.profile.name.padEnd(28)} http://127.0.0.1:${s.profile.port}/__studio/  ${s.exists() ? s.root : '(not downloaded yet)'}`);
     if (cfg.openBrowser) openBrowser(url);
   }, (e) => {
-    console.error(e.code === 'EADDRINUSE' ? `\n  Port ${e.port} is busy: Site Studio is probably already running. Close the other window first.\n` : e);
+    // Started twice: show the Studio that is already running.
+    if (e.code === 'EADDRINUSE' && cfg.openBrowser) openBrowser(`http://127.0.0.1:${cfg.hubPort}/?t=${app.token}`);
+    console.error(e.code === 'EADDRINUSE' ? `\n  Port ${e.port} is busy: Chen Lou Studio is probably already running, so it was opened in your browser. After an update, close its old window first and start it again.\n` : e);
     process.exit(1);
   });
 }

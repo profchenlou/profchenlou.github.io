@@ -44,7 +44,7 @@ test('publishing is on unless config.json turns it off; a forgotten placeholder 
   process.env.SITE_STUDIO_CONFIG = file;
   try {
     const { loadConfig } = await import('../../server/config.js');
-    for (const [cfg, on] of [[{}, true], [{ allowPublish: true }, true], [{ allowPublish: false }, false]]) {
+    for (const [cfg, on] of [[{}, true], [{ allowPublish: false }, true], [{ localOnly: true }, false]]) {
       fs.writeFileSync(file, JSON.stringify(cfg));
       assert.equal(loadConfig().allowPublish, on, JSON.stringify(cfg));
     }

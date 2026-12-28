@@ -1,6 +1,6 @@
 {
   "hubPort": 4610,
   "openBrowser": true,
-  "allowPublish": true,
+  "localOnly": false,
   "githubClientId": ""
 }

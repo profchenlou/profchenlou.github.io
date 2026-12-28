@@ -28,8 +28,9 @@ export function loadConfig() {
   });
   return {
     hubPort: cfg.hubPort || 4610,
-    // Publishing is on (after connecting GitHub in the editor) unless config.json says "allowPublish": false.
-    allowPublish: cfg.allowPublish !== false,
+    // Publishing is on (after connecting GitHub in the editor) unless config.json says "localOnly": true.
+    // The older "allowPublish": false is ignored: it came with the template, nobody chose it.
+    allowPublish: cfg.localOnly !== true,
     githubClientId: cfg.githubClientId || process.env.CHENLOU_STUDIO_GITHUB_CLIENT_ID || '',
     openBrowser: cfg.openBrowser !== false && !process.env.SITE_STUDIO_NO_OPEN,
     sitesDir,

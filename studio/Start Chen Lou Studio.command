@@ -6,7 +6,12 @@ if ! command -v node >/dev/null 2>&1; then
   open "https://nodejs.org/en/download"
   exit 1
 fi
-if ! command -v git >/dev/null 2>&1; then xcode-select --install; exit 1; fi
+# macOS always has a "git" command, but it only works once Apple's command line tools are installed.
+if ! git --version >/dev/null 2>&1; then
+  xcode-select --install >/dev/null 2>&1
+  osascript -e 'display alert "Chen Lou Studio needs Git" message "Choose Install in the window from Apple, wait until it finishes, then open Chen Lou Studio again."' >/dev/null 2>&1
+  exit 1
+fi
 
 # Install the parts Chen Lou Studio needs: on the first start, and again whenever an update changed them
 # or they came from another type of computer (scripts/preflight.cjs: 2 = Node.js too old, 10 = install).

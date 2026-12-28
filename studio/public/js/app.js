@@ -169,8 +169,8 @@ function renderUser() {
 function publishOffDialog() {
   return dialog({ title: 'Publishing is switched off', body: h('div', { class: 'form' },
     h('p', {}, 'This copy of Chen Lou Studio saves changes on this computer only. Nothing is sent to GitHub, so the public website does not change.'),
-    h('p', {}, 'To publish from this computer: open ', h('code', {}, 'studio/config.json'), ', change ', h('code', {}, '"allowPublish"'), ' to ', h('code', {}, 'true'), ', save it and start Chen Lou Studio again. Then connect GitHub from the account button.'),
-    h('p', { class: 'muted' }, 'This copy was set to save on this computer only ("allowPublish": false).')),
+    h('p', {}, 'To publish from this computer: open ', h('code', {}, 'studio/config.json'), ', change ', h('code', {}, '"localOnly"'), ' to ', h('code', {}, 'false'), ', save it and start Chen Lou Studio again. Then connect GitHub from the account button.'),
+    h('p', { class: 'muted' }, 'This copy was set to save on this computer only ("localOnly": true).')),
   buttons: [{ label: 'Close', primary: true, value: true }] });
 }
 
