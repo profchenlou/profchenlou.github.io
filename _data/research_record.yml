@@ -6,7 +6,7 @@
 # they are kept for the editors and are not shown on the website.
 cards:
 - id: "citations"
-  value: "15361"
+  value: "15393"
   label: "Google Citations"
   label_zh: "引用次数"
   source: ""
