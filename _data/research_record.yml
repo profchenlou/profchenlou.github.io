@@ -6,7 +6,7 @@
 # they are kept for the editors and are not shown on the website.
 cards:
 - id: citations
-  value: "14,975"
+  value: "15361"
   label: Citations
   label_zh: 引用次数
   source: ""
@@ -20,18 +20,18 @@ cards:
   source_url: ""
   checked: ""
 - id: top-2-percent
-  value: Top 2%
+  value: "Top 2% "
   value_zh: 前 2%
-  label: Stanford/Elsevier Scientists
+  label: Stanford/Elsevier Scientists (2023-2026)
   label_zh: 斯坦福/爱思唯尔全球顶尖科学家
   source: ""
   source_url: ""
   checked: ""
-- id: scholargps
+- id: "scholargps"
   value: "Ranked #1"
-  value_zh: 全球排名第一
-  label: Highly Ranked Scholars in Advertisement, ScholarGPS
-  label_zh: ScholarGPS 广告学高排名学者
+  value_zh: "全球排名第一"
+  label: "Highly Ranked Scholars in Advertising, ScholarGPS  (2024-2026)"
+  label_zh: "ScholarGPS 广告学高排名学者"
   source: ""
   source_url: ""
   checked: ""
