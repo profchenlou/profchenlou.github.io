@@ -5,10 +5,10 @@
 # source, source_url, checked: where and when the figure was last checked. Leave empty until recorded;
 # they are kept for the editors and are not shown on the website.
 cards:
-- id: citations
+- id: "citations"
   value: "15361"
-  label: Citations
-  label_zh: 引用次数
+  label: "Google Citations"
+  label_zh: "引用次数"
   source: ""
   source_url: ""
   checked: ""
