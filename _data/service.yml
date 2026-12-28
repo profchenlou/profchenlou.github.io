@@ -1,47 +1,51 @@
 # Leadership and Service page. Each group: title, title_zh and items (text, text_zh, years, years_zh, url)
-- title: Leadership Roles
+- title: Academic Community Leadership Roles
   title_zh: 学术领导职务
   items:
-  - text: American Academy of Advertising (AAA) Publications Committee member
-    text_zh: 美国广告学会（AAA）出版委员会委员
-    years: 2025 - present
-    years_zh: 2025 年 – 至今
-  - text: American Academy of Advertising (AAA) Global and Multicultural Committee Chair
-    text_zh: 美国广告学会（AAA）全球与多元文化委员会主席
-    years: 2023 - 2025
-    years_zh: 2023 – 2025
-  - text: AEJMC Advertising Division Executive Committee (Head, 2026–27)
-    text_zh: 美国新闻与大众传播教育协会（AEJMC）广告分会执行委员会成员（2026–2027 年主任）
-    years: 2022 - present
-    years_zh: 2022 年 – 至今
-  - text: International Liaison of Information Systems Division at ICA
-    text_zh: 国际传播学会（ICA）信息系统分会国际联络人
-    years: 2019-2022
-    years_zh: 2019 – 2022
-  - text: Asia Pacific Advertising Symposium, NTU Central Secretariat & Controller
-    text_zh: 亚太广告研讨会南洋理工大学中央秘书处与财务主管
-    years: 2018-2019
-    years_zh: 2018 – 2019
-  - text: AEJMC Presidential Task Force on Careers Committee member
-    text_zh: 美国新闻与大众传播教育协会（AEJMC）会长职业发展工作组委员会成员
-    years: 2017-2019
-    years_zh: 2017 – 2019
-  - text: AEJMC Graduate Student Interest Group (GSIG) division, Assistant Research Chair
-    text_zh: 美国新闻与大众传播教育协会（AEJMC）研究生兴趣组（GSIG）助理研究主席
-    years: 2015-2016
-    years_zh: 2015 – 2016
-- title: School and university service
+    - text: American Academy of Advertising (AAA) Publications Committee member
+      text_zh: 美国广告学会（AAA）出版委员会委员
+      years: 2025 - present
+      years_zh: 2025 年 – 至今
+    - text: American Academy of Advertising (AAA) Global and Multicultural Committee Chair
+      text_zh: 美国广告学会（AAA）全球与多元文化委员会主席
+      years: 2023 - 2025
+      years_zh: 2023 – 2025
+    - text: AEJMC Advertising Division Executive Committee (Head, 2026–27)
+      text_zh: 美国新闻与大众传播教育协会（AEJMC）广告分会执行委员会成员（2026–2027 年主任）
+      years: 2022 - present
+      years_zh: 2022 年 – 至今
+    - text: International Liaison of Information Systems Division at ICA
+      text_zh: 国际传播学会（ICA）信息系统分会国际联络人
+      years: 2019-2022
+      years_zh: 2019 – 2022
+    - text: Asia Pacific Advertising Symposium, NTU Central Secretariat & Controller
+      text_zh: 亚太广告研讨会南洋理工大学中央秘书处与财务主管
+      years: 2018-2019
+      years_zh: 2018 – 2019
+    - text: AEJMC Presidential Task Force on Careers Committee member
+      text_zh: 美国新闻与大众传播教育协会（AEJMC）会长职业发展工作组委员会成员
+      years: 2017-2019
+      years_zh: 2017 – 2019
+    - text: AEJMC Graduate Student Interest Group (GSIG) division, Assistant Research Chair
+      text_zh: 美国新闻与大众传播教育协会（AEJMC）研究生兴趣组（GSIG）助理研究主席
+      years: 2015-2016
+      years_zh: 2015 – 2016
+- title: School, College, and University Roles
   title_zh: 学院与大学服务
   items:
-  - text: CoHASS (SSS) Standing Search Committee
-    text_zh: 人文、艺术与社会科学学院（社会科学学院）常设招聘遴选委员会
-    years: 2025 Nov - present
-    years_zh: 2025 年 11 月 – 至今
-  - text: NTU Senate Steering Committee (Faculty Development)
-    text_zh: 南洋理工大学学术评议会指导委员会（教师发展）
-    years: 2025 Aug - present
-    years_zh: 2025 年 8 月 – 至今
-  - text: Faculty Fellow, NTU-University Scholars Programme
-    text_zh: 南洋理工大学博雅学者计划（NTU-USP）导师
-    years: 2019 - present
-    years_zh: 2019 年 – 至今
+    - text: Research Director (Humanities, Social Sciences and Research Communication), NTU
+      years: Dec 2026 - present
+    - text: CoHASS (SSS) Standing Search Committee
+      text_zh: 人文、艺术与社会科学学院（社会科学学院）常设招聘遴选委员会
+      years: 2025 Nov - present
+      years_zh: 2025 年 11 月 – 至今
+    - text: NTU Senate Steering Committee (Faculty Development)
+      text_zh: 南洋理工大学学术评议会指导委员会（教师发展）
+      years: 2025 Aug - present
+      years_zh: 2025 年 8 月 – 至今
+    - text: Principal Investigator, Digital Advertising and Consumer Psychology (DACP) Lab, IN-cube @WKWSCI
+      years: Oct 2022 - present
+    - text: Faculty Fellow, NTU-University Scholars Programme
+      text_zh: 南洋理工大学博雅学者计划（NTU-USP）导师
+      years: 2019 - present
+      years_zh: 2019 年 – 至今

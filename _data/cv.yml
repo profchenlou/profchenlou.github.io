@@ -35,14 +35,6 @@ appointments:
   period_zh: 2023 年 3 月 – 至今
   description: Conducts research on consumer psychology, influencer advertising, AI-enabled advertising, and AI ethics while teaching and supervising graduate and undergraduate students.
   description_zh: 开展消费者心理学、网红广告、人工智能广告与伦理研究，并承担本科及研究生教学与指导工作。
-- role: Principal Investigator, Digital Advertising and Consumer Psychology (DACP) Lab, IN-cube
-  role_zh: 数字广告与消费者心理实验室（DACP Lab，IN-cube）负责人
-  org: Nanyang Technological University, Singapore
-  org_zh: 新加坡南洋理工大学
-  period: Oct 2022 - present
-  period_zh: 2022 年 10 月 – 至今
-  description: Directs the DACP Lab within the Centre for Information Integrity and the Internet (IN-cube), investigating emerging digital advertising, influencer ecosystems, and AI-mediated persuasion.
-  description_zh: 主持信息诚信与互联网中心（IN-cube）下设的 DACP 实验室，聚焦数字广告、网红生态与人工智能说服机制研究。
 - role: Department Lead of Strategic Communication
   role_zh: 战略传播系主任
   org: Wee Kim Wee School of Communication and Information, NTU
@@ -81,6 +73,13 @@ editorial_roles:
   period_zh: 2022 年 – 至今
   description: Manages manuscript peer review and editorial decisions for a premier Tier 1A advertising journal in the field.
   description_zh: 负责广告学顶尖期刊（Tier 1A）的稿件同行评审管理与审稿决策工作。
+- role: Associate Editor, Journal of Interactive Advertising
+  role_zh: 《互动广告学刊》（Journal of Interactive Advertising）副主编
+  url: https://www.tandfonline.com/toc/ujia20/current
+  period: 2021 - present
+  period_zh: 2021 年 – 至今
+  description: Oversees editorial review and publication decisions for a leading SCImago Q1 journal on interactive and digital advertising.
+  description_zh: 负责互动与数字广告领域 Q1 核心期刊的稿件评审组织与录用决策工作。
 - role: Editorial Review Board, Journal of Advertising
   role_zh: 《广告学期刊》（Journal of Advertising）编委会成员
   url: https://www.tandfonline.com/toc/ujoa20/current
@@ -95,13 +94,6 @@ editorial_roles:
   period_zh: 2022 – 2026
   description: Served on the editorial review board evaluating rigorous industry-relevant advertising scholarship for a Tier 1B journal.
   description_zh: 担任 Tier 1B 期刊编委会成员，评审兼具学术严谨性与行业价值的广告研究论文。
-- role: Associate Editor, Journal of Interactive Advertising
-  role_zh: 《互动广告学刊》（Journal of Interactive Advertising）副主编
-  url: https://www.tandfonline.com/toc/ujia20/current
-  period: 2021 - present
-  period_zh: 2021 年 – 至今
-  description: Oversees editorial review and publication decisions for a leading SCImago Q1 journal on interactive and digital advertising.
-  description_zh: 负责互动与数字广告领域 Q1 核心期刊的稿件评审组织与录用决策工作。
 - role: Editorial Review Board, Journal of Current Issues & Research in Advertising
   role_zh: 《当前广告议题与研究学刊》（Journal of Current Issues & Research in Advertising）编委会成员
   url: https://www.tandfonline.com/action/journalInformation?show=editorialBoard&journalCode=ujci20
@@ -122,7 +114,7 @@ special_issues:
   title_zh: 网红广告的新格局特刊
   venue: Journal of Interactive Advertising
   editors: Lin, J., & Lou, C.
-  url: https://2025gmc.imweb.me/20
+  url: ""
   period: 2026 (in progress)
   period_zh: 2026 年（进行中）
   description: Co-guest editing a special issue investigating emerging platforms, AI-enabled tools, and evolving dynamics in influencer advertising.
@@ -131,7 +123,7 @@ special_issues:
   title_zh: 网红广告中尚未充分探讨的议题特刊
   venue: Journal of Interactive Advertising
   editors: Lou, C., & Jin, V.
-  url: https://think.taylorandfrancis.com/special_issues/untapped-understudied-issues-influencer-advertising/
+  url: ""
   period: "2024"
   period_zh: 2024 年
   description: Co-guest edited and co-authored the invited editorial introducing new research directions on underexplored facets of influencer advertising.
@@ -140,7 +132,7 @@ special_issues:
   title_zh: 广告研究与实践中的新技术特刊
   venue: Journal of Business Research
   editors: Chen, H., Wang, Y., Lou, C., & Lee, Y.
-  url: https://journals.elsevier.com/journal-of-business-research/call-for-papers/new-technologies-in-advertising-research-and-practice
+  url: ""
   period: "2022"
   period_zh: 2022 年
   description: Co-guest edited a special issue examining how AI, VR, and interactive digital technologies transform advertising practice and consumer response.
