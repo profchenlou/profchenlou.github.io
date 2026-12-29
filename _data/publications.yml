@@ -1,4 +1,20 @@
 # Publications. Edit here or in Site Studio. type: journal | chapter | editorial. year empty = forthcoming. citation = full text shown instead of the built reference.
+- type: journal
+  year: "2026"
+  title: "#StudyWithMe and Buy with Me: How StudyTubers’ Self-Disclosure and Interactivity Shape Influencer Advertising Effectiveness"
+  authors: Lou, C., Kang, H., Teo, Q. E. C., Thung, P. Y., & Tong, T. Y.
+  venue: International Journal of Advertising
+  pages: 1-21
+  doi: https://doi.org/10.1080/02650487.2026.2780524
+  pdf: /assets/papers/assets/papers/studywithme-and-buy-with-me-how-studytubers-self-disclosure-and-interactivity-sh.pdf
+  topics:
+    - influencer
+    - social
+    - persuasion
+  figures:
+    - src: /images/images/papers/screenshot-2026-12-29-at-10-02-44-am.avif
+      caption: ""
+  summary: We found that when interactivity between StudyTubers and their followers was absent, negative (vs. positive) self-disclosure by StudyTubers elicited greater perceived social presence among participants, which in turn, contributed to more favorable product attitudes and increased purchase intentions.
 - type: chapter
   citation: ""
   summary: Forthcoming chapter edited by J. E. Hoewe & B. I. Sherrick.
@@ -40,6 +56,27 @@
   summary_zh: 本章梳理了网红与粉丝的关系如何从准社会关系发展为跨准社会关系。章节回顾了传统准社会关系的益处与局限，并介绍了适用于互动式媒体环境的新框架。
   topics:
     - influencer
+- year: December 2026
+  type: journal
+  title: 'Thematic Framing, Geographic Location, and Temporal Patterns in Depression Discourse on a Chinese Lifestyle Platform: Computational Analysis Using LDA and Sentiment Analysis'
+  authors: Kong, J., Lou, C., & Wang, W.
+  venue: JMIR Formative Research
+  doi: 10.2196/94706
+  pages: Vol. 10, e94706
+  summary: Using Latent Dirichlet Allocation topic modeling and sentiment analysis on Xiaohongshu (RedNote), this computational study investigates thematic framing, geographic distribution, and temporal patterns in depression-related discourse on a major Chinese lifestyle platform.
+  summary_zh: 本研究利用LDA主题模型与情感分析方法，对小红书平台上的抑郁症相关讨论进行计算内容分析，揭示其主题框架、地理分布及时间变化规律。
+  topics:
+  - social
+  pdf: /assets/papers/formative-2026-1-e94706.pdf
+  figures:
+  - src: /images/papers/thematic-framing-depression-discourse-p3-fig1.webp
+    caption: Figure 1. Topic coherence (C_v) and held-out log-perplexity across candidate topic numbers (K=4–12); the selected 8-topic solution is indicated.
+    caption_zh: 图 1：不同主题数（K=4–12）下的主题一致性与留出集对数困惑度，虚线标出最终选定的 8 主题模型。
+    alt: Line charts of topic coherence and model log perplexity across K=4 to 12 with a vertical dashed line at K=8.
+  - src: /images/papers/thematic-framing-depression-discourse-p7-fig2.webp
+    caption: Figure 2. Percentage of negative comments by IP-based location (regions with at least 50 comments; N=5038).
+    caption_zh: 图 2：按 IP 属地划分的负面评论比例（样本量至少 50 条的地区；N=5038）。
+    alt: Horizontal bar chart of negative comment percentages across Chinese provinces and Malaysia, ranging from 25.0% in Shanxi to 5.6% in Inner Mongolia.
 - year: July 2026
   type: journal
   title: '#GrannyGoals: the appeal of granfluencers and their strategies for branding and sponsorship'
@@ -81,24 +118,32 @@
     caption: Moderating effect of perceived diversity on the link between attractiveness and likelihood of joining a platform (Study 1).
     caption_zh: 感知多样性对吸引力与加入平台意愿之间关系的调节作用(研究一)。
     alt: Line chart of likelihood of joining a platform by low versus high attractiveness, with steeper rise for the high-diversity line.
-- year: March 2026
+- year: June 2026
   type: journal
-  title: 'Beyond ‘I fancy you’: measuring trans-parasocial relationships in influencer advertising'
-  authors: Lou, C., Zhou, X., & Ai, P.
+  title: 'Persuasion knowledge in algorithmically curated advertising on social media: insights from TikTok’s for you page'
+  authors: Kang, H., Lou, C., Tan, M., & Win, Y. T.
   venue: International Journal of Advertising
-  pages: 1-20
-  doi: 10.1080/02650487.2026.2640815
-  cited_by: 3
-  summary: Across four studies, the research develops and validates a three-factor scale to measure trans-parasocial relationships, which involve reciprocity, interaction and co-creation between influencers and followers. The scale supports theory testing and helps assess relationship strength with followers.
-  summary_zh: 该研究通过四项研究开发并验证了一个三因子量表，用于测量跨准社会关系，即网红与粉丝之间的互惠、互动与共创关系。该量表有助于理论检验，并可用于评估与粉丝的关系强度。
+  pages: 1-21
+  doi: 10.1080/02650487.2026.2679840
+  summary: Through in-depth interviews with young TikTok users, the study examines how consumers use persuasion knowledge toward algorithmically curated content on the For-You-Page. Users understand and try to shape the algorithm, but their awareness of persuasion is partial, so they negotiate rather than resist algorithmic influence.
+  summary_zh: 该研究通过对年轻TikTok用户的深度访谈，考察消费者如何对“为你推荐”页面上经算法推送的内容运用说服知识。用户了解并尝试影响算法，但对说服的认识并不完整，因此是与算法影响进行协商而非抵制。
   topics:
-  - influencer
-  pdf: /assets/papers/BeyondIfancyyoumeasuringtrans-parasocialrelationshipsininfluenceradvertising.pdf
-  figures:
-  - src: /images/papers/beyond-i-fancy-you-measuring-trans-parasocial-relati-p6-fig1.webp
-    caption: Figure 1. The trajectory evolving from PSR to trans-PSR.
-    caption_zh: 图 1：论文图表。
-    alt: Figure 1. The trajectory evolving from PSR to trans-PSR.
+  - persuasion
+  - ai
+  pdf_url: https://www.tandfonline.com/doi/pdf/10.1080/02650487.2026.2679840
+  pdf: /assets/papers/PersuasionknowledgeinalgorithmicallycuratedadvertisingonsocialmediainsightsfromTikToksforyoupage.pdf
+- year: May 2026
+  type: journal
+  title: 'Into the blackbox: Laypeople’s folk theories about GAI chatbots'
+  authors: Li, Z., Kim, N., & Lou, C.
+  venue: Big Data & Society
+  pdf: /assets/papers/Into_the_black_box_Laypeoples_folk_theories_about.pdf
+  doi: 10.1177/20539517261447838
+  summary: 'Drawing on focus group discussions, this study examines laypeople''s folk theories about generative AI chatbots across three areas: knowledge sources and mechanisms, perceived characteristics, and user expectations. It shows how users build these mental models through terminology, direct interaction, and analogies, shaping their prompting and interaction strategies.'
+  summary_zh: 本研究通过焦点小组讨论，从知识来源与机制、感知特征和用户期望三个维度探讨普通用户对生成式人工智能聊天机器人的民间理论，揭示用户如何通过专业术语、直接互动和类比构建心理模型并指导交互策略。
+  topics:
+  - ai
+  - persuasion
 - year: April 2026
   type: journal
   title: 'Cultural Lag, Consumer Literacy, and Coping in AI-Enabled Advertising: A Theoretical Explication and Managerial Solutions'
@@ -118,53 +163,24 @@
     caption: Figure 1. A timeline visualizing the cultural lag pertaining to AI-enabled advertising, consumer literacy and coping strategies, and solutions for consumer protection.
     caption_zh: 图 1：研究流程与编码示意图。
     alt: Figure 1. A timeline visualizing the cultural lag pertaining to AI-enabled advertising, consumer literacy and coping strategies, and solutions for consumer protection.
-- year: May 2026
+- year: March 2026
   type: journal
-  title: 'Into the blackbox: Laypeople’s folk theories about GAI chatbots'
-  authors: Li, Z., Kim, N., & Lou, C.
-  venue: Big Data & Society
-  pdf: /assets/papers/Into_the_black_box_Laypeoples_folk_theories_about.pdf
-  doi: 10.1177/20539517261447838
-  summary: 'Drawing on focus group discussions, this study examines laypeople''s folk theories about generative AI chatbots across three areas: knowledge sources and mechanisms, perceived characteristics, and user expectations. It shows how users build these mental models through terminology, direct interaction, and analogies, shaping their prompting and interaction strategies.'
-  summary_zh: 本研究通过焦点小组讨论，从知识来源与机制、感知特征和用户期望三个维度探讨普通用户对生成式人工智能聊天机器人的民间理论，揭示用户如何通过专业术语、直接互动和类比构建心理模型并指导交互策略。
-  topics:
-  - ai
-  - persuasion
-- year: June 2026
-  type: journal
-  title: 'Persuasion knowledge in algorithmically curated advertising on social media: insights from TikTok’s for you page'
-  authors: Kang, H., Lou, C., Tan, M., & Win, Y. T.
+  title: 'Beyond ‘I fancy you’: measuring trans-parasocial relationships in influencer advertising'
+  authors: Lou, C., Zhou, X., & Ai, P.
   venue: International Journal of Advertising
-  pages: 1-21
-  doi: 10.1080/02650487.2026.2679840
-  summary: Through in-depth interviews with young TikTok users, the study examines how consumers use persuasion knowledge toward algorithmically curated content on the For-You-Page. Users understand and try to shape the algorithm, but their awareness of persuasion is partial, so they negotiate rather than resist algorithmic influence.
-  summary_zh: 该研究通过对年轻TikTok用户的深度访谈，考察消费者如何对“为你推荐”页面上经算法推送的内容运用说服知识。用户了解并尝试影响算法，但对说服的认识并不完整，因此是与算法影响进行协商而非抵制。
+  pages: 1-20
+  doi: 10.1080/02650487.2026.2640815
+  cited_by: 3
+  summary: Across four studies, the research develops and validates a three-factor scale to measure trans-parasocial relationships, which involve reciprocity, interaction and co-creation between influencers and followers. The scale supports theory testing and helps assess relationship strength with followers.
+  summary_zh: 该研究通过四项研究开发并验证了一个三因子量表，用于测量跨准社会关系，即网红与粉丝之间的互惠、互动与共创关系。该量表有助于理论检验，并可用于评估与粉丝的关系强度。
   topics:
-  - persuasion
-  - ai
-  pdf_url: https://www.tandfonline.com/doi/pdf/10.1080/02650487.2026.2679840
-  pdf: /assets/papers/PersuasionknowledgeinalgorithmicallycuratedadvertisingonsocialmediainsightsfromTikToksforyoupage.pdf
-- year: December 2026
-  type: journal
-  title: 'Thematic Framing, Geographic Location, and Temporal Patterns in Depression Discourse on a Chinese Lifestyle Platform: Computational Analysis Using LDA and Sentiment Analysis'
-  authors: Kong, J., Lou, C., & Wang, W.
-  venue: JMIR Formative Research
-  doi: 10.2196/94706
-  pages: Vol. 10, e94706
-  summary: Using Latent Dirichlet Allocation topic modeling and sentiment analysis on Xiaohongshu (RedNote), this computational study investigates thematic framing, geographic distribution, and temporal patterns in depression-related discourse on a major Chinese lifestyle platform.
-  summary_zh: 本研究利用LDA主题模型与情感分析方法，对小红书平台上的抑郁症相关讨论进行计算内容分析，揭示其主题框架、地理分布及时间变化规律。
-  topics:
-  - social
-  pdf: /assets/papers/formative-2026-1-e94706.pdf
+  - influencer
+  pdf: /assets/papers/BeyondIfancyyoumeasuringtrans-parasocialrelationshipsininfluenceradvertising.pdf
   figures:
-  - src: /images/papers/thematic-framing-depression-discourse-p3-fig1.webp
-    caption: Figure 1. Topic coherence (C_v) and held-out log-perplexity across candidate topic numbers (K=4–12); the selected 8-topic solution is indicated.
-    caption_zh: 图 1：不同主题数（K=4–12）下的主题一致性与留出集对数困惑度，虚线标出最终选定的 8 主题模型。
-    alt: Line charts of topic coherence and model log perplexity across K=4 to 12 with a vertical dashed line at K=8.
-  - src: /images/papers/thematic-framing-depression-discourse-p7-fig2.webp
-    caption: Figure 2. Percentage of negative comments by IP-based location (regions with at least 50 comments; N=5038).
-    caption_zh: 图 2：按 IP 属地划分的负面评论比例（样本量至少 50 条的地区；N=5038）。
-    alt: Horizontal bar chart of negative comment percentages across Chinese provinces and Malaysia, ranging from 25.0% in Shanxi to 5.6% in Inner Mongolia.
+  - src: /images/papers/beyond-i-fancy-you-measuring-trans-parasocial-relati-p6-fig1.webp
+    caption: Figure 1. The trajectory evolving from PSR to trans-PSR.
+    caption_zh: 图 1：论文图表。
+    alt: Figure 1. The trajectory evolving from PSR to trans-PSR.
 - year: October 2025
   type: chapter
   title: 'Catalysts of Consumer Behavior: Tracing the Evolution of Sources of Influence'
