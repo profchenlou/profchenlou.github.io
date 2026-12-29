@@ -3,9 +3,12 @@ name: Chen Lou
 role: Associate Professor
 role_zh: 副教授
 roles_extra:
-  - {title: "Head, AEJMC Advertising Division", title_zh: "AEJMC 广告分会主任"}
   - {title: "Research Director (Humanities, Social Sciences and Research Communication), NTU", title_zh: "南洋理工大学参议会成员"}
-  - {title: "Associate Editor, IJA & JIA", title_zh: "《国际广告学刊》与《互动广告学刊》副主编"}
+  - title: "Editor-in-Chief, Asian Journal of Communication"
+  - {title: "Head, AEJMC Advertising Division", title_zh: "AEJMC 广告分会主任"}
+  - title: "Associate Editor, International Journal of Advertising"
+    title_zh: "《国际广告学刊》与《互动广告学刊》副主编"
+  - title: "Associate Editor, Journal of Interactive Advertising"
 affiliation: Wee Kim Wee School of Communication and Information
 affiliation_zh: 黄金辉传播与信息学院
 university: Nanyang Technological University, Singapore
