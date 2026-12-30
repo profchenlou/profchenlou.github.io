@@ -6,7 +6,7 @@ permalink: /team/
 description: Ph.D. and Master by Research students supervised by Chen Lou.
 ---
 <section class="page-section">
-<h2 id="phd-communication-studies"><span class="t-en" lang="en">Ph.D: Communication Studies</span><span class="t-zh" lang="zh-Hans" hidden>博士生：传播学研究</span></h2>
+<h2 id="phd-communication-studies"><span class="t-en" lang="en">PhD Supervisees:</span><span class="t-zh" lang="zh-Hans" hidden>博士生：传播学研究</span></h2>
 <ul class="team-list team-list--vertical" data-edit-list="team" data-edit-prefill='{"group":"Ph.D: Communication Studies"}'>
 {% assign list = site.data.team | where: "group", "Ph.D: Communication Studies" %}{% for m in list %}
   <li class="team-person team-person--list" data-edit-item="team">
@@ -19,7 +19,7 @@ description: Ph.D. and Master by Research students supervised by Chen Lou.
 </section>
 
 <section class="page-section">
-<h2 id="master-by-research-communication-studies"><span class="t-en" lang="en">Master by Research: Communication Studies</span><span class="t-zh" lang="zh-Hans" hidden>研究型硕士：传播学研究</span></h2>
+<h2 id="master-by-research-communication-studies"><span class="t-en" lang="en">Master's by Research Supervisees:</span><span class="t-zh" lang="zh-Hans" hidden>研究型硕士：传播学研究</span></h2>
 <ul class="team-list team-list--vertical" data-edit-list="team" data-edit-prefill='{"group":"Master by Research: Communication Studies"}'>
 {% assign list = site.data.team | where: "group", "Master by Research: Communication Studies" %}{% for m in list %}
   <li class="team-person team-person--list" data-edit-item="team">
