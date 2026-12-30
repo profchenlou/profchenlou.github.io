@@ -24,7 +24,6 @@ portrait_alt: Portrait of Chen Lou
 portrait_alt_zh: 陈楼肖像
 links:
   - {title: "NTU Profile", title_zh: "南洋理工大学学术档案", url: "https://dr.ntu.edu.sg/entities/person/Chen-Lou", icon: school}
-  - {title: "Google Scholar", title_zh: "Google 学术", url: "https://scholar.google.com/citations?user=qPKIf3MAAAAJ", icon: scholar}
   - title: "Google Scholar"
     title_zh: "Google 学术"
     url: "https://scholar.google.com/citations?user=qPKIf3MAAAAJ"
