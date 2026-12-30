@@ -482,6 +482,18 @@
     caption: Figure 1. Research model. P ¼ pilot study, S1 ¼ Study 1, S2 ¼ Study 2.
     caption_zh: 图 1：研究概念模型。
     alt: Figure 1. Research model. P ¼ pilot study, S1 ¼ Study 1, S2 ¼ Study 2.
+- year: January 2024
+  type: journal
+  title: Explicating the effects of in- vs. out-group membership and collective action framing on social media activism messages
+  authors: Lou, C., Yap, C. N. R., Zhou, X., Lim J. A., Koh, M. T, & Tan, A.
+  venue: International Journal of Communication
+  pdf: /assets/papers/ExplicatingtheEffectsofInVersusOutGroupMembershipandCollective.pdf
+  pages: 18, 1178-1201
+  summary: Informed by self-categorization theory and collective action framing, an online experiment tests how group membership (in-group vs. out-group) and message framing (diagnostic vs. motivational) shape responses to social media anti-racism activism messages in Singapore, showing out-group messages are more persuasive with a motivational frame.
+  summary_zh: 基于自我归类理论与集体行动框架，通过在线实验检验群体身份（内群体与外群体）与信息框架（诊断框架与动机框架）对新加坡社交媒体反种族主义倡议说服效果的影响，发现外群体发布者采用动机框架更具说服力。
+  topics:
+  - social
+  - persuasion
 - year: April 2023
   type: journal
   title: Do cultural orientations moderate the effect of online review features on review helpfulness? A case study of online movie reviews
@@ -504,18 +516,6 @@
     caption: Interaction effects of review length, review timeliness, title sentiment and culture type on review helpfulness.
     caption_zh: 评论长度、评论时效性、标题情感与文化类型对评论有用性的交互效应图。
     alt: Three line plots comparing U.S. and China slopes of helpfulness votes against review length, timeliness and title sentiment.
-- year: January 2024
-  type: journal
-  title: Explicating the effects of in- vs. out-group membership and collective action framing on social media activism messages
-  authors: Lou, C., Yap, C. N. R., Zhou, X., Lim J. A., Koh, M. T, & Tan, A.
-  venue: International Journal of Communication
-  pdf: /assets/papers/ExplicatingtheEffectsofInVersusOutGroupMembershipandCollective.pdf
-  pages: 18, 1178-1201
-  summary: Informed by self-categorization theory and collective action framing, an online experiment tests how group membership (in-group vs. out-group) and message framing (diagnostic vs. motivational) shape responses to social media anti-racism activism messages in Singapore, showing out-group messages are more persuasive with a motivational frame.
-  summary_zh: 基于自我归类理论与集体行动框架，通过在线实验检验群体身份（内群体与外群体）与信息框架（诊断框架与动机框架）对新加坡社交媒体反种族主义倡议说服效果的影响，发现外群体发布者采用动机框架更具说服力。
-  topics:
-  - social
-  - persuasion
 - year: January 2023
   type: journal
   title: 'Flattering Me in the Right Way: Exploring Language Use and Ethnic Cues in Localized Advertising Among Singaporean Consumers'
